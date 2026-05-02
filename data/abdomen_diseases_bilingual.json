@@ -1,0 +1,1868 @@
+[
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Gastritis (Meda ki Soojan)",
+      "common_ur": "گیسٹرائٹس (معدے کی سوزش)",
+      "medical": "Acute Gastritis",
+      "medical_ur": "شدید معدے کی سوزش"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Upper abdominal pain and burning",
+      "Nausea and vomiting",
+      "Loss of appetite",
+      "Bloating after eating",
+      "Worsens with spicy food and stress"
+    ],
+    "symptoms_ur": [
+      "پیٹ کے اوپری حصے میں درد اور جلن",
+      "متلی اور قے",
+      "بھوک نہ لگنا",
+      "کھانے کے بعد پیٹ پھولنا",
+      "مسالہ دار کھانے اور ذہنی تناؤ سے تکلیف بڑھ جاتی ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Omeprazole",
+          "brandName": "Omez, Losec, Risek",
+          "note": "Reduces stomach acid production",
+          "note_ur": "معدے میں تیزاب کی پیداوار کم کرتا ہے"
+        },
+        {
+          "name": "Ranitidine",
+          "brandName": "Zantac, Ranitidine",
+          "note": "Quick acid relief",
+          "note_ur": "تیزاب سے جلدی آرام دیتا ہے"
+        },
+        {
+          "name": "Sucralfate",
+          "brandName": "Carafate, Sucral",
+          "note": "Protects stomach lining",
+          "note_ur": "معدے کی اندرونی تہہ کو محفوظ رکھتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Avoid spicy, oily, and fried foods",
+        "Eat small frequent meals",
+        "Avoid NSAIDs like brufen on empty stomach",
+        "Reduce stress and get adequate sleep"
+      ],
+      "homeCare_ur": [
+        "مسالہ دار، تیل والا اور تلا ہوا کھانا پرہیز کریں",
+        "تھوڑا تھوڑا کھانا بار بار کھائیں",
+        "خالی پیٹ Brufen جیسی دوائیں نہ لیں",
+        "ذہنی تناؤ کم کریں اور کافی نیند لیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if vomiting blood, black stools, severe pain, or symptoms persist more than 2 weeks",
+      "warning_ur": "اگر خون کی قے آئے، کالے رنگ کا پاخانہ ہو، شدید درد ہو یا علامات ۲ ہفتوں سے زیادہ رہیں تو فوری ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Appendicitis (Appendix ki Soojan)",
+      "common_ur": "اپینڈیسائٹس (اپینڈکس کی سوزش)",
+      "medical": "Acute Appendicitis",
+      "medical_ur": "شدید اپینڈیسائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Pain starting around navel, moving to lower right abdomen",
+      "Pain worsens with movement or coughing",
+      "Fever and vomiting",
+      "Loss of appetite",
+      "Cannot pass gas"
+    ],
+    "symptoms_ur": [
+      "ناف کے گرد درد جو پیٹ کے نیچے دائیں طرف منتقل ہو جاتا ہے",
+      "حرکت یا کھانسی سے درد بڑھ جاتا ہے",
+      "بخار اور قے",
+      "بھوک نہ لگنا",
+      "گیس نہیں نکل پاتی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ceftriaxone",
+          "brandName": "Rocephin, Cefaxone",
+          "note": "IV antibiotic before surgery",
+          "note_ur": "آپریشن سے پہلے نس کے ذریعے اینٹی بائیوٹک"
+        },
+        {
+          "name": "Metronidazole",
+          "brandName": "Flagyl, Metro",
+          "note": "Antibiotic for infection",
+          "note_ur": "انفیکشن کے لیے اینٹی بائیوٹک"
+        },
+        {
+          "name": "Morphine",
+          "brandName": "Morphine injection",
+          "note": "Pain relief in hospital",
+          "note_ur": "ہسپتال میں درد کم کرنے کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Go to emergency immediately",
+        "Do NOT eat or drink anything",
+        "Do NOT take painkillers before seeing doctor",
+        "Do NOT apply heat on abdomen"
+      ],
+      "homeCare_ur": [
+        "فوری ایمرجنسی جائیں",
+        "کچھ بھی نہ کھائیں پیئیں",
+        "ڈاکٹر سے ملنے سے پہلے درد کی دوا نہ لیں",
+        "پیٹ پر گرم سینک نہ لگائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "SURGICAL EMERGENCY - Needs immediate surgery. Can rupture and cause life-threatening infection. Go to nearest hospital immediately",
+      "warning_ur": "جراحی ایمرجنسی — فوری آپریشن ضروری ہے۔ پھٹ سکتا ہے اور جان لیوا انفیکشن ہو سکتی ہے۔ فوری قریبی ہسپتال جائیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Food Poisoning (Kharab Khana)",
+      "common_ur": "فوڈ پوائزننگ (خراب کھانا)",
+      "medical": "Acute Gastroenteritis",
+      "medical_ur": "شدید معدے اور آنتوں کی سوزش"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sudden vomiting and diarrhea",
+      "Abdominal cramps",
+      "Fever and weakness",
+      "Dehydration symptoms",
+      "Common with street food, contaminated water during summer"
+    ],
+    "symptoms_ur": [
+      "اچانک قے اور دست",
+      "پیٹ میں مروڑ",
+      "بخار اور کمزوری",
+      "پانی کی کمی کی علامات",
+      "گرمی میں سڑک کے کھانے یا آلودہ پانی سے عام ہوتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "ORS",
+          "brandName": "Jeevan Jal, WHO-ORS",
+          "note": "Most important - prevents dehydration",
+          "note_ur": "سب سے اہم — پانی کی کمی سے بچاتا ہے"
+        },
+        {
+          "name": "Loperamide",
+          "brandName": "Imodium, Lopamide",
+          "note": "Stops diarrhea (avoid if bloody stool or fever)",
+          "note_ur": "دست روکتا ہے (خونی دست یا بخار میں استعمال نہ کریں)"
+        },
+        {
+          "name": "Metronidazole",
+          "brandName": "Flagyl, Metro",
+          "note": "Antibiotic if bacterial infection suspected",
+          "note_ur": "اگر بیکٹیریل انفیکشن کا شبہ ہو تو اینٹی بائیوٹک"
+        }
+      ],
+      "homeCare": [
+        "Drink ORS every hour - small sips",
+        "Avoid solid food for first 24 hours",
+        "Gradually start with plain rice, toast, bananas",
+        "Maintain strict hand hygiene"
+      ],
+      "homeCare_ur": [
+        "ہر گھنٹے ORS پیئیں — چھوٹے چھوٹے گھونٹ",
+        "پہلے ۲۴ گھنٹے ٹھوس خوراک سے پرہیز کریں",
+        "آہستہ آہستہ سادہ چاول، ٹوسٹ اور کیلے شروع کریں",
+        "ہاتھوں کی صفائی کا خاص خیال رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if severe dehydration, bloody diarrhea, high fever, or symptoms lasting more than 3 days. Children and elderly need urgent care",
+      "warning_ur": "اگر شدید پانی کی کمی، خونی دست، تیز بخار ہو یا علامات ۳ دن سے زیادہ رہیں تو ڈاکٹر سے ملیں۔ بچوں اور بزرگوں کو فوری دیکھ بھال ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Liver Disease (Jigar ki Bemari / Hepatitis)",
+      "common_ur": "جگر کی بیماری / ہیپاٹائٹس",
+      "medical": "Hepatitis (A, B, C, E)",
+      "medical_ur": "ہیپاٹائٹس (اے، بی، سی، ای)"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Yellow eyes and skin (Yarqan/Jaundice)",
+      "Dark urine and pale stools",
+      "Severe fatigue and weakness",
+      "Right upper abdominal pain",
+      "Very common in Pakistan due to contaminated water (Hep A, E)"
+    ],
+    "symptoms_ur": [
+      "آنکھیں اور جلد پیلی ہو جانا (یرقان)",
+      "پیشاب گہرے رنگ کا اور پاخانہ ہلکے رنگ کا",
+      "شدید تھکاوٹ اور کمزوری",
+      "پیٹ کے اوپری دائیں حصے میں درد",
+      "پاکستان میں آلودہ پانی کی وجہ سے ہیپاٹائٹس اے اور ای بہت عام ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Hepatitis B vaccine",
+          "brandName": "Engerix-B, HBVax",
+          "note": "Prevention for Hepatitis B",
+          "note_ur": "ہیپاٹائٹس بی سے بچاؤ کی ویکسین"
+        },
+        {
+          "name": "Sofosbuvir",
+          "brandName": "Sovaldi, Hepcinat",
+          "note": "For Hepatitis C treatment (expensive)",
+          "note_ur": "ہیپاٹائٹس سی کے علاج کے لیے (مہنگی دوا)"
+        },
+        {
+          "name": "Supportive care",
+          "brandName": "Multivitamins, rest",
+          "note": "For Hepatitis A and E - no specific treatment",
+          "note_ur": "ہیپاٹائٹس اے اور ای کے لیے — کوئی خاص علاج نہیں، آرام اور ملٹی وٹامن"
+        }
+      ],
+      "homeCare": [
+        "Complete bed rest - no physical work",
+        "Drink boiled or filtered water only",
+        "Avoid fatty and fried foods completely",
+        "No alcohol or unnecessary medications"
+      ],
+      "homeCare_ur": [
+        "مکمل آرام — کوئی جسمانی کام نہیں",
+        "صرف ابلا یا فلٹر کیا ہوا پانی پیئیں",
+        "چکنائی والا اور تلا ہوا کھانا بالکل نہ کھائیں",
+        "شراب اور غیر ضروری دوائیں بالکل نہ لیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Get liver function tests. Hepatitis C can become chronic and cause liver failure. Free treatment for Hep C available at some centers. Vaccination available for Hep A and B",
+      "warning_ur": "فوری — جگر کے ٹیسٹ کروائیں۔ ہیپاٹائٹس سی دائمی بن کر جگر فیل کر سکتا ہے۔ بعض مراکز میں مفت علاج دستیاب ہے۔ ہیپاٹائٹس اے اور بی کی ویکسین موجود ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Stomach Ulcer (Meda ka Zakham)",
+      "common_ur": "معدے کا زخم (السر)",
+      "medical": "Peptic Ulcer Disease",
+      "medical_ur": "پیپٹک السر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Burning stomach pain between meals",
+      "Pain improves or worsens with eating",
+      "Bloating and belching",
+      "Black tarry stools if bleeding",
+      "Nausea and weight loss"
+    ],
+    "symptoms_ur": [
+      "کھانوں کے درمیان معدے میں جلن اور درد",
+      "کھانے سے درد بہتر یا بدتر ہو جاتا ہے",
+      "پیٹ پھولنا اور ڈکار آنا",
+      "اگر خون بہہ رہا ہو تو کالے رنگ کا پاخانہ",
+      "متلی اور وزن میں کمی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Omeprazole",
+          "brandName": "Omez, Losec, Risek",
+          "note": "Reduces acid and heals ulcer",
+          "note_ur": "تیزاب کم کرتا ہے اور زخم ٹھیک کرتا ہے"
+        },
+        {
+          "name": "Clarithromycin",
+          "brandName": "Klacid, Claribid",
+          "note": "Antibiotic to kill H. pylori bacteria",
+          "note_ur": "H. pylori بیکٹیریا ختم کرنے کی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Amoxicillin",
+          "brandName": "Amoxil, Mox",
+          "note": "Second antibiotic for H. pylori",
+          "note_ur": "H. pylori کے لیے دوسری اینٹی بائیوٹک"
+        }
+      ],
+      "homeCare": [
+        "Avoid NSAIDs like brufen and aspirin",
+        "Eat regular small meals - don't skip",
+        "Avoid spicy, acidic foods and coffee",
+        "Quit smoking and reduce stress"
+      ],
+      "homeCare_ur": [
+        "Brufen اور Aspirin جیسی دوائیں پرہیز کریں",
+        "باقاعدگی سے تھوڑا تھوڑا کھائیں — ناغہ نہ کریں",
+        "مسالہ دار، تیزابی کھانے اور کافی سے پرہیز کریں",
+        "سگریٹ چھوڑیں اور ذہنی تناؤ کم کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis and H. pylori testing. Emergency if vomiting blood, black stools, or severe abdominal pain",
+      "warning_ur": "مناسب تشخیص اور H. pylori ٹیسٹ کے لیے ڈاکٹر سے ملیں۔ خون کی قے، کالے پاخانے یا شدید درد میں فوری علاج کروائیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Typhoid Fever (Motijal)",
+      "common_ur": "ٹائیفائیڈ بخار (موتی جھرا)",
+      "medical": "Typhoid Fever / Enteric Fever",
+      "medical_ur": "ٹائیفائیڈ بخار / انٹرک فیور"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "High fever rising gradually (step-ladder pattern)",
+      "Severe headache and weakness",
+      "Abdominal pain and constipation initially",
+      "Rose spots on abdomen (rare)",
+      "Very common in Pakistan due to poor sanitation"
+    ],
+    "symptoms_ur": [
+      "بخار جو آہستہ آہستہ بڑھتا ہے (سیڑھی جیسا نمونہ)",
+      "شدید سردرد اور کمزوری",
+      "شروع میں پیٹ درد اور قبض",
+      "پیٹ پر گلابی دھبے (کم عام)",
+      "ناقص صفائی کی وجہ سے پاکستان میں بہت عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Azithromycin",
+          "brandName": "Zithromax, Azee",
+          "note": "First-line antibiotic for typhoid in Pakistan",
+          "note_ur": "پاکستان میں ٹائیفائیڈ کی پہلی پسند کی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Ceftriaxone",
+          "brandName": "Rocephin, Cefaxone",
+          "note": "Injectable for severe cases",
+          "note_ur": "شدید حالتوں میں انجیکشن کے ذریعے"
+        },
+        {
+          "name": "Ciprofloxacin",
+          "brandName": "Cipro, Ciprofloxacin",
+          "note": "Alternative (resistance increasing in Pakistan)",
+          "note_ur": "متبادل دوا (پاکستان میں مزاحمت بڑھ رہی ہے)"
+        }
+      ],
+      "homeCare": [
+        "Complete bed rest for 2-3 weeks",
+        "Drink only boiled or filtered water",
+        "Eat light, easily digestible food",
+        "Strict personal hygiene - wash hands frequently"
+      ],
+      "homeCare_ur": [
+        "۲ سے ۳ ہفتے مکمل آرام کریں",
+        "صرف ابلا یا فلٹر شدہ پانی پیئیں",
+        "ہلکا اور آسانی سے ہضم ہونے والا کھانا کھائیں",
+        "ذاتی صفائی کا خاص خیال رکھیں — بار بار ہاتھ دھوئیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Get blood culture test. Can cause intestinal perforation if untreated. Typhoid vaccine available - recommended for all Pakistanis",
+      "warning_ur": "فوری — بلڈ کلچر ٹیسٹ کروائیں۔ علاج نہ ہونے پر آنتوں میں سوراخ ہو سکتا ہے۔ ٹائیفائیڈ ویکسین دستیاب ہے — تمام پاکستانیوں کے لیے تجویز کی جاتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Gallstones (Pithay ki Patthari)",
+      "common_ur": "پتے کی پتھری",
+      "medical": "Cholelithiasis",
+      "medical_ur": "کولیلیتھیاسس (پتے میں پتھری)"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Severe pain in right upper abdomen",
+      "Pain radiating to back and shoulder",
+      "Pain after eating fatty meals",
+      "Nausea and vomiting",
+      "Yellow eyes if stone blocks bile duct"
+    ],
+    "symptoms_ur": [
+      "پیٹ کے اوپری دائیں حصے میں شدید درد",
+      "درد کمر اور کندھے تک جاتا ہے",
+      "چکنا کھانے کھانے کے بعد درد",
+      "متلی اور قے",
+      "اگر پتھری پت کی نالی بند کر دے تو آنکھیں پیلی ہو جاتی ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Hyoscine",
+          "brandName": "Buscopan",
+          "note": "Relieves abdominal spasms and pain",
+          "note_ur": "پیٹ کی اینٹھن اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Diclofenac",
+          "brandName": "Voltaren injection",
+          "note": "Strong pain relief for acute attack",
+          "note_ur": "شدید دورے میں طاقتور درد کی دوا"
+        },
+        {
+          "name": "Ursodeoxycholic acid",
+          "brandName": "Ursocol, Udiliv",
+          "note": "May dissolve small cholesterol stones (takes months)",
+          "note_ur": "چھوٹی کولیسٹرول پتھریاں گھلا سکتا ہے (مہینے لگتے ہیں)"
+        }
+      ],
+      "homeCare": [
+        "Avoid fatty, oily, and fried foods",
+        "Eat small frequent meals",
+        "Maintain healthy weight",
+        "Stay hydrated"
+      ],
+      "homeCare_ur": [
+        "چکنا، تیل والا اور تلا ہوا کھانا پرہیز کریں",
+        "تھوڑا تھوڑا کھانا بار بار کھائیں",
+        "صحت مند وزن برقرار رکھیں",
+        "کافی پانی پیئیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs ultrasound for diagnosis. Surgery (cholecystectomy) is definitive treatment. Emergency if jaundice, high fever, or severe continuous pain",
+      "warning_ur": "تشخیص کے لیے الٹراساؤنڈ ضروری ہے۔ آپریشن (کولیسیسٹیکٹومی) مستقل علاج ہے۔ یرقان، تیز بخار یا مسلسل شدید درد میں فوری علاج کروائیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Constipation (Qabz)",
+      "common_ur": "قبض",
+      "medical": "Chronic Constipation",
+      "medical_ur": "دائمی قبض"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Difficulty passing stool",
+      "Hard dry stools",
+      "Straining during bowel movements",
+      "Feeling of incomplete evacuation",
+      "Abdominal bloating and discomfort"
+    ],
+    "symptoms_ur": [
+      "پاخانہ کرنے میں دشواری",
+      "سخت اور خشک پاخانہ",
+      "پاخانے کے وقت زور لگانا",
+      "پاخانہ پوری طرح نہ نکلنے کا احساس",
+      "پیٹ پھولنا اور بے چینی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Lactulose",
+          "brandName": "Duphalac, Laxose",
+          "note": "Gentle laxative - softens stool",
+          "note_ur": "ہلکا جلاب — پاخانہ نرم کرتا ہے"
+        },
+        {
+          "name": "Bisacodyl",
+          "brandName": "Dulcolax",
+          "note": "Stimulant laxative for quick relief",
+          "note_ur": "جلدی آرام کے لیے محرک جلاب"
+        },
+        {
+          "name": "Ispaghula Husk",
+          "brandName": "Fybogel, Ispaghol",
+          "note": "Natural fiber supplement",
+          "note_ur": "قدرتی ریشہ کا سپلیمنٹ"
+        }
+      ],
+      "homeCare": [
+        "Drink 8-10 glasses of water daily",
+        "Eat fiber-rich foods (vegetables, fruits, whole wheat)",
+        "Regular exercise - even walking helps",
+        "Don't ignore urge to pass stool"
+      ],
+      "homeCare_ur": [
+        "روزانہ ۸ سے ۱۰ گلاس پانی پیئیں",
+        "ریشہ دار کھانے کھائیں (سبزیاں، پھل، آٹا)",
+        "باقاعدہ ورزش کریں — چلنا بھی فائدہ مند ہے",
+        "پاخانے کی حاجت کو نظرانداز نہ کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if constipation lasts more than 2 weeks, blood in stool, severe abdominal pain, or unintended weight loss",
+      "warning_ur": "اگر قبض ۲ ہفتوں سے زیادہ رہے، پاخانے میں خون ہو، شدید پیٹ درد ہو یا بغیر وجہ وزن کم ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Diarrhea (Dast / Loose Motion)",
+      "common_ur": "دست / لوز موشن",
+      "medical": "Acute Diarrhea",
+      "medical_ur": "شدید دست"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Frequent loose or watery stools",
+      "Abdominal cramps",
+      "Urgency to pass stool",
+      "Weakness and dehydration",
+      "Common in summer and monsoon season"
+    ],
+    "symptoms_ur": [
+      "بار بار پتلا یا پانی جیسا پاخانہ",
+      "پیٹ میں مروڑ",
+      "فوری پاخانے کی ضرورت",
+      "کمزوری اور پانی کی کمی",
+      "گرمی اور مون سون میں عام ہوتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "ORS",
+          "brandName": "Jeevan Jal, WHO-ORS",
+          "note": "MOST IMPORTANT - prevents dehydration",
+          "note_ur": "سب سے اہم — پانی کی کمی سے بچاتا ہے"
+        },
+        {
+          "name": "Zinc tablets",
+          "brandName": "Zinc sulfate 20mg",
+          "note": "Especially for children - reduces duration",
+          "note_ur": "خاص طور پر بچوں کے لیے — دست کی مدت کم کرتا ہے"
+        },
+        {
+          "name": "Loperamide",
+          "brandName": "Imodium, Lopamide",
+          "note": "For adults only - not if fever or bloody stool",
+          "note_ur": "صرف بڑوں کے لیے — بخار یا خونی دست میں استعمال نہ کریں"
+        }
+      ],
+      "homeCare": [
+        "Drink ORS after each loose stool",
+        "Continue eating - rice, bananas, toast",
+        "Wash hands thoroughly with soap",
+        "Avoid milk products temporarily"
+      ],
+      "homeCare_ur": [
+        "ہر دست کے بعد ORS پیئیں",
+        "کھانا جاری رکھیں — چاول، کیلے، ٹوسٹ",
+        "صابن سے اچھی طرح ہاتھ دھوئیں",
+        "کچھ دنوں کے لیے دودھ سے بنی اشیاء پرہیز کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor urgently if signs of severe dehydration (very dry mouth, no urine, lethargy), bloody diarrhea, high fever, or lasting more than 3 days",
+      "warning_ur": "اگر شدید پانی کی کمی (منہ بالکل خشک، پیشاب نہیں، سستی)، خونی دست، تیز بخار ہو یا ۳ دن سے زیادہ رہے تو فوری ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "IBS (Antar ki Bemari)",
+      "common_ur": "آئی بی ایس (آنتوں کی بیماری)",
+      "medical": "Irritable Bowel Syndrome",
+      "medical_ur": "اریٹیبل باول سنڈروم"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Alternating constipation and diarrhea",
+      "Abdominal pain relieved after bowel movement",
+      "Bloating and gas",
+      "Symptoms worsen with stress",
+      "No weight loss or fever"
+    ],
+    "symptoms_ur": [
+      "باری باری قبض اور دست",
+      "پاخانے کے بعد پیٹ درد کم ہو جاتا ہے",
+      "پیٹ پھولنا اور گیس",
+      "ذہنی تناؤ سے علامات بڑھ جاتی ہیں",
+      "وزن کم نہیں ہوتا اور بخار نہیں ہوتا"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Mebeverine",
+          "brandName": "Colofac, Duspatalin",
+          "note": "Reduces intestinal spasms",
+          "note_ur": "آنتوں کی اینٹھن کم کرتا ہے"
+        },
+        {
+          "name": "Psyllium",
+          "brandName": "Ispaghol, Fybogel",
+          "note": "Regulates bowel movements",
+          "note_ur": "پاخانے کو باقاعدہ کرتا ہے"
+        },
+        {
+          "name": "Probiotics",
+          "brandName": "Bifilac, Darolac",
+          "note": "Improves gut bacteria balance",
+          "note_ur": "آنتوں کے مفید بیکٹیریا کا توازن بہتر کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Identify and avoid trigger foods",
+        "Eat regular meals at same time",
+        "Reduce stress through exercise or meditation",
+        "Keep food diary to track symptoms"
+      ],
+      "homeCare_ur": [
+        "تکلیف بڑھانے والی غذاؤں کو پہچانیں اور پرہیز کریں",
+        "ایک ہی وقت پر باقاعدگی سے کھانا کھائیں",
+        "ورزش یا مراقبے سے ذہنی تناؤ کم کریں",
+        "علامات کا اندازہ لگانے کے لیے خوراک کا ریکارڈ رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis to rule out serious conditions. If blood in stool, weight loss, or night symptoms - needs urgent evaluation",
+      "warning_ur": "سنگین بیماریوں کو رد کرنے کے لیے ڈاکٹر سے ملیں۔ پاخانے میں خون، وزن میں کمی یا رات کو علامات ہوں تو فوری معائنہ ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Pancreatitis (Labelaaba ki Soojan)",
+      "common_ur": "لبلبے کی سوزش",
+      "medical": "Acute Pancreatitis",
+      "medical_ur": "شدید لبلبے کی سوزش"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe upper abdominal pain radiating to back",
+      "Pain worsens after eating",
+      "Nausea and vomiting",
+      "Fever and rapid pulse",
+      "Abdomen tender to touch"
+    ],
+    "symptoms_ur": [
+      "پیٹ کے اوپری حصے میں شدید درد جو کمر تک جاتا ہے",
+      "کھانے کے بعد درد بڑھ جاتا ہے",
+      "متلی اور قے",
+      "بخار اور تیز نبض",
+      "چھونے سے پیٹ میں درد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "IV Fluids",
+          "brandName": "Normal Saline, Ringer Lactate",
+          "note": "Essential - given in hospital",
+          "note_ur": "ضروری — ہسپتال میں نس کے ذریعے دیا جاتا ہے"
+        },
+        {
+          "name": "Morphine",
+          "brandName": "Morphine injection",
+          "note": "Strong pain relief in hospital",
+          "note_ur": "ہسپتال میں شدید درد کم کرنے کے لیے"
+        },
+        {
+          "name": "Antibiotics",
+          "brandName": "Various if infection present",
+          "note": "Prevents or treats infection",
+          "note_ur": "انفیکشن کو روکتا یا ٹھیک کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Go to hospital immediately",
+        "Nothing by mouth until directed",
+        "After recovery: avoid alcohol completely",
+        "Low-fat diet permanently"
+      ],
+      "homeCare_ur": [
+        "فوری ہسپتال جائیں",
+        "ڈاکٹر کی اجازت تک منہ سے کچھ نہ لیں",
+        "صحتیابی کے بعد شراب بالکل نہ پیئیں",
+        "ہمیشہ کم چکنائی والی خوراک کھائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "MEDICAL EMERGENCY - Requires hospitalization. Can be life-threatening. Common causes: gallstones and alcohol use in Pakistan",
+      "warning_ur": "طبی ایمرجنسی — ہسپتال میں داخلہ ضروری ہے۔ جان لیوا ہو سکتا ہے۔ پاکستان میں عام وجوہات: پتے کی پتھری اور شراب نوشی"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Kidney Stones (Gurday ki Patthari)",
+      "common_ur": "گردے کی پتھری",
+      "medical": "Renal Calculi / Nephrolithiasis",
+      "medical_ur": "گردے کی پتھری / نیفرولیتھیاسس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe pain in back or side (Renal colic)",
+      "Pain radiating to groin",
+      "Blood in urine",
+      "Nausea and vomiting",
+      "More common in hot climate due to dehydration"
+    ],
+    "symptoms_ur": [
+      "کمر یا پہلو میں شدید درد (گردے کا درد)",
+      "درد ران تک جاتا ہے",
+      "پیشاب میں خون",
+      "متلی اور قے",
+      "گرم موسم میں پانی کی کمی کی وجہ سے زیادہ عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Diclofenac",
+          "brandName": "Voltaren injection, Dicloran",
+          "note": "Best pain relief for kidney stone",
+          "note_ur": "گردے کی پتھری میں بہترین درد کی دوا"
+        },
+        {
+          "name": "Tamsulosin",
+          "brandName": "Urimax, Flomax",
+          "note": "Helps stone pass through ureter",
+          "note_ur": "پتھری کو نالی سے نکالنے میں مدد دیتا ہے"
+        },
+        {
+          "name": "Potassium Citrate",
+          "brandName": "Urocit-K",
+          "note": "Prevents stone formation",
+          "note_ur": "پتھری بننے سے روکتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Drink 3-4 liters water daily",
+        "Strain urine to catch stone",
+        "Apply heat pad on painful area",
+        "Reduce salt and protein intake"
+      ],
+      "homeCare_ur": [
+        "روزانہ ۳ سے ۴ لیٹر پانی پیئیں",
+        "پیشاب کو چھان کر پتھری پکڑیں",
+        "درد والی جگہ گرم سینک لگائیں",
+        "نمک اور پروٹین کم کھائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor urgently for pain management. Need ultrasound or CT scan. Large stones may need lithotripsy or surgery. Emergency if fever, unable to pass urine",
+      "warning_ur": "درد کے انتظام کے لیے فوری ڈاکٹر سے ملیں۔ الٹراساؤنڈ یا CT اسکین ضروری ہے۔ بڑی پتھریوں کو لیتھوٹرپسی یا آپریشن کی ضرورت ہو سکتی ہے۔ بخار یا پیشاب نہ آنے میں فوری علاج کروائیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "UTI (Peshab ki Nali ki Infection)",
+      "common_ur": "یو ٹی آئی (پیشاب کی نالی کا انفیکشن)",
+      "medical": "Urinary Tract Infection",
+      "medical_ur": "پیشاب کی نالی کا انفیکشن"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Burning sensation while urinating",
+      "Frequent urge to urinate",
+      "Lower abdominal pain",
+      "Cloudy or bloody urine",
+      "Common in women, hot weather increases risk"
+    ],
+    "symptoms_ur": [
+      "پیشاب کرتے وقت جلن",
+      "بار بار پیشاب کی حاجت",
+      "پیٹ کے نچلے حصے میں درد",
+      "پیشاب گدلا یا خونی",
+      "خواتین میں عام ہے، گرم موسم میں خطرہ بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ciprofloxacin",
+          "brandName": "Cipro, Ciprofloxacin",
+          "note": "First-line antibiotic for UTI",
+          "note_ur": "یو ٹی آئی کی پہلی پسند کی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Nitrofurantoin",
+          "brandName": "Furadantin, Macrobid",
+          "note": "Good for uncomplicated UTI",
+          "note_ur": "سادہ یو ٹی آئی کے لیے مفید"
+        },
+        {
+          "name": "Phenazopyridine",
+          "brandName": "Pyridium",
+          "note": "Relieves burning pain quickly",
+          "note_ur": "جلدی جلن کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Drink plenty of water - 2-3 liters daily",
+        "Urinate frequently - don't hold",
+        "Wipe front to back (for women)",
+        "Drink cranberry juice if available"
+      ],
+      "homeCare_ur": [
+        "خوب پانی پیئیں — روزانہ ۲ سے ۳ لیٹر",
+        "بار بار پیشاب کریں — روکیں نہیں",
+        "آگے سے پیچھے کی طرف صاف کریں (خواتین کے لیے)",
+        "کرینبیری جوس دستیاب ہو تو پیئیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if fever, back pain, blood in urine, or symptoms lasting more than 2 days. Pregnant women and men need urgent care",
+      "warning_ur": "اگر بخار، کمر درد، پیشاب میں خون ہو یا علامات ۲ دن سے زیادہ رہیں تو ڈاکٹر سے ملیں۔ حاملہ خواتین اور مردوں کو فوری علاج ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Hernia (Antar Ubhar Ana)",
+      "common_ur": "ہرنیا (آنت کا ابھرنا)",
+      "medical": "Inguinal/Umbilical Hernia",
+      "medical_ur": "inguinal/ناف کا ہرنیا"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Bulge in groin or navel area",
+      "Bulge increases with coughing or lifting",
+      "Aching or heavy feeling",
+      "Bulge disappears when lying down",
+      "Common in men doing heavy labor"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے یا ناف کی جگہ ابھار",
+      "کھانسی یا وزن اٹھانے سے ابھار بڑھ جاتا ہے",
+      "درد یا بھاری پن کا احساس",
+      "لیٹنے سے ابھار غائب ہو جاتا ہے",
+      "بھاری کام کرنے والے مردوں میں عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Pain relievers",
+          "brandName": "Paracetamol, Ibuprofen",
+          "note": "For mild discomfort only",
+          "note_ur": "صرف ہلکی تکلیف کے لیے"
+        },
+        {
+          "name": "Surgery required",
+          "brandName": "Hernia repair mesh",
+          "note": "Only cure is surgical repair",
+          "note_ur": "واحد علاج آپریشن ہے"
+        },
+        {
+          "name": "Antibiotics post-surgery",
+          "brandName": "Cephalexin, Augmentin",
+          "note": "Prevents infection after surgery",
+          "note_ur": "آپریشن کے بعد انفیکشن سے بچاتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Avoid heavy lifting",
+        "Support hernia with truss if surgery delayed",
+        "Treat chronic cough and constipation",
+        "Maintain healthy weight"
+      ],
+      "homeCare_ur": [
+        "بھاری سامان اٹھانے سے پرہیز کریں",
+        "اگر آپریشن میں دیری ہو تو ٹرس سے سہارا دیں",
+        "دائمی کھانسی اور قبض کا علاج کروائیں",
+        "صحت مند وزن برقرار رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Surgery is only cure. EMERGENCY if hernia becomes painful, red, can't be pushed back - means strangulation. Needs immediate surgery",
+      "warning_ur": "آپریشن ہی واحد علاج ہے۔ ایمرجنسی: اگر ہرنیا دردناک، سرخ ہو جائے یا واپس نہ جا سکے — اس کا مطلب خون کی فراہمی بند ہونا ہے۔ فوری آپریشن ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Worms (Peyt ke Keere)",
+      "common_ur": "پیٹ کے کیڑے",
+      "medical": "Intestinal Parasites / Helminthiasis",
+      "medical_ur": "آنتوں کے پرجیوی / ہیلمنتھیاسس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Abdominal pain and discomfort",
+      "Itching around anus at night",
+      "Visible worms in stool",
+      "Weight loss and poor appetite",
+      "Very common in Pakistan especially children"
+    ],
+    "symptoms_ur": [
+      "پیٹ میں درد اور بے چینی",
+      "رات کو مقعد کے گرد خارش",
+      "پاخانے میں کیڑے نظر آنا",
+      "وزن میں کمی اور بھوک نہ لگنا",
+      "پاکستان میں خاص طور پر بچوں میں بہت عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Mebendazole",
+          "brandName": "Vermox, Mebex",
+          "note": "Single dose treats most worms",
+          "note_ur": "ایک خوراک سے اکثر کیڑے ختم ہو جاتے ہیں"
+        },
+        {
+          "name": "Albendazole",
+          "brandName": "Zentel, Noworm",
+          "note": "Broad spectrum anti-worm medicine",
+          "note_ur": "وسیع اثر والی کیڑے مار دوا"
+        },
+        {
+          "name": "Pyrantel",
+          "brandName": "Pin-X, Pyrantel",
+          "note": "Alternative for pinworms",
+          "note_ur": "چھوٹے کیڑوں کے لیے متبادل دوا"
+        }
+      ],
+      "homeCare": [
+        "Wash hands before eating and after toilet",
+        "Keep fingernails short and clean",
+        "Wash fruits and vegetables thoroughly",
+        "Treat whole family at same time"
+      ],
+      "homeCare_ur": [
+        "کھانے سے پہلے اور بیت الخلاء کے بعد ہاتھ دھوئیں",
+        "ناخن چھوٹے اور صاف رکھیں",
+        "پھل اور سبزیاں اچھی طرح دھوئیں",
+        "پورے گھر والوں کا ایک ساتھ علاج کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if severe abdominal pain, blood in stool, or symptoms persist after treatment. Repeat treatment after 2 weeks",
+      "warning_ur": "اگر شدید پیٹ درد، پاخانے میں خون ہو یا علاج کے بعد بھی علامات رہیں تو ڈاکٹر سے ملیں۔ ۲ ہفتے بعد دوبارہ دوا دیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Crohn's Disease (Antar ki Soojan)",
+      "common_ur": "کرونز بیماری (آنتوں کی سوزش)",
+      "medical": "Crohn's Disease / IBD",
+      "medical_ur": "کرونز بیماری / آنتوں کی سوزشی بیماری"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Chronic diarrhea with abdominal pain",
+      "Weight loss and fatigue",
+      "Blood in stool",
+      "Fever and loss of appetite",
+      "Symptoms come and go (flare-ups)"
+    ],
+    "symptoms_ur": [
+      "پیٹ درد کے ساتھ دائمی دست",
+      "وزن میں کمی اور تھکاوٹ",
+      "پاخانے میں خون",
+      "بخار اور بھوک نہ لگنا",
+      "علامات آتی جاتی رہتی ہیں (flare-ups)"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Mesalamine",
+          "brandName": "Asacol, Pentasa",
+          "note": "Reduces intestinal inflammation",
+          "note_ur": "آنتوں کی سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Azathioprine",
+          "brandName": "Imuran, Azoran",
+          "note": "Immune suppressor for long-term control",
+          "note_ur": "طویل مدتی کنٹرول کے لیے قوت مدافعت کم کرنے والی دوا"
+        },
+        {
+          "name": "Prednisone",
+          "brandName": "Deltacortril, Wysolone",
+          "note": "Steroid for acute flare-ups",
+          "note_ur": "شدید دور میں سٹیرائیڈ"
+        }
+      ],
+      "homeCare": [
+        "Low-fiber diet during flare-ups",
+        "Avoid trigger foods (dairy, spicy foods)",
+        "Stress management essential",
+        "Regular follow-up with gastroenterologist"
+      ],
+      "homeCare_ur": [
+        "شدید دور میں کم ریشے والی خوراک کھائیں",
+        "تکلیف بڑھانے والی غذاؤں سے پرہیز کریں (دودھ، مسالہ دار)",
+        "ذہنی تناؤ کا انتظام ضروری ہے",
+        "معدے کے ماہر سے باقاعدہ فالو اپ کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires specialist care. Lifelong condition needing monitoring. Risk of complications like strictures and fistulas. Available at major hospitals",
+      "warning_ur": "ماہر علاج ضروری ہے۔ زندگی بھر نگرانی کی ضرورت ہے۔ پیچیدگیوں کا خطرہ جیسے تنگی اور نالی بننا۔ بڑے ہسپتالوں میں دستیاب ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Ulcerative Colitis (Badi Antar ka Zakham)",
+      "common_ur": "السریٹو کولائٹس (بڑی آنت کا زخم)",
+      "medical": "Ulcerative Colitis",
+      "medical_ur": "السریٹو کولائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Bloody diarrhea",
+      "Abdominal cramps and urgency",
+      "Inability to pass stool despite urgency",
+      "Weight loss and fatigue",
+      "Symptoms occur in episodes"
+    ],
+    "symptoms_ur": [
+      "خونی دست",
+      "پیٹ میں مروڑ اور فوری حاجت",
+      "حاجت کے باوجود پاخانہ نہ ہونا",
+      "وزن میں کمی اور تھکاوٹ",
+      "علامات دوروں میں آتی ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Mesalamine",
+          "brandName": "Asacol, Pentasa",
+          "note": "Reduces colon inflammation",
+          "note_ur": "بڑی آنت کی سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Sulfasalazine",
+          "brandName": "Azulfidine",
+          "note": "Anti-inflammatory for colon",
+          "note_ur": "بڑی آنت کے لیے سوزش مخالف دوا"
+        },
+        {
+          "name": "Infliximab",
+          "brandName": "Remicade",
+          "note": "Biologic for severe cases (expensive)",
+          "note_ur": "شدید حالات کے لیے بائیولوجک دوا (مہنگی)"
+        }
+      ],
+      "homeCare": [
+        "Low-residue diet during flare-ups",
+        "Keep food diary to identify triggers",
+        "Stay hydrated",
+        "Regular colonoscopy surveillance"
+      ],
+      "homeCare_ur": [
+        "شدید دور میں کم باقیات والی خوراک کھائیں",
+        "تکلیف بڑھانے والی غذاؤں کے لیے خوراک کا ریکارڈ رکھیں",
+        "کافی پانی پیئیں",
+        "باقاعدہ کولونوسکوپی کروائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires gastroenterologist care. Chronic condition with increased colon cancer risk. Emergency if severe bleeding or toxic megacolon",
+      "warning_ur": "معدے کے ماہر کی نگرانی ضروری ہے۔ دائمی بیماری جس میں آنت کے کینسر کا خطرہ زیادہ ہوتا ہے۔ شدید خون یا پیچیدگی میں فوری علاج کروائیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Diverticulitis (Antar ki Thailion ki Soojan)",
+      "common_ur": "ڈائیورٹیکیولائٹس (آنتوں کی تھیلیوں کی سوزش)",
+      "medical": "Diverticulitis",
+      "medical_ur": "ڈائیورٹیکیولائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain in lower left abdomen",
+      "Fever and chills",
+      "Nausea and vomiting",
+      "Change in bowel habits",
+      "Tenderness in abdomen"
+    ],
+    "symptoms_ur": [
+      "پیٹ کے نچلے بائیں حصے میں درد",
+      "بخار اور کپکپی",
+      "متلی اور قے",
+      "پاخانے کی عادت میں تبدیلی",
+      "پیٹ چھونے پر درد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ciprofloxacin",
+          "brandName": "Cipro",
+          "note": "Antibiotic for infection",
+          "note_ur": "انفیکشن کے لیے اینٹی بائیوٹک"
+        },
+        {
+          "name": "Metronidazole",
+          "brandName": "Flagyl, Metro",
+          "note": "Second antibiotic often combined",
+          "note_ur": "اکثر ساتھ ملا کر دی جانے والی دوسری اینٹی بائیوٹک"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief - avoid NSAIDs",
+          "note_ur": "درد کم کرتا ہے — NSAIDs سے پرہیز کریں"
+        }
+      ],
+      "homeCare": [
+        "Clear liquid diet for 2-3 days",
+        "Gradually add solid foods",
+        "High-fiber diet after recovery",
+        "Drink plenty of fluids"
+      ],
+      "homeCare_ur": [
+        "۲ سے ۳ دن شفاف مائع غذا لیں",
+        "آہستہ آہستہ ٹھوس کھانا شروع کریں",
+        "صحتیابی کے بعد ریشہ دار خوراک کھائیں",
+        "کافی پانی پیئیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis. Severe cases need hospitalization. Complications include abscess or perforation needing surgery",
+      "warning_ur": "مناسب تشخیص کے لیے ڈاکٹر سے ملیں۔ شدید حالات میں ہسپتال میں داخلہ ضروری ہے۔ پیچیدگیوں میں پھوڑا یا سوراخ شامل ہیں جن میں آپریشن ضروری ہوتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Celiac Disease (Gluten ki Allergy)",
+      "common_ur": "سیلیک بیماری (گلوٹن سے الرجی)",
+      "medical": "Celiac Disease",
+      "medical_ur": "سیلیک بیماری"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Chronic diarrhea after eating wheat products",
+      "Bloating and gas",
+      "Weight loss and malnutrition",
+      "Fatigue and weakness",
+      "Triggered by wheat, barley, rye (roti, naan, bread)"
+    ],
+    "symptoms_ur": [
+      "گندم کی مصنوعات کھانے کے بعد دائمی دست",
+      "پیٹ پھولنا اور گیس",
+      "وزن میں کمی اور غذائی کمی",
+      "تھکاوٹ اور کمزوری",
+      "گندم، جَو اور رائی سے شروع ہوتا ہے (روٹی، نان، ڈبل روٹی)"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gluten-free diet",
+          "brandName": "Only treatment - no medicine",
+          "note": "Must avoid all wheat products permanently",
+          "note_ur": "تمام گندم کی مصنوعات ہمیشہ کے لیے چھوڑنی ہوں گی"
+        },
+        {
+          "name": "Multivitamins",
+          "brandName": "Centrum, Becosules",
+          "note": "Supplements for malabsorption",
+          "note_ur": "جذب نہ ہونے کی صورت میں سپلیمنٹ"
+        },
+        {
+          "name": "Iron supplements",
+          "brandName": "Ferrous sulfate, Ferobin",
+          "note": "For anemia from malabsorption",
+          "note_ur": "جذب نہ ہونے کی وجہ سے خون کی کمی کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Strict gluten-free diet - no roti, naan, bread",
+        "Eat rice, corn, potatoes instead",
+        "Read food labels carefully",
+        "Cook separately to avoid contamination"
+      ],
+      "homeCare_ur": [
+        "سختی سے گلوٹن فری خوراک — روٹی، نان، ڈبل روٹی بالکل نہیں",
+        "اس کی جگہ چاول، مکئی اور آلو کھائیں",
+        "کھانے کے لیبل غور سے پڑھیں",
+        "آلودگی سے بچنے کے لیے الگ برتنوں میں پکائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs blood tests and possible biopsy for diagnosis. Lifelong gluten-free diet essential. Consult dietitian for meal planning",
+      "warning_ur": "تشخیص کے لیے خون کے ٹیسٹ اور ممکنہ بایوپسی ضروری ہے۔ زندگی بھر گلوٹن فری خوراک لازمی ہے۔ غذائی ماہر سے مشورہ کریں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Abdominal TB (Peyt ka TB)",
+      "common_ur": "پیٹ کا ٹی بی",
+      "medical": "Abdominal Tuberculosis",
+      "medical_ur": "پیٹ کا تپِ دق"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Chronic abdominal pain",
+      "Weight loss and night sweats",
+      "Low-grade fever",
+      "Abdominal swelling",
+      "Common in Pakistan"
+    ],
+    "symptoms_ur": [
+      "دائمی پیٹ درد",
+      "وزن میں کمی اور رات کو پسینہ آنا",
+      "ہلکا بخار",
+      "پیٹ کا پھولنا",
+      "پاکستان میں عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Rifampicin",
+          "brandName": "Rifadin, Rimactane",
+          "note": "First-line TB drug - 6-9 months course",
+          "note_ur": "ٹی بی کی پہلی دوا — ۶ سے ۹ ماہ کا کورس"
+        },
+        {
+          "name": "Isoniazid",
+          "brandName": "INH, Isonicid",
+          "note": "Key anti-TB medication",
+          "note_ur": "اہم ٹی بی دوا"
+        },
+        {
+          "name": "Pyrazinamide",
+          "brandName": "PZA",
+          "note": "Part of TB treatment regimen",
+          "note_ur": "ٹی بی علاج کے نظام کا حصہ"
+        },
+        {
+          "name": "Ethambutol",
+          "brandName": "Myambutol",
+          "note": "Fourth drug in TB combination",
+          "note_ur": "ٹی بی کے مجموعے میں چوتھی دوا"
+        }
+      ],
+      "homeCare": [
+        "Take medicines regularly - NEVER miss doses",
+        "Nutritious high-protein diet",
+        "Complete 6-9 months treatment course",
+        "Regular follow-up essential"
+      ],
+      "homeCare_ur": [
+        "دوائیں باقاعدگی سے لیں — کبھی ناغہ نہ کریں",
+        "غذائیت سے بھرپور اور پروٹین والی خوراک کھائیں",
+        "۶ سے ۹ ماہ کا مکمل علاج کریں",
+        "باقاعدہ فالو اپ ضروری ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs proper diagnosis with tests. FREE treatment at government TB centers. Must complete full course to prevent resistance",
+      "warning_ur": "فوری — ٹیسٹ سے مناسب تشخیص ضروری ہے۔ سرکاری ٹی بی مراکز میں مفت علاج۔ مزاحمت روکنے کے لیے مکمل کورس لازمی ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Ascites (Peyt mein Paani)",
+      "common_ur": "پیٹ میں پانی (اسائٹس)",
+      "medical": "Ascites",
+      "medical_ur": "اسائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Swollen abdomen",
+      "Weight gain",
+      "Shortness of breath",
+      "Discomfort in abdomen",
+      "Caused by liver disease, heart failure, or cancer"
+    ],
+    "symptoms_ur": [
+      "پیٹ پھول جانا",
+      "وزن میں اضافہ",
+      "سانس پھولنا",
+      "پیٹ میں بے چینی",
+      "جگر کی بیماری، دل کی ناکامی یا کینسر سے ہوتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Furosemide",
+          "brandName": "Lasix, Frusenex",
+          "note": "Water pill to remove fluid",
+          "note_ur": "پانی نکالنے کی گولی"
+        },
+        {
+          "name": "Spironolactone",
+          "brandName": "Aldactone, Spirolact",
+          "note": "Potassium-sparing diuretic",
+          "note_ur": "پوٹاشیم محفوظ رکھنے والا پیشاب آور"
+        },
+        {
+          "name": "Treatment of underlying cause",
+          "brandName": "Various",
+          "note": "Depends on cause - liver, heart, etc",
+          "note_ur": "وجہ پر منحصر — جگر، دل وغیرہ"
+        }
+      ],
+      "homeCare": [
+        "Strict low-salt diet",
+        "Fluid restriction as advised",
+        "Monitor weight daily",
+        "Elevate legs when sitting"
+      ],
+      "homeCare_ur": [
+        "سختی سے کم نمک والی خوراک کھائیں",
+        "ہدایت کے مطابق پانی محدود کریں",
+        "روزانہ وزن چیک کریں",
+        "بیٹھتے وقت ٹانگیں اوپر رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs urgent medical evaluation to find cause. May need paracentesis (fluid removal). Sign of serious underlying disease",
+      "warning_ur": "وجہ جاننے کے لیے فوری طبی معائنہ ضروری ہے۔ پیراسینٹیسس (پانی نکالنا) کی ضرورت ہو سکتی ہے۔ کسی سنگین بیماری کی علامت ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Peritonitis (Peyt ki Jhilli ki Soojan)",
+      "common_ur": "پیٹ کی جھلی کی سوزش (پیریٹونائٹس)",
+      "medical": "Peritonitis",
+      "medical_ur": "پیریٹونائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe abdominal pain all over",
+      "Abdomen rigid and tender",
+      "High fever and chills",
+      "Nausea and vomiting",
+      "Unable to pass stool or gas"
+    ],
+    "symptoms_ur": [
+      "پورے پیٹ میں شدید درد",
+      "پیٹ سخت اور چھونے سے دردناک",
+      "تیز بخار اور کپکپی",
+      "متلی اور قے",
+      "پاخانہ یا گیس نہیں نکل پاتی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ceftriaxone",
+          "brandName": "Rocephin, Cefaxone",
+          "note": "IV antibiotic in hospital",
+          "note_ur": "ہسپتال میں نس کے ذریعے اینٹی بائیوٹک"
+        },
+        {
+          "name": "Metronidazole",
+          "brandName": "Flagyl IV",
+          "note": "Second antibiotic for coverage",
+          "note_ur": "دوسری اینٹی بائیوٹک"
+        },
+        {
+          "name": "Pain medications",
+          "brandName": "Morphine, Pethidine",
+          "note": "Strong pain relief in hospital",
+          "note_ur": "ہسپتال میں شدید درد کم کرنے کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Call 1122 or go to emergency immediately",
+        "Nothing by mouth",
+        "Do not take painkillers before hospital",
+        "Lie still and stay calm"
+      ],
+      "homeCare_ur": [
+        "1122 پر کال کریں یا فوری ایمرجنسی جائیں",
+        "منہ سے کچھ نہ لیں",
+        "ہسپتال سے پہلے درد کی دوا نہ لیں",
+        "لیٹے رہیں اور پرسکون رہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "LIFE-THREATENING EMERGENCY - Needs immediate surgery. Can be fatal if delayed. Usually caused by perforated appendix, ulcer, or diverticulitis",
+      "warning_ur": "جان لیوا ایمرجنسی — فوری آپریشن ضروری ہے۔ دیر سے موت ہو سکتی ہے۔ عام طور پر پھٹے ہوئے اپینڈکس، السر یا ڈائیورٹیکیولائٹس سے ہوتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Lactose Intolerance (Doodh ki Allergy)",
+      "common_ur": "لیکٹوز عدم برداشت (دودھ سے الرجی)",
+      "medical": "Lactose Intolerance",
+      "medical_ur": "لیکٹوز عدم برداشت"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Bloating and gas after dairy products",
+      "Diarrhea after milk consumption",
+      "Abdominal cramps",
+      "Nausea",
+      "Common in South Asian population"
+    ],
+    "symptoms_ur": [
+      "دودھ کی مصنوعات کے بعد پیٹ پھولنا اور گیس",
+      "دودھ پینے کے بعد دست",
+      "پیٹ میں مروڑ",
+      "متلی",
+      "جنوبی ایشیائی آبادی میں عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Lactase enzyme",
+          "brandName": "Lactaid, Lactase drops",
+          "note": "Take before consuming dairy",
+          "note_ur": "دودھ کی مصنوعات سے پہلے لیں"
+        },
+        {
+          "name": "Probiotics",
+          "brandName": "Bifilac, Darolac",
+          "note": "May help with symptoms",
+          "note_ur": "علامات میں مدد دے سکتا ہے"
+        },
+        {
+          "name": "Calcium supplements",
+          "brandName": "Caltrate, Calcium tablets",
+          "note": "If avoiding all dairy",
+          "note_ur": "اگر تمام دودھ کی مصنوعات چھوڑنا ہوں"
+        }
+      ],
+      "homeCare": [
+        "Avoid milk and dairy products",
+        "Try lactose-free milk or yogurt",
+        "Small amounts may be tolerated",
+        "Get calcium from other sources (sardines, spinach)"
+      ],
+      "homeCare_ur": [
+        "دودھ اور دودھ کی مصنوعات سے پرہیز کریں",
+        "لیکٹوز فری دودھ یا دہی آزمائیں",
+        "تھوڑی مقدار برداشت ہو سکتی ہے",
+        "کیلشیم دوسرے ذرائع سے لیں (مچھلی، پالک)"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if symptoms severe or to rule out other conditions. Usually manageable with dietary changes",
+      "warning_ur": "اگر علامات شدید ہوں یا دیگر بیماریوں کو رد کرنا ہو تو ڈاکٹر سے ملیں۔ عام طور پر خوراک میں تبدیلی سے قابو پایا جا سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Colon Cancer (Badi Antar ka Cancer)",
+      "common_ur": "بڑی آنت کا کینسر",
+      "medical": "Colorectal Cancer",
+      "medical_ur": "کولوریکٹل کینسر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Change in bowel habits lasting weeks",
+      "Blood in stool",
+      "Abdominal pain and cramps",
+      "Unexplained weight loss",
+      "Fatigue and weakness"
+    ],
+    "symptoms_ur": [
+      "ہفتوں سے پاخانے کی عادت میں تبدیلی",
+      "پاخانے میں خون",
+      "پیٹ درد اور مروڑ",
+      "بغیر وجہ وزن میں کمی",
+      "تھکاوٹ اور کمزوری"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Chemotherapy",
+          "brandName": "FOLFOX, FOLFIRI regimens",
+          "note": "Specific drugs based on stage",
+          "note_ur": "مرحلے کے مطابق مخصوص دوائیں"
+        },
+        {
+          "name": "Targeted therapy",
+          "brandName": "Bevacizumab, Cetuximab",
+          "note": "For advanced cases",
+          "note_ur": "ترقی یافتہ حالات کے لیے"
+        },
+        {
+          "name": "Pain management",
+          "brandName": "Morphine, Tramadol",
+          "note": "For symptom control",
+          "note_ur": "علامات پر قابو پانے کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Nutritious diet - high fiber after treatment",
+        "Regular exercise as tolerated",
+        "Avoid red and processed meats",
+        "Strong family support essential"
+      ],
+      "homeCare_ur": [
+        "غذائیت سے بھرپور خوراک — علاج کے بعد ریشہ دار",
+        "برداشت کے مطابق باقاعدہ ورزش کریں",
+        "سرخ اور پروسیسڈ گوشت سے پرہیز کریں",
+        "خاندانی سہارا ضروری ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Any rectal bleeding or persistent change in bowel habits needs colonoscopy. Screening recommended after 50. Treatment available at SKMCH (free), AKU",
+      "warning_ur": "فوری — مقعد سے خون یا پاخانے کی عادت میں مستقل تبدیلی پر کولونوسکوپی ضروری ہے۔ ۵۰ سال کے بعد اسکریننگ تجویز کی جاتی ہے۔ SKMCH (مفت) اور AKU میں علاج دستیاب ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Amoebic Dysentery (Khoon wali Dast)",
+      "common_ur": "امیبی پیچش (خون والے دست)",
+      "medical": "Amoebiasis",
+      "medical_ur": "امیبیاسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Bloody diarrhea with mucus",
+      "Abdominal cramps",
+      "Fever and chills",
+      "Weight loss",
+      "Common with contaminated water in Pakistan"
+    ],
+    "symptoms_ur": [
+      "بلغم کے ساتھ خونی دست",
+      "پیٹ میں مروڑ",
+      "بخار اور کپکپی",
+      "وزن میں کمی",
+      "پاکستان میں آلودہ پانی سے عام ہوتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Metronidazole",
+          "brandName": "Flagyl, Metro",
+          "note": "First-line treatment for amoeba",
+          "note_ur": "امیبا کا پہلا علاج"
+        },
+        {
+          "name": "Tinidazole",
+          "brandName": "Fasigyn, Tindamax",
+          "note": "Alternative single-dose treatment",
+          "note_ur": "متبادل ایک خوراکی علاج"
+        },
+        {
+          "name": "Diloxanide",
+          "brandName": "Furamide",
+          "note": "Eliminates cysts from intestine",
+          "note_ur": "آنتوں سے سسٹ ختم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Drink boiled or filtered water only",
+        "Maintain strict hand hygiene",
+        "Avoid raw vegetables from street vendors",
+        "Complete full antibiotic course"
+      ],
+      "homeCare_ur": [
+        "صرف ابلا یا فلٹر شدہ پانی پیئیں",
+        "ہاتھوں کی صفائی کا سختی سے خیال رکھیں",
+        "سڑک کے ریڑھی بانوں سے کچی سبزیاں نہ لیں",
+        "پوری اینٹی بائیوٹک کورس مکمل کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs stool test for diagnosis. Can cause liver abscess if untreated. Very common in Pakistan during summer",
+      "warning_ur": "تشخیص کے لیے پاخانے کا ٹیسٹ ضروری ہے۔ علاج نہ ہونے پر جگر میں پھوڑا ہو سکتا ہے۔ پاکستان میں گرمی میں بہت عام ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Ovarian Cyst (Bachadan ki Thaili)",
+      "common_ur": "بیضہ دانی کی رسولی",
+      "medical": "Ovarian Cyst",
+      "medical_ur": "اووریئن سسٹ"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Lower abdominal pain on one side",
+      "Bloating and fullness",
+      "Pain during periods",
+      "Irregular menstruation",
+      "Pain during intercourse"
+    ],
+    "symptoms_ur": [
+      "ایک طرف پیٹ کے نچلے حصے میں درد",
+      "پیٹ پھولنا اور بھاری پن",
+      "ماہواری کے دوران درد",
+      "بے قاعدہ ماہواری",
+      "ہمبستری کے دوران درد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Birth control pills",
+          "brandName": "Diane, Yasmin",
+          "note": "Prevents new cyst formation",
+          "note_ur": "نئی رسولی بننے سے روکتا ہے"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain management",
+          "note_ur": "درد کم کرنے کے لیے"
+        },
+        {
+          "name": "Surgery if needed",
+          "brandName": "Laparoscopy",
+          "note": "For large or persistent cysts",
+          "note_ur": "بڑی یا مستقل رسولی کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Apply heat pad on lower abdomen",
+        "Regular ultrasound monitoring",
+        "Maintain healthy weight",
+        "Avoid strenuous activity if large cyst"
+      ],
+      "homeCare_ur": [
+        "پیٹ کے نچلے حصے پر گرم سینک لگائیں",
+        "باقاعدہ الٹراساؤنڈ کروائیں",
+        "صحت مند وزن برقرار رکھیں",
+        "بڑی رسولی میں سخت ورزش سے پرہیز کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See gynecologist for ultrasound. EMERGENCY if severe sudden pain (may be twisted cyst), fever, or dizziness - needs immediate surgery",
+      "warning_ur": "الٹراساؤنڈ کے لیے ماہر امراض نسواں سے ملیں۔ ایمرجنسی: اچانک شدید درد (مڑی ہوئی رسولی)، بخار یا چکر — فوری آپریشن ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Pelvic Inflammatory Disease (Bachadan ki Soojan)",
+      "common_ur": "پیڑو کی سوزشی بیماری (PID)",
+      "medical": "Pelvic Inflammatory Disease (PID)",
+      "medical_ur": "پیلوک انفلیمیٹری ڈیزیز"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Lower abdominal pain",
+      "Abnormal vaginal discharge",
+      "Fever and chills",
+      "Pain during intercourse",
+      "Irregular periods"
+    ],
+    "symptoms_ur": [
+      "پیٹ کے نچلے حصے میں درد",
+      "غیر معمولی اندامِ نہانی سے رطوبت",
+      "بخار اور کپکپی",
+      "ہمبستری کے دوران درد",
+      "بے قاعدہ ماہواری"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ceftriaxone",
+          "brandName": "Rocephin, Cefaxone",
+          "note": "Injectable antibiotic",
+          "note_ur": "انجیکشن کی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Doxycycline",
+          "brandName": "Vibramycin, Doxy",
+          "note": "Oral antibiotic for 14 days",
+          "note_ur": "۱۴ دن کی زبانی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Metronidazole",
+          "brandName": "Flagyl, Metro",
+          "note": "Additional coverage",
+          "note_ur": "اضافی تحفظ"
+        }
+      ],
+      "homeCare": [
+        "Complete full antibiotic course",
+        "Partner also needs treatment",
+        "Avoid intercourse during treatment",
+        "Rest and adequate nutrition"
+      ],
+      "homeCare_ur": [
+        "اینٹی بائیوٹک کا پورا کورس مکمل کریں",
+        "ساتھی کا علاج بھی ضروری ہے",
+        "علاج کے دوران ہمبستری سے پرہیز کریں",
+        "آرام کریں اور مناسب غذا لیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs immediate treatment to prevent infertility. Can cause permanent damage to reproductive organs. See gynecologist",
+      "warning_ur": "فوری — بانجھ پن سے بچنے کے لیے فوری علاج ضروری ہے۔ تولیدی اعضاء کو مستقل نقصان ہو سکتا ہے۔ ماہر امراض نسواں سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Ectopic Pregnancy (Tube mein Hamal)",
+      "common_ur": "ایکٹوپک حمل (نالی میں حمل)",
+      "medical": "Ectopic Pregnancy",
+      "medical_ur": "ایکٹوپک حمل"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Sharp abdominal pain on one side",
+      "Vaginal bleeding",
+      "Missed period",
+      "Shoulder tip pain",
+      "Dizziness or fainting"
+    ],
+    "symptoms_ur": [
+      "ایک طرف پیٹ میں تیز درد",
+      "اندامِ نہانی سے خون بہنا",
+      "ماہواری کا نہ آنا",
+      "کندھے کی نوک میں درد",
+      "چکر آنا یا بے ہوشی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Methotrexate",
+          "brandName": "Methotrexate injection",
+          "note": "Medical treatment for early cases",
+          "note_ur": "ابتدائی حالات کا طبی علاج"
+        },
+        {
+          "name": "Surgery required",
+          "brandName": "Laparoscopy or laparotomy",
+          "note": "Emergency surgery for rupture",
+          "note_ur": "پھٹنے پر ایمرجنسی آپریشن"
+        },
+        {
+          "name": "Pain medications",
+          "brandName": "As needed in hospital",
+          "note": "Post-procedure pain management",
+          "note_ur": "عمل کے بعد درد کا انتظام"
+        }
+      ],
+      "homeCare": [
+        "Go to emergency immediately",
+        "Do not eat or drink",
+        "Lie down and stay calm",
+        "Someone should accompany you"
+      ],
+      "homeCare_ur": [
+        "فوری ایمرجنسی جائیں",
+        "کچھ نہ کھائیں پیئیں",
+        "لیٹ جائیں اور پرسکون رہیں",
+        "کوئی ساتھ ہونا چاہیے"
+      ],
+      "seeDoctor": true,
+      "warning": "LIFE-THREATENING EMERGENCY - Can rupture and cause internal bleeding. Any pregnant woman with abdominal pain needs urgent evaluation",
+      "warning_ur": "جان لیوا ایمرجنسی — پھٹ کر اندرونی خون بہہ سکتا ہے۔ پیٹ درد والی کسی بھی حاملہ خاتون کو فوری معائنہ ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Endometriosis (Bachadan ka Tissue Phailna)",
+      "common_ur": "اینڈومیٹریوسس (رحم کا ٹشو پھیلنا)",
+      "medical": "Endometriosis",
+      "medical_ur": "اینڈومیٹریوسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Severe menstrual cramps",
+      "Chronic pelvic pain",
+      "Pain during intercourse",
+      "Heavy periods",
+      "Difficulty getting pregnant"
+    ],
+    "symptoms_ur": [
+      "شدید ماہواری کا درد",
+      "دائمی پیڑو کا درد",
+      "ہمبستری کے دوران درد",
+      "بھاری ماہواری",
+      "حاملہ ہونے میں دشواری"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain management",
+          "note_ur": "درد کم کرنے کے لیے"
+        },
+        {
+          "name": "Birth control pills",
+          "brandName": "Diane, Yasmin",
+          "note": "Reduces symptoms by controlling hormones",
+          "note_ur": "ہارمون کنٹرول کر کے علامات کم کرتا ہے"
+        },
+        {
+          "name": "GnRH agonists",
+          "brandName": "Lupron, Zoladex",
+          "note": "For severe cases (expensive)",
+          "note_ur": "شدید حالات کے لیے (مہنگی دوا)"
+        }
+      ],
+      "homeCare": [
+        "Heat therapy for pain",
+        "Regular exercise",
+        "Anti-inflammatory diet",
+        "Support groups helpful"
+      ],
+      "homeCare_ur": [
+        "درد کے لیے گرم سینک",
+        "باقاعدہ ورزش",
+        "سوزش مخالف خوراک",
+        "سپورٹ گروپ مددگار ہوتے ہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires gynecologist care. Can cause infertility. Diagnosis confirmed by laparoscopy. Available at major hospitals",
+      "warning_ur": "ماہر امراض نسواں کی نگرانی ضروری ہے۔ بانجھ پن کا سبب بن سکتی ہے۔ لیپروسکوپی سے تشخیص ہوتی ہے۔ بڑے ہسپتالوں میں دستیاب ہے"
+    }
+  },
+  {
+    "bodyPart": "Abdomen",
+    "disease": {
+      "common": "Abdominal Aortic Aneurysm (Peyt ki Bari Nas ka Phoolna)",
+      "common_ur": "پیٹ کی بڑی نس کا پھولنا (AAA)",
+      "medical": "Abdominal Aortic Aneurysm (AAA)",
+      "medical_ur": "پیٹ کی شہ رگ کا پھولنا"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Pulsating feeling in abdomen",
+      "Deep constant abdominal pain",
+      "Back pain",
+      "Often no symptoms until rupture",
+      "Risk factors: smoking, high BP, age over 60"
+    ],
+    "symptoms_ur": [
+      "پیٹ میں دھڑکن کا احساس",
+      "پیٹ میں گہرا اور مسلسل درد",
+      "کمر درد",
+      "اکثر پھٹنے تک کوئی علامت نہیں",
+      "خطرے کے عوامل: سگریٹ، ہائی بلڈ پریشر، ۶۰ سال سے زیادہ عمر"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Beta-blockers",
+          "brandName": "Metoprolol, Atenolol",
+          "note": "Reduces pressure on aneurysm",
+          "note_ur": "پھولی ہوئی نس پر دباؤ کم کرتا ہے"
+        },
+        {
+          "name": "Statins",
+          "brandName": "Atorvastatin, Rosuvastatin",
+          "note": "Prevents progression",
+          "note_ur": "بیماری کو بڑھنے سے روکتا ہے"
+        },
+        {
+          "name": "Surgery required",
+          "brandName": "Open repair or endovascular",
+          "note": "For large aneurysms (>5.5cm)",
+          "note_ur": "بڑے پھولاؤ (۵.۵ سینٹی میٹر سے زیادہ) کے لیے آپریشن"
+        }
+      ],
+      "homeCare": [
+        "Quit smoking immediately",
+        "Control blood pressure strictly",
+        "Regular ultrasound monitoring",
+        "Avoid heavy lifting"
+      ],
+      "homeCare_ur": [
+        "فوری سگریٹ چھوڑ دیں",
+        "بلڈ پریشر سختی سے کنٹرول کریں",
+        "باقاعدہ الٹراساؤنڈ کروائیں",
+        "بھاری سامان اٹھانے سے پرہیز کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "EMERGENCY if sudden severe abdominal/back pain - may be rupture. Needs immediate surgery. Men over 65 who smoked should get screening ultrasound",
+      "warning_ur": "ایمرجنسی: اچانک شدید پیٹ یا کمر درد — پھٹنے کی علامت ہو سکتی ہے۔ فوری آپریشن ضروری ہے۔ سگریٹ پینے والے ۶۵ سال سے زیادہ مردوں کو اسکریننگ الٹراساؤنڈ کروانا چاہیے"
+    }
+  }
+]

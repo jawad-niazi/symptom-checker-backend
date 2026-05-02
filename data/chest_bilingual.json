@@ -1,0 +1,1868 @@
+[
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Chest Infection (Seene ki Khansi)",
+      "common_ur": "سینے کا انفیکشن (سینے کی کھانسی)",
+      "medical": "Acute Bronchitis",
+      "medical_ur": "شدید برونکائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Persistent cough with phlegm",
+      "Chest tightness and discomfort",
+      "Wheezing sound when breathing",
+      "Mild fever and fatigue",
+      "Worsens during winter and foggy weather"
+    ],
+    "symptoms_ur": [
+      "بلغم کے ساتھ مسلسل کھانسی",
+      "سینے میں جکڑن اور بے چینی",
+      "سانس لیتے وقت سیٹی جیسی آواز",
+      "ہلکا بخار اور تھکاوٹ",
+      "سردی اور کہرے کے موسم میں بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Amoxicillin",
+          "brandName": "Amoxil, Mox",
+          "note": "Antibiotic for bacterial infection",
+          "note_ur": "بیکٹیریل انفیکشن کے لیے اینٹی بائیوٹک"
+        },
+        {
+          "name": "Bromhexine",
+          "brandName": "Bisolvon, Mucolator",
+          "note": "Helps loosen and expel phlegm",
+          "note_ur": "بلغم کو پتلا کر کے نکالنے میں مدد دیتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Calpol",
+          "note": "Reduces fever and chest discomfort",
+          "note_ur": "بخار اور سینے کی تکلیف کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Steam inhalation 2-3 times daily",
+        "Drink warm water and soups frequently",
+        "Rest and avoid cold exposure",
+        "Use humidifier in room if air is dry"
+      ],
+      "homeCare_ur": [
+        "دن میں ۲ سے ۳ بار بھاپ لیں",
+        "گرم پانی اور یخنی بار بار پیئیں",
+        "آرام کریں اور ٹھنڈ سے بچیں",
+        "اگر ہوا خشک ہو تو کمرے میں humidifier استعمال کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if breathing becomes difficult, fever is high, or cough lasts more than 3 weeks",
+      "warning_ur": "اگر سانس لینے میں دشواری، تیز بخار ہو یا کھانسی ۳ ہفتوں سے زیادہ رہے تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Asthma Attack (Dama)",
+      "common_ur": "دمہ کا دورہ",
+      "medical": "Bronchial Asthma",
+      "medical_ur": "برونکیل دمہ"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Difficulty breathing and shortness of breath",
+      "Wheezing sound in chest",
+      "Chest tightness",
+      "Coughing especially at night",
+      "Triggered by dust, pollution, cold air, smoke"
+    ],
+    "symptoms_ur": [
+      "سانس لینے میں دشواری اور سانس پھولنا",
+      "سینے میں سیٹی جیسی آواز",
+      "سینے میں جکڑن",
+      "خاص طور پر رات کو کھانسی",
+      "دھول، آلودگی، ٹھنڈی ہوا اور دھوئیں سے شروع ہوتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Salbutamol Inhaler",
+          "brandName": "Ventolin, Asthalin",
+          "note": "Quick relief inhaler - use during attack",
+          "note_ur": "جلد آرام دینے والا inhaler — دورے کے وقت استعمال کریں"
+        },
+        {
+          "name": "Budesonide Inhaler",
+          "brandName": "Pulmicort, Budecort",
+          "note": "Preventive steroid inhaler - use daily",
+          "note_ur": "روک تھام کا سٹیرائیڈ inhaler — روزانہ استعمال کریں"
+        },
+        {
+          "name": "Montelukast",
+          "brandName": "Singulair, Montair",
+          "note": "Tablet for long-term asthma control",
+          "note_ur": "طویل مدتی دمہ کنٹرول کے لیے گولی"
+        }
+      ],
+      "homeCare": [
+        "Always keep inhaler with you",
+        "Avoid dust, smoke, and pollution",
+        "Wear mask in dusty or polluted areas",
+        "Practice breathing exercises daily"
+      ],
+      "homeCare_ur": [
+        "ہمیشہ inhaler ساتھ رکھیں",
+        "دھول، دھواں اور آلودگی سے بچیں",
+        "گرد آلود یا آلودہ جگہوں پر ماسک پہنیں",
+        "روزانہ سانس کی مشقیں کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Go to emergency if severe breathlessness, bluish lips, or relief inhaler not helping. Call 1122 if needed",
+      "warning_ur": "شدید سانس پھولنے، ہونٹ نیلے پڑنے یا inhaler سے آرام نہ آنے پر فوری ایمرجنسی جائیں۔ ضرورت ہو تو 1122 پر کال کریں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Heart Attack (Dil ka Daura)",
+      "common_ur": "دل کا دورہ",
+      "medical": "Myocardial Infarction",
+      "medical_ur": "مایوکارڈیل انفارکشن"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe crushing chest pain in center",
+      "Pain radiating to left arm, jaw, or back",
+      "Shortness of breath",
+      "Sweating and nausea",
+      "Feeling of impending doom"
+    ],
+    "symptoms_ur": [
+      "سینے کے بیچ میں شدید دبانے والا درد",
+      "درد بائیں بازو، جبڑے یا کمر تک جاتا ہے",
+      "سانس پھولنا",
+      "پسینہ آنا اور متلی",
+      "موت کا خوف یا بہت بری لگنے کا احساس"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin, Aspirin",
+          "note": "Chew 300mg immediately during attack",
+          "note_ur": "دورے کے وقت فوری ۳۰۰ ملی گرام چبائیں"
+        },
+        {
+          "name": "Clopidogrel",
+          "brandName": "Plavix, Clopilet",
+          "note": "Blood thinner to prevent further clots",
+          "note_ur": "مزید خون کے لوتھڑے روکنے کے لیے خون پتلا کرنے والی دوا"
+        },
+        {
+          "name": "Atorvastatin",
+          "brandName": "Lipitor, Atorva",
+          "note": "Cholesterol medication for prevention",
+          "note_ur": "کولیسٹرول کم کرنے اور بچاؤ کی دوا"
+        }
+      ],
+      "homeCare": [
+        "Call 1122 or Edhi ambulance IMMEDIATELY",
+        "Make person sit comfortably and rest",
+        "Loosen tight clothing",
+        "Do NOT give water or food"
+      ],
+      "homeCare_ur": [
+        "فوری 1122 یا ایدھی ایمبولینس کو کال کریں",
+        "مریض کو آرام سے بٹھائیں",
+        "تنگ کپڑے ڈھیلے کریں",
+        "پانی یا کھانا بالکل نہ دیں"
+      ],
+      "seeDoctor": true,
+      "warning": "LIFE-THREATENING EMERGENCY - Rush to nearest hospital with cardiac care (PIC, NICVD, Tabba, AKU). Time is critical - every minute matters!",
+      "warning_ur": "جان لیوا ایمرجنسی — فوری قریبی ہسپتال جائیں (PIC، NICVD، Tabba، AKU)۔ وقت بہت اہم ہے — ہر منٹ قیمتی ہے!"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Pneumonia (Phepron ki Soojan)",
+      "common_ur": "نمونیہ (پھیپھڑوں کی سوزش)",
+      "medical": "Pneumonia",
+      "medical_ur": "نمونیہ"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "High fever with shaking chills",
+      "Cough with yellow, green, or bloody mucus",
+      "Sharp chest pain when breathing deeply",
+      "Rapid breathing and shortness of breath",
+      "More common in winter and rainy season"
+    ],
+    "symptoms_ur": [
+      "کپکپی کے ساتھ تیز بخار",
+      "پیلے، سبز یا خونی بلغم کے ساتھ کھانسی",
+      "گہری سانس لینے پر تیز سینے کا درد",
+      "تیز سانس اور سانس پھولنا",
+      "سردی اور بارش کے موسم میں زیادہ عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Azithromycin",
+          "brandName": "Zithromax, Azee",
+          "note": "Antibiotic for bacterial pneumonia",
+          "note_ur": "بیکٹیریل نمونیہ کی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Ceftriaxone",
+          "brandName": "Rocephin, Cefaxone",
+          "note": "Injectable antibiotic for severe cases",
+          "note_ur": "شدید حالات میں انجیکشن کی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Reduces fever and pain",
+          "note_ur": "بخار اور درد کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Complete bed rest essential",
+        "Drink plenty of warm fluids",
+        "Take all medicines as prescribed - full course",
+        "Use pillows to sleep in elevated position"
+      ],
+      "homeCare_ur": [
+        "مکمل بستر آرام ضروری ہے",
+        "خوب گرم پانی پیئیں",
+        "تمام دوائیں تجویز کردہ طریقے سے لیں — پورا کورس",
+        "تکیوں سے سر اونچا کر کے سوئیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs immediate medical attention. Elderly, children, and those with diabetes or heart disease need hospitalization",
+      "warning_ur": "فوری — فوری طبی توجہ ضروری ہے۔ بزرگوں، بچوں اور ذیابیطس یا دل کی بیماری والوں کو ہسپتال میں داخلہ ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Acid Reflux (Seene mein Jalan)",
+      "common_ur": "تیزابی بہاؤ (سینے میں جلن)",
+      "medical": "Gastroesophageal Reflux Disease (GERD)",
+      "medical_ur": "معدے کی تیزابیت کا غذائی نالی میں آنا (GERD)"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Burning sensation in chest (heartburn)",
+      "Sour taste in mouth",
+      "Chest pain after eating",
+      "Difficulty swallowing",
+      "Worsens after spicy food, late night meals"
+    ],
+    "symptoms_ur": [
+      "سینے میں جلن کا احساس (سینے کی جلن)",
+      "منہ میں کھٹا ذائقہ",
+      "کھانے کے بعد سینے میں درد",
+      "نگلنے میں دشواری",
+      "مسالہ دار کھانے اور رات کے دیر سے کھانے سے بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Omeprazole",
+          "brandName": "Omez, Losec, Risek",
+          "note": "Reduces stomach acid production",
+          "note_ur": "معدے میں تیزاب کم کرتا ہے"
+        },
+        {
+          "name": "Ranitidine",
+          "brandName": "Zantac, Ranitidine",
+          "note": "Quick relief for heartburn",
+          "note_ur": "سینے کی جلن سے جلدی آرام دیتا ہے"
+        },
+        {
+          "name": "Gaviscon",
+          "brandName": "Gaviscon Liquid",
+          "note": "Forms protective layer in stomach",
+          "note_ur": "معدے میں حفاظتی تہہ بناتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Avoid spicy, oily, and fried foods",
+        "Don't lie down for 2-3 hours after eating",
+        "Eat small frequent meals instead of large ones",
+        "Elevate head of bed with pillows"
+      ],
+      "homeCare_ur": [
+        "مسالہ دار، تیل والا اور تلا ہوا کھانا پرہیز کریں",
+        "کھانے کے ۲ سے ۳ گھنٹے بعد تک نہ لیٹیں",
+        "بڑے کھانوں کی جگہ تھوڑا تھوڑا بار بار کھائیں",
+        "تکیوں سے سر اونچا کر کے سوئیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if symptoms persist for more than 2 weeks, difficulty swallowing, or unintended weight loss",
+      "warning_ur": "اگر علامات ۲ ہفتوں سے زیادہ رہیں، نگلنے میں دشواری یا بغیر وجہ وزن کم ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Tuberculosis (TB / Khaansi ka Mareez)",
+      "common_ur": "تپِ دق (ٹی بی / کھانسی کا مریض)",
+      "medical": "Pulmonary Tuberculosis",
+      "medical_ur": "پھیپھڑوں کا تپِ دق"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Persistent cough for more than 3 weeks",
+      "Coughing up blood or blood-tinged sputum",
+      "Night sweats and fever",
+      "Unintentional weight loss",
+      "Chest pain when breathing or coughing"
+    ],
+    "symptoms_ur": [
+      "۳ ہفتوں سے زیادہ مسلسل کھانسی",
+      "خون یا خون آمیز بلغم کی کھانسی",
+      "رات کو پسینہ اور بخار",
+      "بغیر وجہ وزن میں کمی",
+      "سانس لیتے یا کھانستے وقت سینے میں درد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Rifampicin",
+          "brandName": "Rifadin, Rimactane",
+          "note": "First-line TB medication - 6 months course",
+          "note_ur": "ٹی بی کی پہلی دوا — ۶ ماہ کا کورس"
+        },
+        {
+          "name": "Isoniazid",
+          "brandName": "INH, Isonicid",
+          "note": "Key TB drug - must complete full course",
+          "note_ur": "اہم ٹی بی دوا — پورا کورس مکمل کریں"
+        },
+        {
+          "name": "Pyrazinamide",
+          "brandName": "PZA",
+          "note": "Part of combination TB therapy",
+          "note_ur": "ٹی بی کے مجموعی علاج کا حصہ"
+        },
+        {
+          "name": "Ethambutol",
+          "brandName": "Myambutol",
+          "note": "Fourth drug in TB treatment regimen",
+          "note_ur": "ٹی بی علاج میں چوتھی دوا"
+        }
+      ],
+      "homeCare": [
+        "Take medicines regularly - NEVER miss doses",
+        "Cover mouth when coughing",
+        "Isolate from others for first 2-3 weeks",
+        "Eat nutritious food and rest well"
+      ],
+      "homeCare_ur": [
+        "دوائیں باقاعدگی سے لیں — کبھی ناغہ نہ کریں",
+        "کھانستے وقت منہ ڈھانپیں",
+        "پہلے ۲ سے ۳ ہفتے دوسروں سے الگ رہیں",
+        "غذائیت سے بھرپور کھانا کھائیں اور اچھا آرام کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Get sputum test and chest X-ray. FREE treatment available at government TB centers. Must complete 6-9 months treatment to cure completely",
+      "warning_ur": "فوری — بلغم کا ٹیسٹ اور سینے کا ایکس رے کروائیں۔ سرکاری ٹی بی مراکز میں مفت علاج دستیاب ہے۔ مکمل صحتیابی کے لیے ۶ سے ۹ ماہ کا علاج لازمی ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Pleurisy (Seene ki Jhilli ki Soojan)",
+      "common_ur": "پلوریسی (سینے کی جھلی کی سوزش)",
+      "medical": "Pleuritis",
+      "medical_ur": "پلوریٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sharp stabbing chest pain when breathing",
+      "Pain worsens with deep breath or cough",
+      "Shortness of breath",
+      "Fever and chills",
+      "Pain on one side of chest"
+    ],
+    "symptoms_ur": [
+      "سانس لیتے وقت سینے میں تیز چبھنے والا درد",
+      "گہری سانس یا کھانسی سے درد بڑھ جاتا ہے",
+      "سانس پھولنا",
+      "بخار اور کپکپی",
+      "سینے کے ایک طرف درد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation and pain",
+          "note_ur": "سوزش اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Amoxicillin",
+          "brandName": "Amoxil, Mox",
+          "note": "Antibiotic if bacterial cause",
+          "note_ur": "اگر بیکٹیریل وجہ ہو تو اینٹی بائیوٹک"
+        },
+        {
+          "name": "Codeine Cough Syrup",
+          "brandName": "Codeine",
+          "note": "Suppresses painful cough",
+          "note_ur": "دردناک کھانسی دباتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Rest on the painful side",
+        "Take shallow breaths to reduce pain",
+        "Apply warm compress on chest",
+        "Avoid strenuous activities"
+      ],
+      "homeCare_ur": [
+        "درد والی طرف لیٹیں",
+        "درد کم کرنے کے لیے ہلکے سانس لیں",
+        "سینے پر گرم سینک لگائیں",
+        "سخت سرگرمیوں سے پرہیز کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor urgently for proper diagnosis. May need chest X-ray. Can be sign of serious underlying condition",
+      "warning_ur": "مناسب تشخیص کے لیے فوری ڈاکٹر سے ملیں۔ سینے کا ایکس رے ضروری ہو سکتا ہے۔ کسی سنگین بیماری کی علامت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Angina (Dil ka Dard)",
+      "common_ur": "انجائنا (دل کا درد)",
+      "medical": "Angina Pectoris",
+      "medical_ur": "انجائنا پیکٹورس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Chest pain or pressure during activity",
+      "Pain relieved by rest",
+      "Discomfort in arms, neck, jaw",
+      "Shortness of breath",
+      "Pain lasts few minutes"
+    ],
+    "symptoms_ur": [
+      "سرگرمی کے دوران سینے میں درد یا دباؤ",
+      "آرام سے درد کم ہو جاتا ہے",
+      "بازوؤں، گردن، جبڑے میں بے چینی",
+      "سانس پھولنا",
+      "درد چند منٹوں تک رہتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Nitroglycerin",
+          "brandName": "Angised, GTN",
+          "note": "Place tablet under tongue during attack",
+          "note_ur": "دورے کے وقت گولی زبان کے نیچے رکھیں"
+        },
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin, Aspirin",
+          "note": "Daily low-dose to prevent clots",
+          "note_ur": "خون کے لوتھڑے روکنے کے لیے روزانہ کم مقدار میں"
+        },
+        {
+          "name": "Metoprolol",
+          "brandName": "Betaloc, Metolar",
+          "note": "Beta-blocker reduces heart workload",
+          "note_ur": "دل کا کام بوجھ کم کرنے والی دوا"
+        }
+      ],
+      "homeCare": [
+        "Stop activity and rest immediately",
+        "Control BP, sugar, and cholesterol",
+        "Avoid heavy meals and stress",
+        "Regular light exercise as advised by doctor"
+      ],
+      "homeCare_ur": [
+        "فوری سرگرمی بند کریں اور آرام کریں",
+        "بلڈ پریشر، شوگر اور کولیسٹرول کنٹرول کریں",
+        "بھاری کھانے اور تناؤ سے بچیں",
+        "ڈاکٹر کی ہدایت کے مطابق ہلکی ورزش کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT if pain lasts more than 5 minutes, doesn't improve with rest, or is first time. This can be warning sign of heart attack",
+      "warning_ur": "فوری: اگر درد ۵ منٹ سے زیادہ رہے، آرام سے بہتر نہ ہو یا پہلی بار ہو۔ یہ دل کے دورے کی علامت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Chest Wall Pain (Seene ki Haddi ka Dard)",
+      "common_ur": "سینے کی ہڈی کا درد",
+      "medical": "Costochondritis",
+      "medical_ur": "کوسٹوکونڈرائٹس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Sharp pain on one side of breastbone",
+      "Pain when pressing on ribs",
+      "Worsens with deep breathing or coughing",
+      "Tenderness around ribs and chest",
+      "Can occur after heavy lifting or coughing"
+    ],
+    "symptoms_ur": [
+      "سینے کی ہڈی کے ایک طرف تیز درد",
+      "پسلیاں دبانے پر درد",
+      "گہری سانس یا کھانسی سے بڑھ جاتا ہے",
+      "پسلیوں اور سینے کے گرد درد",
+      "بھاری سامان اٹھانے یا کھانسی کے بعد ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation in chest wall",
+          "note_ur": "سینے کی دیوار کی سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel, Dicloran",
+          "note": "Apply on painful area",
+          "note_ur": "درد والی جگہ پر لگائیں"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "For pain relief",
+          "note_ur": "درد کم کرنے کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Apply hot or cold compress",
+        "Rest and avoid heavy lifting",
+        "Practice gentle stretching exercises",
+        "Avoid movements that worsen pain"
+      ],
+      "homeCare_ur": [
+        "گرم یا ٹھنڈی سینک لگائیں",
+        "آرام کریں اور بھاری سامان نہ اٹھائیں",
+        "آہستہ اسٹریچنگ مشقیں کریں",
+        "ایسی حرکات سے بچیں جو درد بڑھائیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain is severe, accompanied by fever, or if first time chest pain to rule out heart problems",
+      "warning_ur": "اگر درد شدید ہو، بخار کے ساتھ ہو یا پہلی بار سینے میں درد ہو تو دل کی بیماری رد کرنے کے لیے ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Chronic Cough (Purani Khansi)",
+      "common_ur": "پرانی کھانسی",
+      "medical": "Chronic Cough",
+      "medical_ur": "دائمی کھانسی"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Cough lasting more than 8 weeks",
+      "Dry or productive cough",
+      "Worsens at night or in dusty areas",
+      "Throat irritation",
+      "Common with pollution exposure"
+    ],
+    "symptoms_ur": [
+      "۸ ہفتوں سے زیادہ کھانسی",
+      "خشک یا بلغم والی کھانسی",
+      "رات کو یا گرد آلود جگہوں پر بڑھ جاتی ہے",
+      "گلے میں خراش",
+      "آلودگی میں رہنے سے عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Dextromethorphan",
+          "brandName": "Benylin, Robitussin",
+          "note": "Cough suppressant for dry cough",
+          "note_ur": "خشک کھانسی روکنے کی دوا"
+        },
+        {
+          "name": "Cetirizine",
+          "brandName": "Zyrtec, Alerid",
+          "note": "Antihistamine for allergic cough",
+          "note_ur": "الرجی والی کھانسی کے لیے اینٹی ہسٹامین"
+        },
+        {
+          "name": "Ambroxol",
+          "brandName": "Mucosolvan, Ambrolite",
+          "note": "Expectorant to thin mucus",
+          "note_ur": "بلغم پتلا کرنے والی دوا"
+        }
+      ],
+      "homeCare": [
+        "Drink honey with warm water",
+        "Avoid cold drinks and ice cream",
+        "Use mask in dusty or polluted areas",
+        "Keep room air humidified"
+      ],
+      "homeCare_ur": [
+        "گرم پانی میں شہد ملا کر پیئیں",
+        "ٹھنڈے مشروبات اور آئس کریم سے پرہیز کریں",
+        "گرد آلود یا آلودہ جگہوں پر ماسک پہنیں",
+        "کمرے کی ہوا نم رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis - chronic cough can be TB, asthma, GERD, or other conditions requiring specific treatment",
+      "warning_ur": "مناسب تشخیص کے لیے ڈاکٹر سے ملیں — پرانی کھانسی ٹی بی، دمہ، GERD یا دیگر حالات کی علامت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Panic Attack (Ghabrahat ka Daura)",
+      "common_ur": "گھبراہٹ کا دورہ",
+      "medical": "Panic Disorder",
+      "medical_ur": "پینک ڈس آرڈر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sudden chest tightness and pain",
+      "Rapid heartbeat (Dil ka tez dharna)",
+      "Shortness of breath",
+      "Feeling of losing control or dying",
+      "Sweating and trembling"
+    ],
+    "symptoms_ur": [
+      "اچانک سینے میں جکڑن اور درد",
+      "دل کی تیز دھڑکن",
+      "سانس پھولنا",
+      "قابو کھونے یا مرنے کا احساس",
+      "پسینہ آنا اور کانپنا"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Alprazolam",
+          "brandName": "Xanax, Alprax",
+          "note": "For immediate panic relief (prescription needed)",
+          "note_ur": "فوری گھبراہٹ کم کرنے کے لیے (نسخہ ضروری ہے)"
+        },
+        {
+          "name": "Propranolol",
+          "brandName": "Inderal, Ciplar",
+          "note": "Reduces physical symptoms of anxiety",
+          "note_ur": "اضطراب کی جسمانی علامات کم کرتا ہے"
+        },
+        {
+          "name": "Escitalopram",
+          "brandName": "Cipralex, Nexito",
+          "note": "Long-term anxiety management",
+          "note_ur": "طویل مدتی اضطراب کے انتظام کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Practice deep breathing - slow inhale and exhale",
+        "Ground yourself - name 5 things you can see",
+        "Remember that panic attacks pass in 10-20 minutes",
+        "Regular exercise and adequate sleep"
+      ],
+      "homeCare_ur": [
+        "گہری سانس لیں — آہستہ سانس اندر اور باہر کریں",
+        "خود کو حال میں لائیں — ۵ چیزیں دیکھیں جو نظر آ رہی ہیں",
+        "یاد رکھیں کہ گھبراہٹ کا دورہ ۱۰ سے ۲۰ منٹ میں گزر جاتا ہے",
+        "باقاعدہ ورزش کریں اور پوری نیند لیں"
+      ],
+      "seeDoctor": true,
+      "warning": "First episode needs emergency visit to rule out heart problem. Once diagnosed, work with psychiatrist for proper management",
+      "warning_ur": "پہلے دورے میں دل کی بیماری رد کرنے کے لیے ایمرجنسی جائیں۔ تشخیص کے بعد ماہر نفسیات سے مناسب علاج کروائیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Lung Cancer (Phephron ka Cancer)",
+      "common_ur": "پھیپھڑوں کا کینسر",
+      "medical": "Bronchogenic Carcinoma",
+      "medical_ur": "برونکوجینک کارسینوما"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Persistent cough that doesn't go away",
+      "Coughing up blood",
+      "Chest pain and shortness of breath",
+      "Unexplained weight loss",
+      "Hoarse voice and recurrent chest infections"
+    ],
+    "symptoms_ur": [
+      "مسلسل کھانسی جو ٹھیک نہ ہو",
+      "کھانسی میں خون آنا",
+      "سینے میں درد اور سانس پھولنا",
+      "بغیر وجہ وزن میں کمی",
+      "آواز بیٹھ جانا اور بار بار سینے کا انفیکشن"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Chemotherapy drugs",
+          "brandName": "Various combinations",
+          "note": "Specific to cancer type and stage",
+          "note_ur": "کینسر کی قسم اور مرحلے کے مطابق مخصوص"
+        },
+        {
+          "name": "Pain medications",
+          "brandName": "Morphine, Tramadol",
+          "note": "For pain management",
+          "note_ur": "درد کے انتظام کے لیے"
+        },
+        {
+          "name": "Anti-nausea drugs",
+          "brandName": "Ondansetron, Metoclopramide",
+          "note": "Manage chemotherapy side effects",
+          "note_ur": "کیموتھراپی کے ضمنی اثرات کا انتظام"
+        }
+      ],
+      "homeCare": [
+        "Quit smoking immediately",
+        "Nutritious diet with protein",
+        "Rest and avoid infections",
+        "Strong family support essential"
+      ],
+      "homeCare_ur": [
+        "فوری سگریٹ نوشی چھوڑ دیں",
+        "پروٹین سے بھرپور غذائیت والی خوراک",
+        "آرام کریں اور انفیکشن سے بچیں",
+        "خاندانی سہارا بہت ضروری ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs immediate oncologist consultation. Available at SKMCH (free), AKU, NICVD. Early detection improves outcomes significantly",
+      "warning_ur": "فوری — کینسر کے ماہر سے فوری مشورہ ضروری ہے۔ SKMCH (مفت)، AKU، NICVD میں دستیاب ہے۔ جلد تشخیص سے نتائج بہت بہتر ہوتے ہیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Breast Infection (Chhatee ki Soojan)",
+      "common_ur": "چھاتی کا انفیکشن (چھاتی کی سوزش)",
+      "medical": "Mastitis",
+      "medical_ur": "ماسٹائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Breast pain and tenderness",
+      "Redness and warmth in breast",
+      "Fever and chills",
+      "Swelling and hardness",
+      "Common in breastfeeding mothers"
+    ],
+    "symptoms_ur": [
+      "چھاتی میں درد اور چھونے پر تکلیف",
+      "چھاتی میں سرخی اور گرمی",
+      "بخار اور کپکپی",
+      "سوجن اور سختی",
+      "دودھ پلانے والی ماؤں میں عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Dicloxacillin",
+          "brandName": "Diclox, Flucloxacillin",
+          "note": "Antibiotic safe during breastfeeding",
+          "note_ur": "دودھ پلانے کے دوران محفوظ اینٹی بائیوٹک"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and inflammation",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Safe fever reducer during breastfeeding",
+          "note_ur": "دودھ پلانے کے دوران محفوظ بخار کم کرنے والی دوا"
+        }
+      ],
+      "homeCare": [
+        "Continue breastfeeding - do not stop",
+        "Apply warm compress before feeding",
+        "Massage breast gently while feeding",
+        "Ensure complete breast emptying"
+      ],
+      "homeCare_ur": [
+        "دودھ پلانا جاری رکھیں — بند نہ کریں",
+        "دودھ پلانے سے پہلے گرم سینک لگائیں",
+        "دودھ پلاتے وقت آہستہ سے ملیش کریں",
+        "چھاتی مکمل طور پر خالی کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if fever doesn't improve in 2-3 days or if abscess forms. Early treatment prevents complications",
+      "warning_ur": "اگر ۲ سے ۳ دن میں بخار ٹھیک نہ ہو یا پھوڑا بن جائے تو ڈاکٹر سے ملیں۔ جلدی علاج پیچیدگیاں روکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Pulmonary Embolism (Phephron ki Nas mein Khoon ka Thakka)",
+      "common_ur": "پھیپھڑوں کی نس میں خون کا لوتھڑا",
+      "medical": "Pulmonary Embolism (PE)",
+      "medical_ur": "پلمونری ایمبولزم"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Sudden sharp chest pain",
+      "Shortness of breath that comes suddenly",
+      "Rapid breathing and heart rate",
+      "Coughing up blood",
+      "Risk after surgery, long flight, bed rest"
+    ],
+    "symptoms_ur": [
+      "اچانک تیز سینے کا درد",
+      "اچانک سانس پھولنا",
+      "تیز سانس اور دل کی تیز دھڑکن",
+      "کھانسی میں خون آنا",
+      "آپریشن، لمبی پرواز یا بستر پر آرام کے بعد خطرہ بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Heparin",
+          "brandName": "Clexane, Lovenox",
+          "note": "Injectable blood thinner - hospital use",
+          "note_ur": "انجیکشن والا خون پتلا کرنے والا — ہسپتال میں استعمال"
+        },
+        {
+          "name": "Warfarin",
+          "brandName": "Coumadin, Warf",
+          "note": "Oral anticoagulant for long-term",
+          "note_ur": "طویل مدتی زبانی خون پتلا کرنے والی دوا"
+        },
+        {
+          "name": "Rivaroxaban",
+          "brandName": "Xarelto",
+          "note": "Newer blood thinner option",
+          "note_ur": "جدید خون پتلا کرنے والی دوا"
+        }
+      ],
+      "homeCare": [
+        "Call 1122 immediately",
+        "Do not move - stay still",
+        "Loosen tight clothing",
+        "Keep calm and breathe slowly"
+      ],
+      "homeCare_ur": [
+        "فوری 1122 پر کال کریں",
+        "حرکت نہ کریں — ساکن رہیں",
+        "تنگ کپڑے ڈھیلے کریں",
+        "پرسکون رہیں اور آہستہ سانس لیں"
+      ],
+      "seeDoctor": true,
+      "warning": "LIFE-THREATENING EMERGENCY - Go to hospital immediately. Can be fatal if not treated urgently",
+      "warning_ur": "جان لیوا ایمرجنسی — فوری ہسپتال جائیں۔ فوری علاج نہ ہو تو موت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Whooping Cough (Kali Khansi)",
+      "common_ur": "کالی کھانسی",
+      "medical": "Pertussis",
+      "medical_ur": "پرٹوسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Severe coughing fits with 'whoop' sound",
+      "Vomiting after coughing",
+      "Difficulty breathing during cough",
+      "Facial redness during cough",
+      "Common in unvaccinated children"
+    ],
+    "symptoms_ur": [
+      "سیٹی جیسی آواز کے ساتھ شدید کھانسی کے دورے",
+      "کھانسی کے بعد قے",
+      "کھانسی کے دوران سانس لینے میں دشواری",
+      "کھانسی کے دوران چہرہ سرخ ہو جانا",
+      "بغیر ویکسین کے بچوں میں عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Azithromycin",
+          "brandName": "Zithromax, Azee",
+          "note": "Antibiotic to reduce spread (early stages)",
+          "note_ur": "ابتدائی مراحل میں پھیلاؤ روکنے کی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Salbutamol",
+          "brandName": "Ventolin, Asthalin",
+          "note": "Helps with breathing difficulties",
+          "note_ur": "سانس کی دشواری میں مدد دیتا ہے"
+        },
+        {
+          "name": "Oxygen therapy",
+          "brandName": "Medical oxygen",
+          "note": "For severe cases in hospital",
+          "note_ur": "ہسپتال میں شدید حالات کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Keep child hydrated with small sips",
+        "Avoid smoke, dust, and irritants",
+        "Use humidifier in room",
+        "Isolate from other children for 5 days"
+      ],
+      "homeCare_ur": [
+        "بچے کو چھوٹے چھوٹے گھونٹوں سے پانی پلاتے رہیں",
+        "دھواں، دھول اور تکلیف دہ چیزوں سے بچائیں",
+        "کمرے میں humidifier استعمال کریں",
+        "۵ دنوں کے لیے دوسرے بچوں سے الگ رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor immediately especially for infants. Can be dangerous for babies under 6 months. Vaccination prevents this disease",
+      "warning_ur": "خاص طور پر شیر خوار بچوں کے لیے فوری ڈاکٹر سے ملیں۔ ۶ ماہ سے کم عمر بچوں کے لیے خطرناک ہو سکتا ہے۔ ویکسین سے اس بیماری سے بچا جا سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Collapsed Lung (Phephray ka Pichkana)",
+      "common_ur": "پھیپھڑے کا پچکنا (نیوموتھوریکس)",
+      "medical": "Pneumothorax",
+      "medical_ur": "نیوموتھوریکس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Sudden sharp chest pain",
+      "Shortness of breath",
+      "Chest tightness",
+      "Rapid breathing and heart rate",
+      "Can occur after injury or spontaneously in tall thin people"
+    ],
+    "symptoms_ur": [
+      "اچانک تیز سینے کا درد",
+      "سانس پھولنا",
+      "سینے میں جکڑن",
+      "تیز سانس اور دل کی تیز دھڑکن",
+      "چوٹ لگنے کے بعد یا خود بخود لمبے پتلے لوگوں میں ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Oxygen therapy",
+          "brandName": "Medical oxygen",
+          "note": "Helps lung re-expand",
+          "note_ur": "پھیپھڑے کو دوبارہ پھیلنے میں مدد دیتا ہے"
+        },
+        {
+          "name": "Pain medications",
+          "brandName": "Tramadol, Morphine",
+          "note": "For chest pain management",
+          "note_ur": "سینے کے درد کے انتظام کے لیے"
+        },
+        {
+          "name": "Antibiotics",
+          "brandName": "Various",
+          "note": "If infection present",
+          "note_ur": "انفیکشن ہو تو"
+        }
+      ],
+      "homeCare": [
+        "Go to emergency immediately",
+        "Sit upright if possible",
+        "Breathe slowly and calmly",
+        "Do not lie flat"
+      ],
+      "homeCare_ur": [
+        "فوری ایمرجنسی جائیں",
+        "ہو سکے تو سیدھے بیٹھیں",
+        "آہستہ اور پرسکون سانس لیں",
+        "بالکل سیدھے نہ لیٹیں"
+      ],
+      "seeDoctor": true,
+      "warning": "EMERGENCY - Needs immediate hospital care. May require chest tube insertion. Do not delay treatment",
+      "warning_ur": "ایمرجنسی — فوری ہسپتال کی ضرورت ہے۔ سینے میں ٹیوب لگانی پڑ سکتی ہے۔ علاج میں دیری نہ کریں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Congestive Heart Failure (Dil ki Kamzori)",
+      "common_ur": "دل کی کمزوری (قلبی ناکامی)",
+      "medical": "Congestive Heart Failure (CHF)",
+      "medical_ur": "کنجسٹو ہارٹ فیلیئر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Shortness of breath especially when lying down",
+      "Swelling in legs and ankles",
+      "Persistent cough with white/pink mucus",
+      "Fatigue and weakness",
+      "Rapid weight gain from fluid retention"
+    ],
+    "symptoms_ur": [
+      "خاص طور پر لیٹنے پر سانس پھولنا",
+      "ٹانگوں اور ٹخنوں میں سوجن",
+      "سفید یا گلابی بلغم کے ساتھ مسلسل کھانسی",
+      "تھکاوٹ اور کمزوری",
+      "پانی جمع ہونے سے تیزی سے وزن بڑھنا"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Furosemide",
+          "brandName": "Lasix, Frusenex",
+          "note": "Water pill to remove excess fluid",
+          "note_ur": "زیادہ پانی نکالنے کی گولی"
+        },
+        {
+          "name": "Enalapril",
+          "brandName": "Enacard, Acepril",
+          "note": "Reduces heart workload",
+          "note_ur": "دل کا کام بوجھ کم کرتا ہے"
+        },
+        {
+          "name": "Digoxin",
+          "brandName": "Lanoxin",
+          "note": "Strengthens heart contractions",
+          "note_ur": "دل کی دھڑکن کو مضبوط کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Reduce salt in diet strictly",
+        "Monitor weight daily",
+        "Sleep with head elevated on pillows",
+        "Take medicines regularly - never miss"
+      ],
+      "homeCare_ur": [
+        "خوراک میں نمک سختی سے کم کریں",
+        "روزانہ وزن چیک کریں",
+        "تکیوں سے سر اونچا کر کے سوئیں",
+        "دوائیں باقاعدگی سے لیں — کبھی ناغہ نہ کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires cardiologist care. If breathing becomes very difficult or swelling increases rapidly, go to emergency",
+      "warning_ur": "دل کے ماہر کی نگرانی ضروری ہے۔ اگر سانس بہت مشکل ہو جائے یا سوجن تیزی سے بڑھے تو فوری ایمرجنسی جائیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Rib Fracture (Pasli Tootna)",
+      "common_ur": "پسلی ٹوٹنا",
+      "medical": "Rib Fracture",
+      "medical_ur": "پسلی کا فریکچر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sharp pain when breathing deeply",
+      "Pain when pressing on injured area",
+      "Bruising over ribs",
+      "Difficulty taking deep breaths",
+      "Pain worsens with movement or coughing"
+    ],
+    "symptoms_ur": [
+      "گہری سانس لینے پر تیز درد",
+      "زخمی جگہ دبانے پر درد",
+      "پسلیوں پر چوٹ کے نشان",
+      "گہری سانس لینے میں دشواری",
+      "حرکت یا کھانسی سے درد بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and inflammation",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Additional pain relief",
+          "note_ur": "اضافی درد کم کرتا ہے"
+        },
+        {
+          "name": "Codeine",
+          "brandName": "Codeine tablets",
+          "note": "For severe pain (prescription needed)",
+          "note_ur": "شدید درد کے لیے (نسخہ ضروری ہے)"
+        }
+      ],
+      "homeCare": [
+        "Apply ice pack for first 48 hours",
+        "Rest but take short walks to prevent pneumonia",
+        "Use pillow to support chest when coughing",
+        "Sleep in comfortable position (elevated if needed)"
+      ],
+      "homeCare_ur": [
+        "پہلے ۴۸ گھنٹے برف لگائیں",
+        "آرام کریں لیکن نمونیہ سے بچنے کے لیے تھوڑا چلتے رہیں",
+        "کھانستے وقت سینے کو تکیے سے سہارا دیں",
+        "آرام دہ پوزیشن میں سوئیں (ضرورت ہو تو سر اونچا)"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for X-ray to check severity. Go to emergency if severe breathing difficulty, coughing blood, or multiple ribs broken",
+      "warning_ur": "شدت جاننے کے لیے ایکس رے کے لیے ڈاکٹر سے ملیں۔ شدید سانس میں دشواری، خون کی کھانسی یا کئی پسلیاں ٹوٹی ہوں تو فوری ایمرجنسی جائیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Pericarditis (Dil ki Jhilli ki Soojan)",
+      "common_ur": "پیریکارڈائٹس (دل کی جھلی کی سوزش)",
+      "medical": "Pericarditis",
+      "medical_ur": "پیریکارڈائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sharp stabbing chest pain",
+      "Pain worsens when lying down",
+      "Pain improves when sitting forward",
+      "Fever and weakness",
+      "Pain may radiate to shoulder"
+    ],
+    "symptoms_ur": [
+      "سینے میں تیز چبھنے والا درد",
+      "لیٹنے پر درد بڑھ جاتا ہے",
+      "آگے جھک کر بیٹھنے سے درد کم ہوتا ہے",
+      "بخار اور کمزوری",
+      "درد کندھے تک جا سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "High dose to reduce inflammation",
+          "note_ur": "سوزش کم کرنے کے لیے زیادہ مقدار"
+        },
+        {
+          "name": "Colchicine",
+          "brandName": "Colchicine",
+          "note": "Prevents recurrence of pericarditis",
+          "note_ur": "پیریکارڈائٹس کے دوبارہ ہونے سے بچاتا ہے"
+        },
+        {
+          "name": "Omeprazole",
+          "brandName": "Omez, Risek",
+          "note": "Protects stomach from high-dose NSAIDs",
+          "note_ur": "زیادہ خوراک NSAIDs سے معدے کو محفوظ رکھتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Complete rest during acute phase",
+        "Sleep propped up with pillows",
+        "Avoid strenuous activity for weeks",
+        "Take medicines as prescribed"
+      ],
+      "homeCare_ur": [
+        "شدید مرحلے میں مکمل آرام",
+        "تکیوں سے سہارا لے کر سوئیں",
+        "ہفتوں تک سخت سرگرمی سے بچیں",
+        "تجویز کردہ دوائیں لیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires cardiologist evaluation. Get ECG and echocardiogram. Can recur so follow-up important",
+      "warning_ur": "دل کے ماہر کا معائنہ ضروری ہے۔ ECG اور ایکو کارڈیوگرام کروائیں۔ دوبارہ ہو سکتا ہے اس لیے فالو اپ ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "COPD (Purana Phephron ka Rog)",
+      "common_ur": "COPD (پرانا پھیپھڑوں کا روگ)",
+      "medical": "Chronic Obstructive Pulmonary Disease",
+      "medical_ur": "دائمی رکاوٹی پھیپھڑوں کی بیماری"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Chronic cough with mucus",
+      "Shortness of breath especially with activity",
+      "Wheezing and chest tightness",
+      "Frequent chest infections",
+      "Common in smokers and pollution exposure"
+    ],
+    "symptoms_ur": [
+      "بلغم کے ساتھ دائمی کھانسی",
+      "خاص طور پر سرگرمی کے وقت سانس پھولنا",
+      "سیٹی جیسی آواز اور سینے میں جکڑن",
+      "بار بار سینے کا انفیکشن",
+      "سگریٹ نوشوں اور آلودگی میں رہنے والوں میں عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Tiotropium Inhaler",
+          "brandName": "Spiriva",
+          "note": "Long-acting bronchodilator - once daily",
+          "note_ur": "طویل اثر والا bronchodilator — دن میں ایک بار"
+        },
+        {
+          "name": "Budesonide-Formoterol",
+          "brandName": "Symbicort",
+          "note": "Combined steroid and bronchodilator",
+          "note_ur": "سٹیرائیڈ اور bronchodilator کا مرکب"
+        },
+        {
+          "name": "N-Acetylcysteine",
+          "brandName": "ACC, Mucomyst",
+          "note": "Thins mucus and helps expectoration",
+          "note_ur": "بلغم پتلا کرتا اور نکالنے میں مدد دیتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Quit smoking immediately - most important",
+        "Avoid dust, smoke, and pollution",
+        "Breathing exercises and chest physiotherapy",
+        "Get yearly flu and pneumonia vaccines"
+      ],
+      "homeCare_ur": [
+        "فوری سگریٹ نوشی چھوڑیں — سب سے اہم",
+        "دھول، دھواں اور آلودگی سے بچیں",
+        "سانس کی مشقیں اور سینے کی فزیوتھراپی کریں",
+        "سالانہ فلو اور نمونیہ کی ویکسین لگوائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires long-term pulmonologist care. Emergency if severe breathing difficulty, bluish lips, or confusion",
+      "warning_ur": "پھیپھڑوں کے ماہر کی طویل مدتی نگرانی ضروری ہے۔ شدید سانس میں دشواری، ہونٹ نیلے پڑنے یا الجھن ہو تو فوری ایمرجنسی جائیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Cystic Fibrosis (Phephron ki Wirasat Bemari)",
+      "common_ur": "سسٹک فائبروسس (پھیپھڑوں کی وراثتی بیماری)",
+      "medical": "Cystic Fibrosis",
+      "medical_ur": "سسٹک فائبروسس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Persistent cough with thick mucus",
+      "Frequent chest infections",
+      "Difficulty gaining weight",
+      "Salty-tasting skin",
+      "Present from childhood - genetic disease"
+    ],
+    "symptoms_ur": [
+      "گاڑھے بلغم کے ساتھ مسلسل کھانسی",
+      "بار بار سینے کا انفیکشن",
+      "وزن بڑھانے میں دشواری",
+      "جلد کا نمکین ذائقہ",
+      "بچپن سے ہوتی ہے — موروثی بیماری"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Pancreatic Enzymes",
+          "brandName": "Creon, Pancreatin",
+          "note": "Helps digest food - taken with meals",
+          "note_ur": "کھانا ہضم کرنے میں مدد دیتا ہے — کھانے کے ساتھ لیں"
+        },
+        {
+          "name": "DNase",
+          "brandName": "Pulmozyme",
+          "note": "Inhaled medication to thin mucus",
+          "note_ur": "بلغم پتلا کرنے کے لیے inhaled دوا"
+        },
+        {
+          "name": "Azithromycin",
+          "brandName": "Zithromax",
+          "note": "Prevents infections - taken 3 times weekly",
+          "note_ur": "انفیکشن روکتا ہے — ہفتے میں ۳ بار لیں"
+        }
+      ],
+      "homeCare": [
+        "Chest physiotherapy 2-3 times daily",
+        "High-calorie, high-protein diet",
+        "Regular exercise as tolerated",
+        "Avoid smoke and sick people"
+      ],
+      "homeCare_ur": [
+        "دن میں ۲ سے ۳ بار سینے کی فزیوتھراپی",
+        "زیادہ کیلوری اور پروٹین والی خوراک",
+        "برداشت کے مطابق باقاعدہ ورزش",
+        "دھوئیں اور بیمار لوگوں سے بچیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires specialized CF clinic care. Regular monitoring essential. Available at major children's hospitals in Pakistan",
+      "warning_ur": "خصوصی CF کلینک کی نگرانی ضروری ہے۔ باقاعدہ نگرانی لازمی ہے۔ پاکستان کے بڑے بچوں کے ہسپتالوں میں دستیاب ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Muscle Strain (Seene ki Muscle mein Khinchao)",
+      "common_ur": "سینے کی مسل میں کھنچاؤ",
+      "medical": "Pectoral Muscle Strain",
+      "medical_ur": "سینے کی مسل کا کھنچاؤ"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain in chest muscle after exercise or lifting",
+      "Tenderness when touching area",
+      "Pain worsens with arm movement",
+      "Swelling or bruising possible",
+      "Sharp pain during specific movements"
+    ],
+    "symptoms_ur": [
+      "ورزش یا وزن اٹھانے کے بعد سینے کی مسل میں درد",
+      "چھونے پر درد",
+      "بازو ہلانے سے درد بڑھ جاتا ہے",
+      "سوجن یا چوٹ کے نشان ممکن ہیں",
+      "مخصوص حرکات میں تیز درد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and inflammation",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "Relieves muscle spasm",
+          "note_ur": "مسل کی اینٹھن کم کرتا ہے"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel",
+          "note": "Apply on painful area 3 times daily",
+          "note_ur": "درد والی جگہ دن میں ۳ بار لگائیں"
+        }
+      ],
+      "homeCare": [
+        "Apply ice for first 48 hours",
+        "Rest the muscle - avoid heavy lifting",
+        "Gentle stretching after 2-3 days",
+        "Use hot compress after initial swelling reduces"
+      ],
+      "homeCare_ur": [
+        "پہلے ۴۸ گھنٹے برف لگائیں",
+        "مسل کو آرام دیں — بھاری سامان نہ اٹھائیں",
+        "۲ سے ۳ دن بعد آہستہ اسٹریچنگ کریں",
+        "ابتدائی سوجن کم ہونے کے بعد گرم سینک استعمال کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain is severe, not improving in a week, or if this is your first chest pain to rule out heart problem",
+      "warning_ur": "اگر درد شدید ہو، ایک ہفتے میں بہتر نہ ہو یا پہلی بار سینے میں درد ہو تو دل کی بیماری رد کرنے کے لیے ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Bronchiectasis (Phephron ki Naaliyon ka Phailna)",
+      "common_ur": "برونکیاکٹیسس (پھیپھڑوں کی نالیوں کا پھیلنا)",
+      "medical": "Bronchiectasis",
+      "medical_ur": "برونکیاکٹیسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Daily cough with large amounts of mucus",
+      "Recurrent chest infections",
+      "Shortness of breath",
+      "Coughing up blood occasionally",
+      "Wheezing and chest pain"
+    ],
+    "symptoms_ur": [
+      "روزانہ زیادہ مقدار میں بلغم کے ساتھ کھانسی",
+      "بار بار سینے کا انفیکشن",
+      "سانس پھولنا",
+      "کبھی کبھی خون کی کھانسی",
+      "سیٹی جیسی آواز اور سینے کا درد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Amoxicillin-Clavulanate",
+          "brandName": "Augmentin, Klavam",
+          "note": "Antibiotic for infections",
+          "note_ur": "انفیکشن کے لیے اینٹی بائیوٹک"
+        },
+        {
+          "name": "Hypertonic Saline Nebulizer",
+          "brandName": "7% Saline",
+          "note": "Helps clear mucus from airways",
+          "note_ur": "سانس کی نالیوں سے بلغم صاف کرنے میں مدد"
+        },
+        {
+          "name": "Carbocisteine",
+          "brandName": "Mucodyne",
+          "note": "Mucus thinner taken regularly",
+          "note_ur": "باقاعدگی سے لی جانے والی بلغم پتلا کرنے والی دوا"
+        }
+      ],
+      "homeCare": [
+        "Chest physiotherapy daily - postural drainage",
+        "Use flutter device to clear mucus",
+        "Drink plenty of water to thin secretions",
+        "Avoid smoke and respiratory irritants"
+      ],
+      "homeCare_ur": [
+        "روزانہ سینے کی فزیوتھراپی — postural drainage",
+        "بلغم نکالنے کے لیے flutter device استعمال کریں",
+        "بلغم پتلا کرنے کے لیے خوب پانی پیئیں",
+        "دھوئیں اور سانس کو تکلیف دینے والی چیزوں سے بچیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires pulmonologist for management. Prompt treatment of infections prevents disease progression",
+      "warning_ur": "پھیپھڑوں کے ماہر کی نگرانی ضروری ہے۔ انفیکشن کا فوری علاج بیماری کو بڑھنے سے روکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Sarcoidosis (Phephron ki Giltian)",
+      "common_ur": "سارکوئیڈوسس (پھیپھڑوں کی گلٹیاں)",
+      "medical": "Pulmonary Sarcoidosis",
+      "medical_ur": "پلمونری سارکوئیڈوسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Dry cough",
+      "Shortness of breath",
+      "Chest pain",
+      "Fatigue and weight loss",
+      "Can also affect eyes and skin"
+    ],
+    "symptoms_ur": [
+      "خشک کھانسی",
+      "سانس پھولنا",
+      "سینے کا درد",
+      "تھکاوٹ اور وزن میں کمی",
+      "آنکھوں اور جلد کو بھی متاثر کر سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Prednisone",
+          "brandName": "Deltacortril, Wysolone",
+          "note": "Steroid to reduce inflammation",
+          "note_ur": "سوزش کم کرنے کا سٹیرائیڈ"
+        },
+        {
+          "name": "Methotrexate",
+          "brandName": "Rheumatrex",
+          "note": "For cases not responding to steroids",
+          "note_ur": "ان حالات کے لیے جو سٹیرائیڈ پر کام نہ کریں"
+        },
+        {
+          "name": "Hydroxychloroquine",
+          "brandName": "Plaquenil",
+          "note": "For mild cases or skin involvement",
+          "note_ur": "ہلکے حالات یا جلد کی شمولیت کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Regular follow-up with pulmonologist",
+        "Monitor for side effects of steroids",
+        "Adequate nutrition and rest",
+        "Avoid environmental triggers"
+      ],
+      "homeCare_ur": [
+        "پھیپھڑوں کے ماہر سے باقاعدہ فالو اپ",
+        "سٹیرائیڈ کے ضمنی اثرات پر نظر رکھیں",
+        "مناسب غذا اور آرام",
+        "ماحولیاتی محرکات سے بچیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires specialist diagnosis with biopsy and imaging. Long-term follow-up needed as disease can relapse",
+      "warning_ur": "بایوپسی اور امیجنگ سے ماہر تشخیص ضروری ہے۔ دوبارہ ہونے کے خطرے کی وجہ سے طویل مدتی فالو اپ ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Emphysema (Phephray ka Phoolna)",
+      "common_ur": "ایمفیسیما (پھیپھڑے کا پھولنا)",
+      "medical": "Pulmonary Emphysema",
+      "medical_ur": "پلمونری ایمفیسیما"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Progressive shortness of breath",
+      "Chronic cough",
+      "Barrel-shaped chest",
+      "Weight loss and fatigue",
+      "Common in long-term smokers"
+    ],
+    "symptoms_ur": [
+      "سانس پھولنا جو وقت کے ساتھ بڑھتا جائے",
+      "دائمی کھانسی",
+      "بیرل جیسا گول سینہ",
+      "وزن میں کمی اور تھکاوٹ",
+      "طویل عرصے سے سگریٹ پینے والوں میں عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Salbutamol Inhaler",
+          "brandName": "Ventolin, Asthalin",
+          "note": "Bronchodilator for breathing relief",
+          "note_ur": "سانس میں آرام کے لیے bronchodilator"
+        },
+        {
+          "name": "Ipratropium",
+          "brandName": "Atrovent",
+          "note": "Long-acting airway opener",
+          "note_ur": "سانس کی نالی کھولنے والی طویل اثر دوا"
+        },
+        {
+          "name": "Oxygen therapy",
+          "brandName": "Home oxygen concentrator",
+          "note": "For advanced disease - used daily",
+          "note_ur": "ترقی یافتہ بیماری کے لیے — روزانہ استعمال"
+        }
+      ],
+      "homeCare": [
+        "Stop smoking immediately - essential",
+        "Breathing exercises and pulmonary rehab",
+        "Use oxygen as prescribed",
+        "Avoid respiratory infections - get vaccinated"
+      ],
+      "homeCare_ur": [
+        "فوری سگریٹ نوشی بند کریں — لازمی ہے",
+        "سانس کی مشقیں اور پھیپھڑوں کی بحالی کریں",
+        "تجویز کردہ آکسیجن استعمال کریں",
+        "سانس کے انفیکشن سے بچیں — ویکسین لگوائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Chronic disease requiring ongoing specialist care. Cannot be reversed but progression can be slowed. Emergency if severe breathing difficulty",
+      "warning_ur": "دائمی بیماری جس کے لیے مستقل ماہر نگرانی ضروری ہے۔ واپس نہیں ہو سکتی لیکن بڑھنے کی رفتار کم کی جا سکتی ہے۔ شدید سانس میں دشواری پر فوری ایمرجنسی جائیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Breast Cancer (Chhati ka Cancer)",
+      "common_ur": "چھاتی کا کینسر",
+      "medical": "Breast Carcinoma",
+      "medical_ur": "بریسٹ کارسینوما"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Lump or thickening in breast",
+      "Change in size or shape of breast",
+      "Dimpling or puckering of skin",
+      "Nipple discharge or inversion",
+      "Redness or rash on breast"
+    ],
+    "symptoms_ur": [
+      "چھاتی میں گانٹھ یا سختی",
+      "چھاتی کے سائز یا شکل میں تبدیلی",
+      "جلد کا اندر دھنسنا یا سکڑنا",
+      "نپل سے رطوبت یا اندر دھنسنا",
+      "چھاتی پر سرخی یا دانے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Tamoxifen",
+          "brandName": "Nolvadex",
+          "note": "Hormone therapy for hormone-positive cancer",
+          "note_ur": "ہارمون پازیٹو کینسر کے لیے ہارمون تھراپی"
+        },
+        {
+          "name": "Chemotherapy",
+          "brandName": "Various combinations",
+          "note": "Specific to cancer type and stage",
+          "note_ur": "کینسر کی قسم اور مرحلے کے مطابق"
+        },
+        {
+          "name": "Trastuzumab",
+          "brandName": "Herceptin",
+          "note": "For HER2-positive breast cancer",
+          "note_ur": "HER2 پازیٹو چھاتی کے کینسر کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Monthly breast self-examination",
+        "Follow all treatment protocols",
+        "Maintain healthy weight and exercise",
+        "Strong emotional and family support"
+      ],
+      "homeCare_ur": [
+        "ہر ماہ خود چھاتی کا معائنہ کریں",
+        "تمام علاج کے طریقوں پر عمل کریں",
+        "صحت مند وزن اور ورزش برقرار رکھیں",
+        "جذباتی اور خاندانی سہارا بہت ضروری ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Any breast lump needs immediate evaluation. Free treatment at SKMCH. Early detection greatly improves survival. Women 40+ should get annual mammogram",
+      "warning_ur": "فوری — چھاتی کی کوئی بھی گانٹھ کا فوری معائنہ ضروری ہے۔ SKMCH میں مفت علاج۔ جلد تشخیص سے بچنے کے امکانات بہت بڑھ جاتے ہیں۔ ۴۰ سال سے زیادہ خواتین سالانہ میموگرام کروائیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Interstitial Lung Disease (Phephron ki Narm Tissue ki Bemari)",
+      "common_ur": "انٹرسٹیشل لنگ ڈیزیز (پھیپھڑوں کے نرم ٹشو کی بیماری)",
+      "medical": "Interstitial Lung Disease (ILD)",
+      "medical_ur": "انٹرسٹیشل لنگ ڈیزیز"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Progressive shortness of breath",
+      "Dry cough",
+      "Fatigue and weakness",
+      "Finger clubbing",
+      "May follow dust or asbestos exposure"
+    ],
+    "symptoms_ur": [
+      "بڑھتا ہوا سانس پھولنا",
+      "خشک کھانسی",
+      "تھکاوٹ اور کمزوری",
+      "انگلیوں کے سرے موٹے ہو جانا",
+      "دھول یا asbestos کے سامنے رہنے کے بعد ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Prednisone",
+          "brandName": "Deltacortril, Wysolone",
+          "note": "Reduces lung inflammation",
+          "note_ur": "پھیپھڑوں کی سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Pirfenidone",
+          "brandName": "Esbriet",
+          "note": "Slows progression of lung scarring",
+          "note_ur": "پھیپھڑوں کے داغ کو بڑھنے سے روکتا ہے"
+        },
+        {
+          "name": "Nintedanib",
+          "brandName": "Ofev",
+          "note": "Another anti-fibrotic medication",
+          "note_ur": "ایک اور fibrosis مخالف دوا"
+        }
+      ],
+      "homeCare": [
+        "Oxygen therapy if prescribed",
+        "Pulmonary rehabilitation exercises",
+        "Avoid exposure to dust and pollutants",
+        "Stop smoking if applicable"
+      ],
+      "homeCare_ur": [
+        "تجویز ہو تو آکسیجن تھراپی",
+        "پھیپھڑوں کی بحالی کی مشقیں",
+        "دھول اور آلودگی سے بچیں",
+        "سگریٹ نوشی ہو تو فوری چھوڑیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires specialized pulmonologist care. Progressive disease that needs early diagnosis and treatment. Available at major teaching hospitals",
+      "warning_ur": "پھیپھڑوں کے ماہر کی خصوصی نگرانی ضروری ہے۔ بڑھنے والی بیماری جس کی جلد تشخیص اور علاج ضروری ہے۔ بڑے تدریسی ہسپتالوں میں دستیاب ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Hiatal Hernia (Meda ka Upar Ana)",
+      "common_ur": "ہائیٹل ہرنیا (معدے کا اوپر آنا)",
+      "medical": "Hiatal Hernia",
+      "medical_ur": "ہائیٹل ہرنیا"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Heartburn and chest discomfort",
+      "Difficulty swallowing",
+      "Chest pain that mimics heart pain",
+      "Belching and bad taste in mouth",
+      "Worsens after meals and lying down"
+    ],
+    "symptoms_ur": [
+      "سینے کی جلن اور بے چینی",
+      "نگلنے میں دشواری",
+      "سینے کا درد جو دل کے درد جیسا لگے",
+      "ڈکار اور منہ میں برا ذائقہ",
+      "کھانے کے بعد اور لیٹنے پر بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Omeprazole",
+          "brandName": "Omez, Losec, Risek",
+          "note": "Reduces stomach acid",
+          "note_ur": "معدے کا تیزاب کم کرتا ہے"
+        },
+        {
+          "name": "Ranitidine",
+          "brandName": "Zantac",
+          "note": "Alternative acid reducer",
+          "note_ur": "متبادل تیزاب کم کرنے والی دوا"
+        },
+        {
+          "name": "Metoclopramide",
+          "brandName": "Maxolon, Primperan",
+          "note": "Improves stomach emptying",
+          "note_ur": "معدے کا خالی ہونا بہتر کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Eat small frequent meals",
+        "Avoid lying down for 3 hours after eating",
+        "Elevate head of bed 6-8 inches",
+        "Avoid tight clothing around waist"
+      ],
+      "homeCare_ur": [
+        "تھوڑا تھوڑا بار بار کھائیں",
+        "کھانے کے ۳ گھنٹے بعد تک نہ لیٹیں",
+        "بستر کا سرہانہ ۶ سے ۸ انچ اونچا کریں",
+        "کمر کے گرد تنگ کپڑوں سے بچیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if symptoms don't improve with medication. Large hernias may need surgery",
+      "warning_ur": "اگر دوا سے علامات بہتر نہ ہوں تو ڈاکٹر سے ملیں۔ بڑے ہرنیا کو آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Anxiety Chest Pain (Ghabrahat ka Seene mein Dard)",
+      "common_ur": "اضطراب کا سینے میں درد",
+      "medical": "Anxiety-Related Chest Pain",
+      "medical_ur": "اضطراب سے متعلق سینے کا درد"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Chest tightness or discomfort",
+      "Sharp or stabbing chest pain",
+      "Rapid heartbeat",
+      "Related to stressful situations",
+      "Comes and goes, not related to activity"
+    ],
+    "symptoms_ur": [
+      "سینے میں جکڑن یا بے چینی",
+      "تیز یا چبھنے والا سینے کا درد",
+      "دل کی تیز دھڑکن",
+      "تناؤ والے حالات سے جڑا ہوا",
+      "آتا جاتا رہتا ہے، سرگرمی سے تعلق نہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Propranolol",
+          "brandName": "Inderal, Ciplar",
+          "note": "Reduces physical symptoms of anxiety",
+          "note_ur": "اضطراب کی جسمانی علامات کم کرتا ہے"
+        },
+        {
+          "name": "Sertraline",
+          "brandName": "Zoloft, Serlift",
+          "note": "For long-term anxiety management",
+          "note_ur": "طویل مدتی اضطراب کے انتظام کے لیے"
+        },
+        {
+          "name": "Alprazolam",
+          "brandName": "Xanax, Alprax",
+          "note": "For acute anxiety (use cautiously)",
+          "note_ur": "شدید اضطراب کے لیے (احتیاط سے استعمال کریں)"
+        }
+      ],
+      "homeCare": [
+        "Practice deep breathing exercises daily",
+        "Regular physical exercise",
+        "Adequate sleep 7-8 hours",
+        "Meditation and stress management"
+      ],
+      "homeCare_ur": [
+        "روزانہ گہری سانس کی مشقیں کریں",
+        "باقاعدہ جسمانی ورزش کریں",
+        "۷ سے ۸ گھنٹے کی نیند لیں",
+        "مراقبہ اور ذہنی تناؤ کا انتظام کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "First episode needs doctor visit to rule out heart problem. Once diagnosed as anxiety, work with psychiatrist for management",
+      "warning_ur": "پہلے دورے میں دل کی بیماری رد کرنے کے لیے ڈاکٹر سے ملیں۔ تشخیص کے بعد ماہر نفسیات سے انتظام کروائیں"
+    }
+  },
+  {
+    "bodyPart": "Chest",
+    "disease": {
+      "common": "Gynecomastia (Mardon mein Chhati ka Barhna)",
+      "common_ur": "گائنیکوماسٹیا (مردوں میں چھاتی کا بڑھنا)",
+      "medical": "Gynecomastia",
+      "medical_ur": "گائنیکوماسٹیا"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Enlarged breast tissue in males",
+      "Tenderness in breast area",
+      "Swelling of breast gland tissue",
+      "Can occur in teenagers or older men",
+      "Usually affects both breasts"
+    ],
+    "symptoms_ur": [
+      "مردوں میں چھاتی کے ٹشو کا بڑھنا",
+      "چھاتی کے حصے میں درد",
+      "چھاتی کے غدود کے ٹشو کی سوجن",
+      "نوجوانوں یا بوڑھے مردوں میں ہو سکتا ہے",
+      "عموماً دونوں چھاتیاں متاثر ہوتی ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Tamoxifen",
+          "brandName": "Nolvadex",
+          "note": "Reduces breast tissue (prescription needed)",
+          "note_ur": "چھاتی کا ٹشو کم کرتا ہے (نسخہ ضروری ہے)"
+        },
+        {
+          "name": "Anastrozole",
+          "brandName": "Arimidex",
+          "note": "Blocks estrogen production",
+          "note_ur": "ایسٹروجن کی پیداوار روکتا ہے"
+        },
+        {
+          "name": "Testosterone",
+          "brandName": "Various preparations",
+          "note": "If caused by low testosterone levels",
+          "note_ur": "اگر ٹیسٹوسٹیرون کم ہونے کی وجہ سے ہو"
+        }
+      ],
+      "homeCare": [
+        "Weight loss if overweight",
+        "Avoid anabolic steroids and marijuana",
+        "Check medications that may cause it",
+        "Regular exercise - chest workouts"
+      ],
+      "homeCare_ur": [
+        "زیادہ وزن ہو تو کم کریں",
+        "اینابولک سٹیرائیڈز اور چرس سے پرہیز کریں",
+        "ایسی دوائیں چیک کریں جو اس کا سبب بن سکتی ہیں",
+        "باقاعدہ ورزش کریں — سینے کی ورزشیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor to rule out serious causes and for proper diagnosis. Surgery may be option if medication doesn't help",
+      "warning_ur": "سنگین وجوہات رد کرنے اور مناسب تشخیص کے لیے ڈاکٹر سے ملیں۔ اگر دوا کام نہ کرے تو آپریشن بھی ممکن ہے"
+    }
+  }
+]

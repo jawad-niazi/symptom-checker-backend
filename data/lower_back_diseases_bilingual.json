@@ -1,0 +1,1868 @@
+[
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Lower Back Pain (Kamar Dard)",
+      "common_ur": "کمر درد",
+      "medical": "Acute Lower Back Pain / Lumbago",
+      "medical_ur": "ایکیوٹ لمبر بیک پین / لمباگو"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Dull aching pain in lower back",
+      "Muscle stiffness",
+      "Pain worsens with movement",
+      "Difficulty standing straight",
+      "Most common complaint in Pakistan - affects 80% at some point"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے میں ہلکا درد",
+      "پٹھوں کی اکڑاہٹ",
+      "حرکت سے درد بڑھتا ہے",
+      "سیدھا کھڑا ہونے میں دشواری",
+      "پاکستان میں سب سے عام شکایت — اسی فیصد لوگ کبھی نہ کبھی متاثر ہوتے ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "First-line treatment for back pain",
+          "note_ur": "کمر درد کا پہلا علاج"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Calpol",
+          "note": "Safe pain relief",
+          "note_ur": "محفوظ درد کشا"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm - short term use",
+          "note_ur": "پٹھوں کی اینٹھن کے لیے — مختصر مدت استعمال"
+        }
+      ],
+      "homeCare": [
+        "Apply heat pad on lower back",
+        "Stay active - bed rest not recommended",
+        "Gentle stretching exercises",
+        "Avoid heavy lifting for few days"
+      ],
+      "homeCare_ur": [
+        "کمر کے نچلے حصے پر گرم پیڈ لگائیں",
+        "متحرک رہیں — بستر پر آرام تجویز نہیں",
+        "نرم کھنچاؤ کی مشقیں کریں",
+        "چند دن بھاری وزن اٹھانے سے پرہیز"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain lasts more than 6 weeks, leg weakness, loss of bladder control, or severe pain",
+      "warning_ur": "چھ ہفتوں سے زیادہ درد، ٹانگ میں کمزوری، پیشاب پر قابو نہ رہے یا شدید درد ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Slipped Disc (Disc ka Nikalna)",
+      "common_ur": "سلپڈ ڈسک (ڈسک کا نکلنا)",
+      "medical": "Lumbar Disc Herniation",
+      "medical_ur": "لمبر ڈسک ہرنیشن"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe lower back pain",
+      "Pain shooting down leg (sciatica)",
+      "Numbness or tingling in leg",
+      "Weakness in leg or foot",
+      "Pain worsens with sitting, bending, coughing"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے میں شدید درد",
+      "ٹانگ میں درد کا اترنا (سائیٹیکا)",
+      "ٹانگ میں سن پن یا جھنجھناہٹ",
+      "ٹانگ یا پاؤں میں کمزوری",
+      "بیٹھنے، جھکنے یا کھانسنے سے درد بڑھتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Nerve pain medication",
+          "note_ur": "اعصابی درد کی دوا"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Pregabalin",
+          "brandName": "Lyrica, Pregabalin",
+          "note": "Alternative nerve pain treatment",
+          "note_ur": "اعصابی درد کا متبادل علاج"
+        }
+      ],
+      "homeCare": [
+        "Ice for first 48 hours, then heat",
+        "Gentle walking as tolerated",
+        "Avoid sitting for long periods",
+        "Sleep on side with pillow between knees"
+      ],
+      "homeCare_ur": [
+        "پہلے اڑتالیس گھنٹے برف، پھر گرمائش",
+        "برداشت کے مطابق نرم چلنا",
+        "لمبے عرصے بیٹھنے سے پرہیز",
+        "گھٹنوں کے درمیان تکیہ رکھ کر پہلو پر سوئیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor urgently if leg weakness, foot drop, or loss of bladder/bowel control. May need MRI and possibly surgery",
+      "warning_ur": "ٹانگ میں کمزوری، پاؤں کا گرنا یا پیشاب/پاخانے پر قابو نہ رہے تو فوری ڈاکٹر سے ملیں۔ ایم آر آئی اور آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Sciatica (Kamar se Taang mein Dard)",
+      "common_ur": "سائیٹیکا (کمر سے ٹانگ میں درد)",
+      "medical": "Sciatica / Sciatic Nerve Pain",
+      "medical_ur": "سائیٹیکا / سائیٹک اعصابی درد"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain radiating from lower back down leg",
+      "Sharp shooting or burning pain",
+      "Numbness or tingling in leg",
+      "Weakness in affected leg",
+      "Very common in drivers, people sitting long hours"
+    ],
+    "symptoms_ur": [
+      "کمر سے ٹانگ تک اترتا ہوا درد",
+      "تیز چھبن یا جلن کا درد",
+      "ٹانگ میں سن پن یا جھنجھناہٹ",
+      "متاثرہ ٹانگ میں کمزوری",
+      "ڈرائیوروں اور لمبے وقت بیٹھنے والوں میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Most effective for nerve pain",
+          "note_ur": "اعصابی درد کے لیے سب سے مؤثر"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Vitamin B complex",
+          "brandName": "Neurobion, Becosules",
+          "note": "Supports nerve health",
+          "note_ur": "اعصابی صحت کو سہارا دیتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Apply heat or ice to lower back",
+        "Gentle stretching exercises for hamstring and piriformis",
+        "Avoid prolonged sitting",
+        "Walk regularly"
+      ],
+      "homeCare_ur": [
+        "کمر کے نچلے حصے پر گرمائش یا برف لگائیں",
+        "ہیمسٹرنگ اور پریفارمس کے لیے نرم کھنچاؤ",
+        "لمبے عرصے بیٹھنے سے پرہیز",
+        "باقاعدگی سے چلیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if severe pain, progressive weakness, or not improving in 2 weeks. May need physiotherapy or epidural injections",
+      "warning_ur": "شدید درد، بڑھتی کمزوری یا دو ہفتوں میں بہتری نہ ہو تو ڈاکٹر سے ملیں۔ فزیوتھیراپی یا ایپیڈیورل انجیکشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Kidney Stone Pain (Gurday ki Patthari ka Dard)",
+      "common_ur": "گردے کی پتھری کا درد",
+      "medical": "Renal Colic",
+      "medical_ur": "رینل کولک"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe pain in lower back and side",
+      "Pain radiating to groin",
+      "Comes in waves",
+      "Nausea and vomiting",
+      "Blood in urine - very common in hot Pakistani climate"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے اور پہلو میں شدید درد",
+      "کمر سے کوکھ تک اترتا درد",
+      "لہروں میں آتا ہے",
+      "متلی اور قے",
+      "پیشاب میں خون — گرم پاکستانی موسم میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Diclofenac",
+          "brandName": "Voltaren injection, Dicloran",
+          "note": "Best pain relief for kidney stones",
+          "note_ur": "گردے کی پتھری کے درد کا بہترین علاج"
+        },
+        {
+          "name": "Tamsulosin",
+          "brandName": "Urimax, Flomax",
+          "note": "Helps stone pass through ureter",
+          "note_ur": "پتھری کو نالی سے گزرنے میں مدد کرتا ہے"
+        },
+        {
+          "name": "Buscopan",
+          "brandName": "Hyoscine butylbromide",
+          "note": "Reduces spasm and pain",
+          "note_ur": "اینٹھن اور درد کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Drink 3-4 liters water daily",
+        "Strain urine to catch stone",
+        "Apply heat pad on painful area",
+        "Walk to help stone move"
+      ],
+      "homeCare_ur": [
+        "روزانہ تین سے چار لیٹر پانی پیئں",
+        "پتھری پکڑنے کے لیے پیشاب چھانیں",
+        "درد والی جگہ گرم پیڈ لگائیں",
+        "پتھری کو حرکت دینے کے لیے چلیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - See doctor for pain management and imaging. Large stones may need lithotripsy. Emergency if fever or unable to urinate",
+      "warning_ur": "فوری ضروری — درد کے علاج اور امیجنگ کے لیے ڈاکٹر سے ملیں۔ بڑی پتھری کو لیتھوٹرپسی کی ضرورت۔ بخار یا پیشاب نہ آئے تو ایمرجنسی"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Spinal Stenosis (Reerh ki Haddi ka Tang Hona)",
+      "common_ur": "اسپائنل اسٹینوسس (ریڑھ کی ہڈی کا تنگ ہونا)",
+      "medical": "Lumbar Spinal Stenosis",
+      "medical_ur": "لمبر اسپائنل اسٹینوسس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Lower back pain",
+      "Leg pain when walking (neurogenic claudication)",
+      "Relief when sitting or leaning forward",
+      "Numbness or weakness in legs",
+      "Common in elderly"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے میں درد",
+      "چلنے پر ٹانگوں میں درد (نیوروجینک کلاڈیکیشن)",
+      "بیٹھنے یا آگے جھکنے سے آرام",
+      "ٹانگوں میں سن پن یا کمزوری",
+      "بزرگوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For nerve pain",
+          "note_ur": "اعصابی درد کے لیے"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Epidural steroid injections",
+          "brandName": "Given by pain specialist",
+          "note": "Provides temporary relief",
+          "note_ur": "عارضی آرام دیتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Use shopping cart or walker when walking",
+        "Physical therapy exercises",
+        "Maintain healthy weight",
+        "Sleep in fetal position"
+      ],
+      "homeCare_ur": [
+        "چلتے وقت ٹرالی یا واکر استعمال کریں",
+        "فزیکل تھیراپی مشقیں",
+        "صحت مند وزن برقرار رکھیں",
+        "جنین کی پوزیشن میں سوئیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires spine specialist. Severe cases may need decompression surgery. Progressive weakness needs urgent evaluation",
+      "warning_ur": "ریڑھ کے ماہر کی ضرورت ہے۔ شدید حالات میں ڈیکمپریشن آپریشن۔ بڑھتی کمزوری کا فوری معائنہ ضروری"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Spondylolisthesis (Reerh ki Haddi ka Khisak Jana)",
+      "common_ur": "اسپونڈیلولسٹھیسس (ریڑھ کی ہڈی کا کھسک جانا)",
+      "medical": "Spondylolisthesis",
+      "medical_ur": "اسپونڈیلولسٹھیسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Lower back pain",
+      "Pain in buttocks and legs",
+      "Tight hamstring muscles",
+      "Difficulty standing for long",
+      "Can cause spinal instability"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے میں درد",
+      "سرین اور ٹانگوں میں درد",
+      "ہیمسٹرنگ پٹھوں کا کھنچاؤ",
+      "لمبے عرصے کھڑا رہنے میں دشواری",
+      "ریڑھ کا عدم استحکام ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "پٹھوں کی اینٹھن کے لیے"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "If nerve pain present",
+          "note_ur": "اگر اعصابی درد ہو"
+        }
+      ],
+      "homeCare": [
+        "Physical therapy - core strengthening",
+        "Avoid heavy lifting and twisting",
+        "Wear back brace if prescribed",
+        "Hamstring stretching exercises"
+      ],
+      "homeCare_ur": [
+        "فزیکل تھیراپی — مرکزی پٹھوں کو مضبوط کریں",
+        "بھاری وزن اور مروڑنے سے پرہیز",
+        "تجویز کردہ ہو تو پیٹھ کی پٹی پہنیں",
+        "ہیمسٹرنگ کھنچاؤ کی مشقیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires X-ray or MRI for diagnosis. Severe cases may need spinal fusion surgery",
+      "warning_ur": "تشخیص کے لیے ایکس ریز یا ایم آر آئی ضروری۔ شدید حالات میں اسپائنل فیوژن آپریشن ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Muscle Strain (Kamar ki Muscle ka Khinchao)",
+      "common_ur": "مسل اسٹرین (کمر کے پٹھے کا کھنچاؤ)",
+      "medical": "Lumbar Strain",
+      "medical_ur": "لمبر اسٹرین"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Sudden pain after lifting or twisting",
+      "Localized muscle tenderness",
+      "Muscle spasm",
+      "Difficulty bending or straightening",
+      "Very common after lifting heavy loads improperly"
+    ],
+    "symptoms_ur": [
+      "اٹھانے یا مروڑنے کے بعد اچانک درد",
+      "مخصوص جگہ پٹھوں میں درد",
+      "پٹھوں کی اینٹھن",
+      "جھکنے یا سیدھا ہونے میں دشواری",
+      "غلط طریقے سے بھاری وزن اٹھانے کے بعد بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and inflammation",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Safe pain relief",
+          "note_ur": "محفوظ درد کشا"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel, Dicloran",
+          "note": "Apply on painful area",
+          "note_ur": "درد والی جگہ لگائیں"
+        }
+      ],
+      "homeCare": [
+        "Apply heat pad after 48 hours",
+        "Gentle stretching when pain allows",
+        "Stay active - avoid bed rest",
+        "Use proper lifting technique in future"
+      ],
+      "homeCare_ur": [
+        "اڑتالیس گھنٹے بعد گرم پیڈ لگائیں",
+        "درد اجازت دے تو نرم کھنچاؤ",
+        "متحرک رہیں — بستر پر آرام سے پرہیز",
+        "آئندہ صحیح طریقے سے وزن اٹھائیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain is severe, not improving in 1 week, or radiation to legs",
+      "warning_ur": "شدید درد ہو، ایک ہفتے میں بہتری نہ ہو یا ٹانگوں میں درد اترے تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Ankylosing Spondylitis (Reerh ki Haddi ka Jam Jana)",
+      "common_ur": "اینکائلوزنگ اسپونڈیلائٹس (ریڑھ کی ہڈی کا جم جانا)",
+      "medical": "Ankylosing Spondylitis",
+      "medical_ur": "اینکائلوزنگ اسپونڈیلائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Chronic lower back pain and stiffness",
+      "Pain worse at night and early morning",
+      "Improves with exercise",
+      "Progressive loss of spinal flexibility",
+      "More common in young men under 40"
+    ],
+    "symptoms_ur": [
+      "کمر میں دائمی درد اور اکڑاہٹ",
+      "رات اور صبح سویرے زیادہ درد",
+      "ورزش سے بہتری",
+      "ریڑھ کی لچک کا آہستہ آہستہ کم ہونا",
+      "چالیس سال سے کم عمر نوجوان مردوں میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Indomethacin",
+          "brandName": "Indocap, Indocin",
+          "note": "Most effective NSAID for AS",
+          "note_ur": "اے ایس کے لیے سب سے مؤثر این ایس اے آئی ڈی"
+        },
+        {
+          "name": "Sulfasalazine",
+          "brandName": "Azulfidine",
+          "note": "Disease modifying medication",
+          "note_ur": "بیماری کو تبدیل کرنے والی دوا"
+        },
+        {
+          "name": "TNF inhibitors",
+          "brandName": "Adalimumab, Etanercept",
+          "note": "Biologic for severe cases (very expensive)",
+          "note_ur": "شدید حالات کے لیے بائیولوجک (بہت مہنگی)"
+        }
+      ],
+      "homeCare": [
+        "Daily exercise and stretching ESSENTIAL",
+        "Swimming is excellent",
+        "Sleep on firm mattress without pillow",
+        "Maintain upright posture"
+      ],
+      "homeCare_ur": [
+        "روزانہ ورزش اور کھنچاؤ انتہائی ضروری",
+        "تیراکی بہترین ہے",
+        "بغیر تکیے کے سخت گدے پر سوئیں",
+        "سیدھی وضع برقرار رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires rheumatologist. Lifelong condition. Exercise crucial to prevent spinal fusion. HLA-B27 blood test helpful",
+      "warning_ur": "ریوماٹولوجسٹ کی ضرورت ہے۔ تاحیات بیماری۔ ریڑھ کے جڑنے سے بچنے کے لیے ورزش ضروری۔ ایچ ایل اے بی ستائیس خون کا ٹیسٹ مفید"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Kidney Infection (Gurday ki Infection)",
+      "common_ur": "گردے کی انفیکشن",
+      "medical": "Pyelonephritis",
+      "medical_ur": "پائلونیفرائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Lower back pain on one or both sides",
+      "High fever and chills",
+      "Nausea and vomiting",
+      "Painful urination",
+      "Cloudy or bloody urine"
+    ],
+    "symptoms_ur": [
+      "ایک یا دونوں طرف کمر کے نچلے حصے میں درد",
+      "تیز بخار اور کپکپی",
+      "متلی اور قے",
+      "پیشاب میں جلن",
+      "دھندلا یا خونی پیشاب"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ciprofloxacin",
+          "brandName": "Cipro, Ciprofloxacin",
+          "note": "Antibiotic for kidney infection",
+          "note_ur": "گردے کی انفیکشن کا اینٹی بائیوٹک"
+        },
+        {
+          "name": "Ceftriaxone",
+          "brandName": "Rocephin, Cefaxone",
+          "note": "IV antibiotic for severe cases",
+          "note_ur": "شدید حالات میں نس کے ذریعے اینٹی بائیوٹک"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "For fever and pain",
+          "note_ur": "بخار اور درد کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Drink plenty of water",
+        "Complete full antibiotic course",
+        "Rest as much as possible",
+        "Apply heat pad on back"
+      ],
+      "homeCare_ur": [
+        "خوب پانی پیئں",
+        "اینٹی بائیوٹک کا پورا کورس مکمل کریں",
+        "زیادہ سے زیادہ آرام کریں",
+        "پیٹھ پر گرم پیڈ لگائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs immediate treatment. Severe cases need hospitalization. Can cause permanent kidney damage if untreated",
+      "warning_ur": "فوری ضروری — فوری علاج ضروری ہے۔ شدید حالات میں ہسپتال داخلہ۔ علاج نہ ہو تو گردے کو مستقل نقصان ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Compression Fracture (Reerh ki Haddi Dabna)",
+      "common_ur": "کمپریشن فریکچر (ریڑھ کی ہڈی کا دبنا)",
+      "medical": "Vertebral Compression Fracture",
+      "medical_ur": "ورٹیبرل کمپریشن فریکچر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Sudden severe back pain",
+      "Pain worsens when standing",
+      "Height loss",
+      "Stooped posture",
+      "Common in elderly with osteoporosis"
+    ],
+    "symptoms_ur": [
+      "اچانک شدید کمر درد",
+      "کھڑے ہونے سے درد بڑھتا ہے",
+      "قد کا کم ہونا",
+      "جھکی ہوئی وضع",
+      "ہڈیوں کے بھربھرے پن والے بزرگوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Regular pain management",
+          "note_ur": "باقاعدہ درد کا انتظام"
+        },
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "Stronger pain relief",
+          "note_ur": "طاقتور درد کشا"
+        },
+        {
+          "name": "Calcium and Vitamin D",
+          "brandName": "Caltrate, CalD",
+          "note": "For bone health",
+          "note_ur": "ہڈیوں کی صحت کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Rest initially",
+        "Back brace if prescribed",
+        "Gradual increase in activity",
+        "Fall prevention measures at home"
+      ],
+      "homeCare_ur": [
+        "ابتدا میں آرام",
+        "تجویز کردہ ہو تو پیٹھ کی پٹی",
+        "سرگرمی آہستہ آہستہ بڑھائیں",
+        "گھر میں گرنے سے بچاؤ کے اقدامات"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs X-ray or MRI. Severe cases may need vertebroplasty. Treat osteoporosis to prevent more fractures",
+      "warning_ur": "فوری ضروری — ایکس ریز یا ایم آر آئی ضروری۔ شدید حالات میں ورٹیبروپلاسٹی۔ مزید فریکچر سے بچنے کے لیے ہڈیوں کا کمزور پن ٹھیک کریں"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Facet Joint Pain (Jor ka Dard)",
+      "common_ur": "فیسٹ جوائنٹ درد (جوڑ کا درد)",
+      "medical": "Facet Joint Syndrome",
+      "medical_ur": "فیسٹ جوائنٹ سنڈروم"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Localized lower back pain",
+      "Pain worsens with standing and twisting",
+      "Relief when sitting or lying down",
+      "Stiffness in morning",
+      "No leg pain"
+    ],
+    "symptoms_ur": [
+      "مخصوص جگہ کمر کے نچلے حصے میں درد",
+      "کھڑے ہونے اور مروڑنے سے درد بڑھتا ہے",
+      "بیٹھنے یا لیٹنے سے آرام",
+      "صبح اکڑاہٹ",
+      "ٹانگوں میں درد نہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد سے آرام"
+        },
+        {
+          "name": "Facet joint injections",
+          "brandName": "Steroid + local anesthetic",
+          "note": "By pain specialist for persistent pain",
+          "note_ur": "مستقل درد کے لیے پین اسپیشلسٹ کے ذریعے"
+        }
+      ],
+      "homeCare": [
+        "Apply heat to lower back",
+        "Avoid prolonged standing",
+        "Core strengthening exercises",
+        "Maintain good posture"
+      ],
+      "homeCare_ur": [
+        "کمر کے نچلے حصے پر گرمائش لگائیں",
+        "لمبے عرصے کھڑے رہنے سے پرہیز",
+        "مرکزی پٹھوں کو مضبوط کریں",
+        "اچھی وضع برقرار رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if pain persists. May need diagnostic facet block to confirm diagnosis",
+      "warning_ur": "درد رہے تو ڈاکٹر سے ملیں۔ تشخیص کی تصدیق کے لیے ڈائیگنوسٹک فیسٹ بلاک کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Cauda Equina Syndrome (Reerh ki Nasein Dabna)",
+      "common_ur": "کاؤڈا اکوائنا سنڈروم (ریڑھ کی نسیں دبنا)",
+      "medical": "Cauda Equina Syndrome",
+      "medical_ur": "کاؤڈا اکوائنا سنڈروم"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe lower back pain",
+      "Loss of bladder or bowel control",
+      "Numbness in saddle area (between legs)",
+      "Weakness in both legs",
+      "Sexual dysfunction"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے میں شدید درد",
+      "پیشاب یا پاخانے پر قابو نہ رہنا",
+      "ٹانگوں کے درمیانی حصے میں سن پن",
+      "دونوں ٹانگوں میں کمزوری",
+      "جنسی خرابی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Emergency surgery",
+          "brandName": "Urgent decompression",
+          "note": "MUST be done within 48 hours",
+          "note_ur": "اڑتالیس گھنٹوں کے اندر ضرور کرنا ہے"
+        },
+        {
+          "name": "IV steroids",
+          "brandName": "Dexamethasone, Methylprednisolone",
+          "note": "Reduces swelling before surgery",
+          "note_ur": "آپریشن سے پہلے سوجن کم کرتا ہے"
+        },
+        {
+          "name": "Strong pain medications",
+          "brandName": "Morphine, Pethidine",
+          "note": "In hospital setting",
+          "note_ur": "ہسپتال میں"
+        }
+      ],
+      "homeCare": [
+        "Call 1122 immediately",
+        "Go to emergency NOW",
+        "Do not delay - permanent damage possible",
+        "Lie flat while waiting for ambulance"
+      ],
+      "homeCare_ur": [
+        "فوری طور پر ایک ایک دو دو کو کال کریں",
+        "ابھی ایمرجنسی جائیں",
+        "دیری نہ کریں — مستقل نقصان ہو سکتا ہے",
+        "ایمبولینس کا انتظار کرتے ہوئے سیدھا لیٹیں"
+      ],
+      "seeDoctor": true,
+      "warning": "SURGICAL EMERGENCY - Needs immediate surgery within 48 hours or risk permanent paralysis and incontinence. Rush to hospital with neurosurgery",
+      "warning_ur": "سرجیکل ایمرجنسی — اڑتالیس گھنٹوں کے اندر آپریشن ضروری ورنہ مستقل فالج اور بے قابو پیشاب/پاخانہ۔ نیوروسرجری والے ہسپتال دوڑیں"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Piriformis Syndrome (Surin ki Muscle ka Dard)",
+      "common_ur": "پیریفارمس سنڈروم (سرین کے پٹھے کا درد)",
+      "medical": "Piriformis Syndrome",
+      "medical_ur": "پیریفارمس سنڈروم"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Deep buttock pain",
+      "Pain radiates down back of leg",
+      "Pain worsens with sitting",
+      "Mimics sciatica",
+      "Common in drivers, people sitting on hard surfaces"
+    ],
+    "symptoms_ur": [
+      "سرین میں گہرا درد",
+      "ٹانگ کے پچھلے حصے میں درد اترتا ہے",
+      "بیٹھنے سے درد بڑھتا ہے",
+      "سائیٹیکا جیسا محسوس ہوتا ہے",
+      "ڈرائیوروں اور سخت سطح پر بیٹھنے والوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "پٹھوں کی اینٹھن کے لیے"
+        },
+        {
+          "name": "Piriformis injection",
+          "brandName": "Steroid injection into muscle",
+          "note": "By specialist if conservative treatment fails",
+          "note_ur": "معمول کا علاج ناکام ہو تو ماہر کے ذریعے"
+        }
+      ],
+      "homeCare": [
+        "Piriformis stretching exercises",
+        "Avoid prolonged sitting",
+        "Use cushion when sitting",
+        "Ice then heat therapy"
+      ],
+      "homeCare_ur": [
+        "پیریفارمس کھنچاؤ کی مشقیں",
+        "لمبے عرصے بیٹھنے سے پرہیز",
+        "بیٹھتے وقت گدی استعمال کریں",
+        "پہلے برف پھر گرمائش"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if not improving with stretches in 2-3 weeks. May need physiotherapy",
+      "warning_ur": "دو سے تین ہفتوں میں کھنچاؤ سے بہتری نہ ہو تو ڈاکٹر سے ملیں۔ فزیوتھیراپی کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Pregnancy Back Pain (Hamal ka Kamar Dard)",
+      "common_ur": "حمل کا کمر درد",
+      "medical": "Pregnancy-Related Lower Back Pain",
+      "medical_ur": "حمل سے متعلق کمر کا درد"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Lower back pain during pregnancy",
+      "Pain worsens as pregnancy progresses",
+      "Difficulty standing for long",
+      "Pelvic pain",
+      "Very common - affects 50-70% of pregnant women"
+    ],
+    "symptoms_ur": [
+      "حمل کے دوران کمر کے نچلے حصے میں درد",
+      "حمل بڑھنے کے ساتھ درد بڑھتا ہے",
+      "لمبے عرصے کھڑا رہنے میں دشواری",
+      "شرمگاہ کے علاقے میں درد",
+      "بہت عام — پچاس سے ستر فیصد حاملہ خواتین متاثر"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "ONLY safe painkiller in pregnancy",
+          "note_ur": "حمل میں صرف یہی محفوظ درد کشا"
+        },
+        {
+          "name": "Pregnancy support belt",
+          "brandName": "Maternity belt",
+          "note": "Provides back support",
+          "note_ur": "کمر کو سہارا دیتی ہے"
+        },
+        {
+          "name": "Avoid other medications",
+          "brandName": "No NSAIDs, no muscle relaxants",
+          "note": "Can harm baby",
+          "note_ur": "بچے کو نقصان پہنچا سکتی ہیں"
+        }
+      ],
+      "homeCare": [
+        "Prenatal exercises and yoga",
+        "Sleep on side with pillow between knees",
+        "Warm compress on back",
+        "Wear low-heeled shoes"
+      ],
+      "homeCare_ur": [
+        "قبل از پیدائش ورزش اور یوگا",
+        "گھٹنوں کے درمیان تکیہ رکھ کر پہلو پر سوئیں",
+        "پیٹھ پر گرم سیک",
+        "کم ایڑی کے جوتے پہنیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if severe pain, fever, or vaginal bleeding. Most back pain resolves after delivery",
+      "warning_ur": "شدید درد، بخار یا اندام نہانی سے خون آئے تو ڈاکٹر سے ملیں۔ اکثر کمر درد ولادت کے بعد ٹھیک ہو جاتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Spinal Tuberculosis (Reerh ki TB / Pott's Disease)",
+      "common_ur": "ریڑھ کی ٹی بی / پوٹس بیماری",
+      "medical": "Spinal Tuberculosis",
+      "medical_ur": "اسپائنل ٹیوبرکیولوسس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Chronic lower back pain",
+      "Night sweats and fever",
+      "Weight loss",
+      "Gradually worsening pain",
+      "May cause spinal deformity - still common in Pakistan"
+    ],
+    "symptoms_ur": [
+      "کمر میں دائمی درد",
+      "رات کو پسینہ اور بخار",
+      "وزن میں کمی",
+      "آہستہ آہستہ بڑھتا ہوا درد",
+      "ریڑھ کی بگاڑ ہو سکتی ہے — پاکستان میں اب بھی عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Rifampicin",
+          "brandName": "Rifadin, Rimactane",
+          "note": "First-line anti-TB drug",
+          "note_ur": "ٹی بی کی پہلی لائن دوا"
+        },
+        {
+          "name": "Isoniazid",
+          "brandName": "INH, Isonicid",
+          "note": "Key TB medication",
+          "note_ur": "ٹی بی کی اہم دوا"
+        },
+        {
+          "name": "Pyrazinamide",
+          "brandName": "PZA",
+          "note": "Part of TB treatment",
+          "note_ur": "ٹی بی علاج کا حصہ"
+        },
+        {
+          "name": "Ethambutol",
+          "brandName": "Myambutol",
+          "note": "Fourth drug in spinal TB",
+          "note_ur": "ریڑھ کی ٹی بی میں چوتھی دوا"
+        }
+      ],
+      "homeCare": [
+        "Complete 12-18 months treatment - NEVER miss",
+        "Complete bed rest initially",
+        "High protein diet",
+        "May need back brace"
+      ],
+      "homeCare_ur": [
+        "بارہ سے اٹھارہ ماہ علاج مکمل کریں — کبھی نہ چھوڑیں",
+        "ابتدا میں مکمل بستر آرام",
+        "پروٹین سے بھرپور خوراک",
+        "پیٹھ کی پٹی کی ضرورت ہو سکتی ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "SERIOUS - FREE treatment at TB centers. Needs MRI. May need surgery if severe. Can cause paralysis if untreated",
+      "warning_ur": "سنگین — ٹی بی مراکز پر مفت علاج۔ ایم آر آئی ضروری۔ شدید ہو تو آپریشن۔ علاج نہ ہو تو فالج ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Osteoporosis (Haddiyon ka Kamzor Hona)",
+      "common_ur": "آسٹیوپوروسس (ہڈیوں کا کمزور ہونا)",
+      "medical": "Osteoporosis",
+      "medical_ur": "آسٹیوپوروسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Back pain from fractures",
+      "Height loss over time",
+      "Stooped posture",
+      "Fragile bones",
+      "Very common in Pakistani women - vitamin D deficiency"
+    ],
+    "symptoms_ur": [
+      "فریکچر سے کمر درد",
+      "وقت کے ساتھ قد کا کم ہونا",
+      "جھکی ہوئی وضع",
+      "ہڈیوں کا کمزور ہونا",
+      "پاکستانی خواتین میں بہت عام — وٹامن ڈی کی کمی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Calcium and Vitamin D",
+          "brandName": "Caltrate, CalD",
+          "note": "Daily essential supplements",
+          "note_ur": "روزانہ ضروری سپلیمنٹ"
+        },
+        {
+          "name": "Alendronate",
+          "brandName": "Fosamax, Osteonate",
+          "note": "Weekly tablet - strengthens bones",
+          "note_ur": "ہفتہ وار گولی — ہڈیاں مضبوط کرتی ہے"
+        },
+        {
+          "name": "Risedronate",
+          "brandName": "Actonel",
+          "note": "Alternative bisphosphonate",
+          "note_ur": "متبادل بسفاسفونیٹ"
+        }
+      ],
+      "homeCare": [
+        "Weight-bearing exercise daily",
+        "Get sunlight for vitamin D - 15-20 minutes",
+        "Adequate calcium in diet",
+        "Fall prevention at home"
+      ],
+      "homeCare_ur": [
+        "روزانہ وزن اٹھانے والی ورزش",
+        "وٹامن ڈی کے لیے پندرہ سے بیس منٹ دھوپ میں بیٹھیں",
+        "خوراک میں کافی کیلشیم",
+        "گھر میں گرنے سے بچاؤ"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs bone density scan (DEXA). Prevent fractures with treatment. Very common due to purdah limiting sun exposure",
+      "warning_ur": "ہڈیوں کی کثافت کا اسکین (ڈیکسا) ضروری۔ علاج سے فریکچر روکیں۔ پردے کی وجہ سے دھوپ کم ملنے سے بہت عام"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Spinal Tumor (Reerh ki Rasoli)",
+      "common_ur": "ریڑھ کی رسولی",
+      "medical": "Spinal Tumor",
+      "medical_ur": "اسپائنل ٹیومر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Progressive back pain",
+      "Pain worse at night",
+      "Weakness in legs",
+      "Loss of sensation",
+      "Bowel or bladder problems"
+    ],
+    "symptoms_ur": [
+      "بڑھتا ہوا کمر درد",
+      "رات کو زیادہ درد",
+      "ٹانگوں میں کمزوری",
+      "احساس کا ختم ہونا",
+      "پاخانے یا پیشاب کی تکلیف"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Dexamethasone",
+          "brandName": "Decadron, Dexona",
+          "note": "Reduces spinal cord swelling",
+          "note_ur": "ریڑھ کی ہڈی کی سوجن کم کرتا ہے"
+        },
+        {
+          "name": "Strong pain medications",
+          "brandName": "Morphine, Tramadol",
+          "note": "Pain management",
+          "note_ur": "درد کا انتظام"
+        },
+        {
+          "name": "Surgery/Radiation/Chemo",
+          "brandName": "Various",
+          "note": "Depends on tumor type",
+          "note_ur": "رسولی کی نوعیت پر منحصر"
+        }
+      ],
+      "homeCare": [
+        "Complete rest as advised",
+        "Nutritious diet",
+        "Follow treatment protocols",
+        "Emotional support essential"
+      ],
+      "homeCare_ur": [
+        "ہدایت کے مطابق مکمل آرام",
+        "غذائیت بھرپور خوراک",
+        "علاج کے پروٹوکول پر عمل کریں",
+        "جذباتی سہارا ضروری"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs immediate MRI and neurosurgeon. May need emergency surgery if cord compression. Treatment at SKMCH, AKU",
+      "warning_ur": "فوری ضروری — فوری ایم آر آئی اور نیوروسرجن۔ ریڑھ کی ہڈی دبے تو ایمرجنسی آپریشن۔ علاج ایس کے ایم سی ایچ یا آغا خان میں"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Sacroiliac Joint Pain (Surin ka Jor)",
+      "common_ur": "سیکروایلیک جوائنٹ درد (سرین کا جوڑ)",
+      "medical": "Sacroiliitis",
+      "medical_ur": "سیکروایلائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain in lower back and buttocks",
+      "Pain on one or both sides",
+      "Pain worsens with stairs or standing from sitting",
+      "Pain radiates to thigh",
+      "Common in pregnancy, after injury"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے اور سرین میں درد",
+      "ایک یا دونوں طرف درد",
+      "سیڑھیاں چڑھنے یا بیٹھنے سے کھڑا ہونے پر درد بڑھتا ہے",
+      "ران میں درد اترتا ہے",
+      "حمل اور چوٹ کے بعد عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "پٹھوں کی اینٹھن کے لیے"
+        },
+        {
+          "name": "SI joint injection",
+          "brandName": "Steroid injection",
+          "note": "By pain specialist if persistent",
+          "note_ur": "مستقل درد کے لیے پین اسپیشلسٹ کے ذریعے"
+        }
+      ],
+      "homeCare": [
+        "SI joint stretches",
+        "Ice then heat therapy",
+        "Avoid prolonged standing on one leg",
+        "SI belt for support"
+      ],
+      "homeCare_ur": [
+        "ایس آئی جوائنٹ کے کھنچاؤ",
+        "پہلے برف پھر گرمائش",
+        "ایک ٹانگ پر لمبے عرصے کھڑے رہنے سے پرہیز",
+        "ایس آئی بیلٹ سہارے کے لیے"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis. May need X-ray or MRI. Physiotherapy very helpful",
+      "warning_ur": "درست تشخیص کے لیے ڈاکٹر سے ملیں۔ ایکس ریز یا ایم آر آئی ہو سکتا ہے۔ فزیوتھیراپی بہت مفید"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Spinal Infection (Reerh ki Infection)",
+      "common_ur": "ریڑھ کی انفیکشن",
+      "medical": "Discitis / Osteomyelitis",
+      "medical_ur": "ڈسکائٹس / آسٹیومائیلائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe back pain",
+      "Fever and chills",
+      "Cannot find comfortable position",
+      "Weight loss",
+      "May follow surgery or infection elsewhere"
+    ],
+    "symptoms_ur": [
+      "شدید کمر درد",
+      "بخار اور کپکپی",
+      "آرام دہ پوزیشن نہیں ملتی",
+      "وزن میں کمی",
+      "آپریشن یا کہیں اور انفیکشن کے بعد ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "IV Antibiotics",
+          "brandName": "Vancomycin, Ceftriaxone",
+          "note": "Given in hospital for 6-8 weeks",
+          "note_ur": "ہسپتال میں چھ سے آٹھ ہفتے دی جاتی ہیں"
+        },
+        {
+          "name": "Strong pain medications",
+          "brandName": "Morphine, Tramadol",
+          "note": "Pain management",
+          "note_ur": "درد کا انتظام"
+        },
+        {
+          "name": "Back brace",
+          "brandName": "TLSO brace",
+          "note": "Immobilization during healing",
+          "note_ur": "شفایابی کے دوران ساکت رکھنا"
+        }
+      ],
+      "homeCare": [
+        "Complete bed rest initially",
+        "Strict adherence to antibiotics",
+        "High protein diet",
+        "May take 3-6 months to heal"
+      ],
+      "homeCare_ur": [
+        "ابتدا میں مکمل بستر آرام",
+        "اینٹی بائیوٹک سختی سے جاری رکھیں",
+        "پروٹین سے بھرپور خوراک",
+        "صحت یابی میں تین سے چھ ماہ لگ سکتے ہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "SERIOUS - Needs urgent hospitalization. Requires MRI and blood cultures. Can cause permanent damage if untreated",
+      "warning_ur": "سنگین — فوری ہسپتال داخلہ ضروری۔ ایم آر آئی اور خون کی کلچر چاہیے۔ علاج نہ ہو تو مستقل نقصان"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Spondylosis (Reerh ki Haddi ka Ghisna)",
+      "common_ur": "اسپونڈیلوسس (ریڑھ کی ہڈی کا گھسنا)",
+      "medical": "Lumbar Spondylosis",
+      "medical_ur": "لمبر اسپونڈیلوسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Chronic lower back pain",
+      "Stiffness especially in morning",
+      "Pain worsens with activity",
+      "Reduced flexibility",
+      "Age-related wear and tear - very common over 50"
+    ],
+    "symptoms_ur": [
+      "کمر میں دائمی درد",
+      "خاص طور پر صبح اکڑاہٹ",
+      "سرگرمی سے درد بڑھتا ہے",
+      "لچک میں کمی",
+      "عمر سے متعلق گھساؤ — پچاس سال بعد بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Regular pain relief",
+          "note_ur": "باقاعدہ درد کشا"
+        },
+        {
+          "name": "Glucosamine",
+          "brandName": "Glucosamine tablets",
+          "note": "Joint supplement",
+          "note_ur": "جوڑوں کا سپلیمنٹ"
+        }
+      ],
+      "homeCare": [
+        "Regular gentle exercise",
+        "Apply heat before activity",
+        "Maintain healthy weight",
+        "Good posture important"
+      ],
+      "homeCare_ur": [
+        "باقاعدگی سے نرم ورزش",
+        "سرگرمی سے پہلے گرمائش لگائیں",
+        "صحت مند وزن برقرار رکھیں",
+        "اچھی وضع اہم ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis. X-ray shows degenerative changes. Physiotherapy helps",
+      "warning_ur": "درست تشخیص کے لیے ڈاکٹر سے ملیں۔ ایکس ریز میں تنزلی تبدیلیاں نظر آتی ہیں۔ فزیوتھیراپی مددگار"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Failed Back Surgery (Surgery ke Baad bhi Dard)",
+      "common_ur": "آپریشن کے بعد بھی درد (فیلڈ بیک سرجری سنڈروم)",
+      "medical": "Failed Back Surgery Syndrome",
+      "medical_ur": "فیلڈ بیک سرجری سنڈروم"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Persistent pain after spine surgery",
+      "May be worse than before surgery",
+      "Leg pain and numbness",
+      "Difficulty walking",
+      "Depression and frustration"
+    ],
+    "symptoms_ur": [
+      "ریڑھ کے آپریشن کے بعد مستقل درد",
+      "آپریشن سے پہلے سے زیادہ ہو سکتا ہے",
+      "ٹانگ میں درد اور سن پن",
+      "چلنے میں دشواری",
+      "ڈپریشن اور مایوسی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Nerve pain medication",
+          "note_ur": "اعصابی درد کی دوا"
+        },
+        {
+          "name": "Amitriptyline",
+          "brandName": "Tryptomer, Amitone",
+          "note": "Low dose for chronic pain",
+          "note_ur": "دائمی درد کے لیے کم مقدار"
+        },
+        {
+          "name": "Spinal cord stimulator",
+          "brandName": "Implanted device",
+          "note": "For refractory cases (very expensive)",
+          "note_ur": "مشکل حالات کے لیے (بہت مہنگا)"
+        }
+      ],
+      "homeCare": [
+        "Multidisciplinary pain management",
+        "Physical therapy",
+        "Psychological support",
+        "Realistic expectations about improvement"
+      ],
+      "homeCare_ur": [
+        "کثیر الشعبہ درد کا انتظام",
+        "فزیکل تھیراپی",
+        "نفسیاتی سہارا",
+        "بہتری کے بارے میں حقیقت پسندانہ توقعات"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires pain specialist. Complex condition. Revision surgery rarely helps. Focus on pain management",
+      "warning_ur": "پین اسپیشلسٹ کی ضرورت۔ پیچیدہ حالت۔ دوبارہ آپریشن کم ہی مدد کرتا ہے۔ درد کے انتظام پر توجہ دیں"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Spondylolysis (Reerh ki Haddi mein Crack)",
+      "common_ur": "اسپونڈیلولیسس (ریڑھ کی ہڈی میں دراڑ)",
+      "medical": "Spondylolysis",
+      "medical_ur": "اسپونڈیلولیسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Lower back pain in adolescents",
+      "Pain worsens with extension (bending back)",
+      "Common in young athletes",
+      "May lead to spondylolisthesis",
+      "Pain during sports"
+    ],
+    "symptoms_ur": [
+      "نوجوانوں میں کمر کے نچلے حصے میں درد",
+      "پیچھے جھکنے سے درد بڑھتا ہے",
+      "نوجوان کھلاڑیوں میں عام",
+      "اسپونڈیلولسٹھیسس کا باعث بن سکتا ہے",
+      "کھیل کے دوران درد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد سے آرام"
+        },
+        {
+          "name": "Back brace",
+          "brandName": "Rigid brace",
+          "note": "Worn for 3-6 months",
+          "note_ur": "تین سے چھ ماہ پہنی جائے"
+        }
+      ],
+      "homeCare": [
+        "Rest from sports for several months",
+        "Core strengthening exercises",
+        "Avoid hyperextension activities",
+        "Physical therapy essential"
+      ],
+      "homeCare_ur": [
+        "کئی ماہ کھیل سے آرام",
+        "مرکزی پٹھوں کو مضبوط کریں",
+        "ضرورت سے زیادہ پیچھے جھکنے سے پرہیز",
+        "فزیکل تھیراپی ضروری"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires X-ray or CT scan. Common in cricket bowlers and gymnasts. Early treatment prevents progression",
+      "warning_ur": "ایکس ریز یا سی ٹی اسکین ضروری۔ کرکٹ باؤلرز اور جمناسٹ میں عام۔ جلد علاج بڑھنے سے روکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Spina Bifida (Paida'ishi Reerh ki Kharabi)",
+      "common_ur": "اسپائنا بیفیڈا (پیدائشی ریڑھ کی خرابی)",
+      "medical": "Spina Bifida Occulta",
+      "medical_ur": "اسپائنا بیفیڈا اوکولٹا"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Usually no symptoms",
+      "Small dimple or hair tuft on lower back",
+      "May cause back pain in adults",
+      "Most people don't know they have it",
+      "Discovered incidentally on X-ray"
+    ],
+    "symptoms_ur": [
+      "عموماً کوئی علامت نہیں",
+      "کمر کے نچلے حصے پر چھوٹا گڑھا یا بالوں کا گچھا",
+      "بالغوں میں کمر درد ہو سکتا ہے",
+      "اکثر لوگوں کو معلوم نہیں ہوتا",
+      "ایکس ریز میں اتفاقاً دریافت"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Pain medications as needed",
+          "brandName": "Paracetamol, Ibuprofen",
+          "note": "If back pain develops",
+          "note_ur": "کمر درد ہو تو"
+        },
+        {
+          "name": "Usually no treatment needed",
+          "brandName": "Observation only",
+          "note": "Mild form of condition",
+          "note_ur": "ہلکی شکل — صرف نگرانی"
+        },
+        {
+          "name": "Folic acid supplementation",
+          "brandName": "Folic acid",
+          "note": "For pregnant women to prevent in baby",
+          "note_ur": "بچے میں روکنے کے لیے حاملہ خواتین کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Regular exercise",
+        "Maintain good posture",
+        "No special precautions needed",
+        "Most live normal lives"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ ورزش",
+        "اچھی وضع برقرار رکھیں",
+        "کوئی خاص احتیاط نہیں",
+        "اکثر لوگ معمول کی زندگی گزارتے ہیں"
+      ],
+      "seeDoctor": false,
+      "warning": "Usually benign. See doctor if neurological symptoms develop. Severe forms present at birth",
+      "warning_ur": "عموماً بے ضرر۔ اعصابی علامات ہوں تو ڈاکٹر سے ملیں۔ شدید شکلیں پیدائش پر ظاہر ہوتی ہیں"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Aortic Aneurysm (Bari Nas ka Phoolna)",
+      "common_ur": "ایورٹک اینیوریزم (بڑی نس کا پھولنا)",
+      "medical": "Abdominal Aortic Aneurysm",
+      "medical_ur": "ابڈومنل ایورٹک اینیوریزم"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Deep aching pain in lower back or abdomen",
+      "Pulsating sensation in abdomen",
+      "May have no symptoms until rupture",
+      "Risk: smoking, high BP, age over 60",
+      "Can present as back pain"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے یا پیٹ میں گہرا درد",
+      "پیٹ میں دھڑکنے کا احساس",
+      "پھٹنے تک کوئی علامت نہیں ہو سکتی",
+      "خطرہ: سگریٹ نوشی، ہائی بی پی، ساٹھ سال سے زیادہ عمر",
+      "کمر درد کی صورت میں ظاہر ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Beta-blockers",
+          "brandName": "Metoprolol, Atenolol",
+          "note": "Reduces pressure on aneurysm",
+          "note_ur": "اینیوریزم پر دباؤ کم کرتا ہے"
+        },
+        {
+          "name": "Statins",
+          "brandName": "Atorvastatin, Rosuvastatin",
+          "note": "Prevents progression",
+          "note_ur": "بڑھنے سے روکتا ہے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Open repair or endovascular",
+          "note": "For large aneurysms >5.5cm",
+          "note_ur": "پانچ اعشاریہ پانچ سینٹی میٹر سے بڑے اینیوریزم کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Quit smoking immediately - most important",
+        "Control blood pressure strictly",
+        "Regular ultrasound monitoring",
+        "Avoid heavy lifting"
+      ],
+      "homeCare_ur": [
+        "فوری سگریٹ نوشی چھوڑیں — سب سے اہم",
+        "بلڈ پریشر سختی سے کنٹرول کریں",
+        "باقاعدہ الٹراساؤنڈ نگرانی",
+        "بھاری وزن اٹھانے سے پرہیز"
+      ],
+      "seeDoctor": true,
+      "warning": "EMERGENCY if sudden severe back/abdominal pain - may be rupture. Men over 65 who smoked should get screening ultrasound",
+      "warning_ur": "ایمرجنسی — اچانک شدید کمر/پیٹ درد پھٹنا ہو سکتا ہے۔ سگریٹ پینے والے پینسٹھ سال سے زیادہ مردوں کو اسکریننگ الٹراساؤنڈ کروانا چاہیے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Psoas Abscess (Kamar ki Muscle mein Peep)",
+      "common_ur": "پسواس ابسیس (کمر کے پٹھے میں پیپ)",
+      "medical": "Psoas Abscess",
+      "medical_ur": "پسواس ابسیس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Lower back and hip pain",
+      "Fever and chills",
+      "Pain worsens with hip extension",
+      "Cannot straighten hip",
+      "Can follow TB or other infection"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے اور کولہے میں درد",
+      "بخار اور کپکپی",
+      "کولہا سیدھا کرنے سے درد بڑھتا ہے",
+      "کولہا سیدھا نہیں کر سکتے",
+      "ٹی بی یا دوسری انفیکشن کے بعد ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "IV Antibiotics",
+          "brandName": "Broad spectrum",
+          "note": "Prolonged course in hospital",
+          "note_ur": "ہسپتال میں طویل کورس"
+        },
+        {
+          "name": "Drainage procedure",
+          "brandName": "CT-guided or surgical",
+          "note": "Essential to drain pus",
+          "note_ur": "پیپ نکالنا ضروری"
+        },
+        {
+          "name": "Anti-TB treatment",
+          "brandName": "If TB is cause",
+          "note": "Common in Pakistan",
+          "note_ur": "پاکستان میں عام"
+        }
+      ],
+      "homeCare": [
+        "Complete hospitalization required",
+        "Cannot treat at home",
+        "Long recovery period",
+        "Physical therapy after drainage"
+      ],
+      "homeCare_ur": [
+        "مکمل ہسپتال داخلہ ضروری",
+        "گھر پر علاج ممکن نہیں",
+        "طویل صحت یابی",
+        "نکاسی کے بعد فزیکل تھیراپی"
+      ],
+      "seeDoctor": true,
+      "warning": "SERIOUS - Needs urgent CT scan and drainage. Can be life-threatening. More common in diabetics and immunocompromised",
+      "warning_ur": "سنگین — فوری سی ٹی اسکین اور نکاسی ضروری۔ جان لیوا ہو سکتا ہے۔ ذیابیطس اور کمزور قوت مدافعت والوں میں زیادہ عام"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Coccydynia (Dummay ka Dard)",
+      "common_ur": "کوکسیڈینیا (دُم کی ہڈی کا درد)",
+      "medical": "Coccydynia / Tailbone Pain",
+      "medical_ur": "کوکسیڈینیا / ٹیل بون درد"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain at very bottom of spine (tailbone)",
+      "Pain worsens when sitting",
+      "Pain when standing from sitting",
+      "Tenderness when touching tailbone",
+      "Common after falls or childbirth"
+    ],
+    "symptoms_ur": [
+      "ریڑھ کی ہڈی کے بالکل نیچے درد (دم کی ہڈی)",
+      "بیٹھنے سے درد بڑھتا ہے",
+      "بیٹھنے سے اٹھنے پر درد",
+      "دم کی ہڈی چھونے سے درد",
+      "گرنے یا ولادت کے بعد عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد سے آرام"
+        },
+        {
+          "name": "Steroid injection",
+          "brandName": "Injection into coccyx",
+          "note": "For persistent pain by specialist",
+          "note_ur": "مستقل درد کے لیے ماہر کے ذریعے"
+        }
+      ],
+      "homeCare": [
+        "Use donut cushion when sitting",
+        "Lean forward when sitting",
+        "Ice then heat therapy",
+        "Avoid prolonged sitting"
+      ],
+      "homeCare_ur": [
+        "بیٹھتے وقت ڈونٹ گدی استعمال کریں",
+        "بیٹھتے وقت آگے جھکیں",
+        "پہلے برف پھر گرمائش",
+        "لمبے عرصے بیٹھنے سے پرہیز"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain persists more than 2 months. Very rarely needs surgery (coccygectomy)",
+      "warning_ur": "دو ماہ سے زیادہ درد رہے تو ڈاکٹر سے ملیں۔ بہت کم آپریشن (کوکسیجیکٹومی) کی ضرورت"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Work-Related Back Pain (Kaam ka Kamar Dard)",
+      "common_ur": "کام کا کمر درد (پیشہ ورانہ کمر درد)",
+      "medical": "Occupational Lower Back Pain",
+      "medical_ur": "آکیوپیشنل لوئر بیک پین"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Back pain from heavy lifting or sitting",
+      "Pain worse at end of work day",
+      "Stiffness",
+      "Improves on weekends/holidays",
+      "Very common in laborers, drivers, office workers"
+    ],
+    "symptoms_ur": [
+      "بھاری وزن یا بیٹھنے سے کمر درد",
+      "کام کے دن کے آخر میں زیادہ درد",
+      "اکڑاہٹ",
+      "ہفتہ آخر اور چھٹیوں میں بہتری",
+      "مزدوروں، ڈرائیوروں اور دفتری ملازمین میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد سے آرام"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel",
+          "note": "Apply on painful area",
+          "note_ur": "درد والی جگہ لگائیں"
+        }
+      ],
+      "homeCare": [
+        "Use proper lifting technique - bend knees",
+        "Take frequent breaks",
+        "Strengthen core muscles",
+        "Improve workplace ergonomics if possible"
+      ],
+      "homeCare_ur": [
+        "صحیح طریقے سے اٹھائیں — گھٹنے موڑیں",
+        "بار بار وقفے لیں",
+        "مرکزی پٹھوں کو مضبوط کریں",
+        "ممکن ہو تو کام کی جگہ کی ارگونومکس بہتر کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain is severe or persistent. May qualify for workplace injury compensation",
+      "warning_ur": "شدید یا مستقل درد ہو تو ڈاکٹر سے ملیں۔ کام کی جگہ چوٹ کا معاوضہ مل سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Referred Pain from Hip (Hip se Aane wala Dard)",
+      "common_ur": "کولہے سے آنے والا درد",
+      "medical": "Hip Pathology Causing Back Pain",
+      "medical_ur": "کولہے کی بیماری سے کمر درد"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Lower back and buttock pain",
+      "Groin pain",
+      "Difficulty walking",
+      "Limping",
+      "May be from hip arthritis"
+    ],
+    "symptoms_ur": [
+      "کمر کے نچلے حصے اور سرین میں درد",
+      "کوکھ میں درد",
+      "چلنے میں دشواری",
+      "لنگڑانا",
+      "کولہے کے گٹھیا سے ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد سے آرام"
+        },
+        {
+          "name": "Hip replacement",
+          "brandName": "Surgical",
+          "note": "For severe hip arthritis",
+          "note_ur": "شدید کولہے کے گٹھیا کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Use walking stick",
+        "Lose weight if overweight",
+        "Low-impact exercises",
+        "Physical therapy"
+      ],
+      "homeCare_ur": [
+        "چھڑی استعمال کریں",
+        "زیادہ وزن ہو تو کم کریں",
+        "کم اثر والی مشقیں",
+        "فزیکل تھیراپی"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs proper diagnosis with hip X-ray. Back pain may be from hip problem, not spine",
+      "warning_ur": "کولہے کے ایکس ریز سے درست تشخیص ضروری۔ کمر درد ریڑھ نہیں بلکہ کولہے کی تکلیف سے ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Spinal Stenosis with Myelopathy (Reerh ki Naal Dabna)",
+      "common_ur": "اسپائنل اسٹینوسس بمع مائیلوپیتھی (ریڑھ کی نال دبنا)",
+      "medical": "Lumbar Myelopathy",
+      "medical_ur": "لمبر مائیلوپیتھی"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Progressive leg weakness",
+      "Difficulty walking",
+      "Numbness in legs",
+      "Balance problems",
+      "May have bowel/bladder issues"
+    ],
+    "symptoms_ur": [
+      "ٹانگوں میں بڑھتی کمزوری",
+      "چلنے میں دشواری",
+      "ٹانگوں میں سن پن",
+      "توازن کی خرابی",
+      "پاخانے/پیشاب کی تکلیف ہو سکتی ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Nerve pain medication",
+          "note_ur": "اعصابی درد کی دوا"
+        },
+        {
+          "name": "Physical therapy",
+          "brandName": "Exercises and gait training",
+          "note": "Essential component",
+          "note_ur": "ضروری جز"
+        },
+        {
+          "name": "Decompression surgery",
+          "brandName": "Laminectomy",
+          "note": "Often needed to prevent progression",
+          "note_ur": "بڑھنے سے روکنے کے لیے اکثر ضروری"
+        }
+      ],
+      "homeCare": [
+        "Use walking aids for safety",
+        "Fall prevention at home",
+        "Regular exercises as advised",
+        "May need long-term assistance"
+      ],
+      "homeCare_ur": [
+        "حفاظت کے لیے چلنے کے آلات استعمال کریں",
+        "گھر میں گرنے سے بچاؤ",
+        "ہدایت کے مطابق باقاعدہ مشقیں",
+        "طویل مدتی مدد کی ضرورت ہو سکتی ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "SERIOUS - Needs urgent neurosurgeon evaluation. Progressive condition that may need surgery to prevent paralysis",
+      "warning_ur": "سنگین — فوری نیوروسرجن معائنہ ضروری۔ بڑھتی حالت جسے فالج روکنے کے لیے آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Lower Back",
+    "disease": {
+      "common": "Chronic Pain Syndrome (Purana Dard)",
+      "common_ur": "دائمی درد سنڈروم (پرانا درد)",
+      "medical": "Chronic Lower Back Pain Syndrome",
+      "medical_ur": "کرونک لوئر بیک پین سنڈروم"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain lasting more than 3 months",
+      "Pain out of proportion to findings",
+      "Depression and anxiety",
+      "Sleep disturbance",
+      "Reduced function and quality of life"
+    ],
+    "symptoms_ur": [
+      "تین ماہ سے زیادہ درد",
+      "تشخیص سے زیادہ درد",
+      "ڈپریشن اور فکر",
+      "نیند میں خلل",
+      "کم ہوتی کارکردگی اور معیار زندگی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Amitriptyline",
+          "brandName": "Tryptomer, Amitone",
+          "note": "Low dose for chronic pain and sleep",
+          "note_ur": "دائمی درد اور نیند کے لیے کم مقدار"
+        },
+        {
+          "name": "Duloxetine",
+          "brandName": "Cymbalta",
+          "note": "Antidepressant that helps pain",
+          "note_ur": "اینٹی ڈپریسنٹ جو درد میں بھی مدد کرتا ہے"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For neuropathic component",
+          "note_ur": "اعصابی جز کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Multidisciplinary pain management approach",
+        "Regular exercise despite pain",
+        "Cognitive behavioral therapy",
+        "Stress management and pacing"
+      ],
+      "homeCare_ur": [
+        "کثیر الشعبہ درد کے انتظام کا طریقہ",
+        "درد کے باوجود باقاعدہ ورزش",
+        "کاگنیٹو بیہیویرل تھیراپی",
+        "ذہنی تناؤ کا انتظام اور پیسنگ"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires pain specialist. Focus on improving function, not eliminating pain. Psychological support important",
+      "warning_ur": "پین اسپیشلسٹ کی ضرورت۔ درد ختم کرنے کی بجائے کارکردگی بہتر کرنے پر توجہ۔ نفسیاتی سہارا اہم"
+    }
+  }
+]

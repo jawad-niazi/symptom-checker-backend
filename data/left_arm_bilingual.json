@@ -1,0 +1,1862 @@
+[
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Muscle Strain (Paithon mein Khinchao)",
+      "common_ur": "بائیں بازو کی مسل کا کھنچاؤ",
+      "medical": "Muscle Strain / Pulled Muscle",
+      "medical_ur": "مسل کھنچاؤ"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain and tenderness in arm muscle",
+      "Swelling and bruising",
+      "Difficulty moving arm",
+      "Muscle spasm or cramping",
+      "Common after heavy lifting or sudden movement"
+    ],
+    "symptoms_ur": [
+      "بازو کی مسل میں درد اور چھونے پر تکلیف",
+      "سوجن اور چوٹ کے نشان",
+      "بازو ہلانے میں دشواری",
+      "مسل کی اینٹھن یا مروڑ",
+      "بھاری سامان اٹھانے یا اچانک حرکت کے بعد عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and inflammation",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Calpol",
+          "note": "For pain relief",
+          "note_ur": "درد کم کرنے کے لیے"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "Relieves muscle spasm",
+          "note_ur": "مسل کی اینٹھن کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Rest the arm - avoid using it",
+        "Apply ice pack for first 48 hours",
+        "Use compression bandage",
+        "After 48 hours, apply warm compress"
+      ],
+      "homeCare_ur": [
+        "بازو کو آرام دیں — استعمال سے بچیں",
+        "پہلے ۴۸ گھنٹے برف لگائیں",
+        "دبانے والی پٹی باندھیں",
+        "۴۸ گھنٹے بعد گرم سینک لگائیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if severe pain, unable to move arm, or no improvement in 1 week",
+      "warning_ur": "اگر شدید درد ہو، بازو نہ ہلا پائیں یا ایک ہفتے میں بہتری نہ ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Fracture (Haddi Tootna)",
+      "common_ur": "ہڈی ٹوٹنا (فریکچر)",
+      "medical": "Bone Fracture",
+      "medical_ur": "ہڈی کا فریکچر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe pain at injury site",
+      "Visible deformity or unusual angle",
+      "Swelling and bruising",
+      "Unable to move arm",
+      "Bone may be visible (open fracture)"
+    ],
+    "symptoms_ur": [
+      "چوٹ کی جگہ شدید درد",
+      "نظر آنے والی خرابی یا غیر معمولی زاویہ",
+      "سوجن اور چوٹ کے نشان",
+      "بازو ہلانے میں ناکامی",
+      "ہڈی نظر آ سکتی ہے (کھلا فریکچر)"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "Strong pain relief",
+          "note_ur": "طاقتور درد کم کرنے والی دوا"
+        },
+        {
+          "name": "Diclofenac",
+          "brandName": "Voltaren injection",
+          "note": "Pain and inflammation relief",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Calcium supplements",
+          "brandName": "Caltrate, CalD",
+          "note": "Helps bone healing after casting",
+          "note_ur": "پلستر لگنے کے بعد ہڈی جوڑنے میں مدد دیتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Immobilize arm immediately",
+        "Apply ice if no open wound",
+        "Go to emergency for X-ray and casting",
+        "Keep cast dry and clean"
+      ],
+      "homeCare_ur": [
+        "فوری بازو کو حرکت سے روکیں",
+        "کھلا زخم نہ ہو تو برف لگائیں",
+        "ایکس رے اور پلستر کے لیے ایمرجنسی جائیں",
+        "پلستر کو خشک اور صاف رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Go to emergency immediately. Do not try to straighten the bone. If open fracture (bone visible), cover with clean cloth",
+      "warning_ur": "فوری — ایمرجنسی جائیں۔ ہڈی سیدھی کرنے کی کوشش نہ کریں۔ کھلا فریکچر ہو تو صاف کپڑے سے ڈھانپیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Tennis Elbow (Kohnee ka Dard)",
+      "common_ur": "ٹینس ایلبو (کہنی کا درد)",
+      "medical": "Lateral Epicondylitis",
+      "medical_ur": "لیٹرل ایپیکونڈیلائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain on outside of elbow",
+      "Pain when gripping or lifting objects",
+      "Weak grip strength",
+      "Pain radiating to forearm",
+      "Common in repetitive arm movements"
+    ],
+    "symptoms_ur": [
+      "کہنی کے باہری حصے میں درد",
+      "چیز پکڑنے یا اٹھانے پر درد",
+      "پکڑ کی کمزوری",
+      "بازو میں درد پھیلنا",
+      "بار بار بازو ہلانے والوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel, Dicloran",
+          "note": "Apply on elbow 3 times daily",
+          "note_ur": "کہنی پر دن میں ۳ بار لگائیں"
+        },
+        {
+          "name": "Corticosteroid injection",
+          "brandName": "Kenacort injection",
+          "note": "Given by doctor for severe cases",
+          "note_ur": "شدید حالات میں ڈاکٹر کا انجیکشن"
+        }
+      ],
+      "homeCare": [
+        "Rest arm and avoid repetitive movements",
+        "Apply ice pack 15 minutes several times daily",
+        "Use elbow strap or brace",
+        "Gentle stretching exercises after pain reduces"
+      ],
+      "homeCare_ur": [
+        "بازو آرام دیں اور بار بار حرکت سے بچیں",
+        "دن میں کئی بار ۱۵ منٹ برف لگائیں",
+        "کہنی کی پٹی یا بریس استعمال کریں",
+        "درد کم ہونے پر آہستہ اسٹریچنگ کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if pain persists more than 2 weeks. May need physiotherapy or injection",
+      "warning_ur": "اگر درد ۲ ہفتوں سے زیادہ رہے تو ڈاکٹر سے ملیں۔ فزیوتھراپی یا انجیکشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Carpal Tunnel Syndrome (Kalai ki Nas Dabna)",
+      "common_ur": "کارپل ٹنل سنڈروم (کلائی کی نس دبنا)",
+      "medical": "Carpal Tunnel Syndrome",
+      "medical_ur": "کارپل ٹنل سنڈروم"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Numbness and tingling in thumb, index, middle fingers",
+      "Pain in wrist and hand",
+      "Weakness in grip",
+      "Symptoms worse at night",
+      "Common in people using computer/mobile extensively"
+    ],
+    "symptoms_ur": [
+      "انگوٹھے، شہادت اور درمیانی انگلی میں سُن پن اور سنسناہٹ",
+      "کلائی اور ہاتھ میں درد",
+      "پکڑ میں کمزوری",
+      "رات کو علامات بڑھ جاتی ہیں",
+      "کمپیوٹر یا موبائل زیادہ استعمال کرنے والوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Vitamin B complex",
+          "brandName": "Neurobion, Becosules",
+          "note": "Supports nerve health",
+          "note_ur": "اعصاب کی صحت کے لیے مددگار"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For nerve pain (prescription needed)",
+          "note_ur": "اعصاب کے درد کے لیے (نسخہ ضروری)"
+        }
+      ],
+      "homeCare": [
+        "Wear wrist splint especially at night",
+        "Take frequent breaks from typing",
+        "Do wrist stretching exercises",
+        "Adjust keyboard and mouse height"
+      ],
+      "homeCare_ur": [
+        "خاص طور پر رات کو کلائی کا اسپلنٹ پہنیں",
+        "ٹائپنگ سے بار بار وقفہ لیں",
+        "کلائی کی اسٹریچنگ مشقیں کریں",
+        "کی بورڈ اور ماؤس کی اونچائی درست کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if numbness persists or muscle wasting at thumb base. May need nerve conduction study or surgery",
+      "warning_ur": "اگر سُن پن رہے یا انگوٹھے کی جڑ میں مسل گھٹے تو ڈاکٹر سے ملیں۔ نرو کنڈکشن ٹیسٹ یا آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Heart Attack (Dil ka Daura - Left arm pain)",
+      "common_ur": "دل کا دورہ (بائیں بازو میں درد)",
+      "medical": "Myocardial Infarction with Referred Pain",
+      "medical_ur": "مایوکارڈیل انفارکشن (دل کا دورہ)"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Pain radiating to left arm from chest",
+      "Crushing chest pain",
+      "Shortness of breath",
+      "Sweating and nausea",
+      "Jaw or shoulder pain"
+    ],
+    "symptoms_ur": [
+      "سینے سے بائیں بازو تک پھیلتا درد",
+      "سینے میں دبانے والا شدید درد",
+      "سانس پھولنا",
+      "پسینہ آنا اور متلی",
+      "جبڑے یا کندھے میں درد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin, Aspirin",
+          "note": "Chew 300mg immediately",
+          "note_ur": "فوری ۳۰۰ ملی گرام چبائیں"
+        },
+        {
+          "name": "Nitroglycerin",
+          "brandName": "Angised, GTN",
+          "note": "Under tongue if available",
+          "note_ur": "دستیاب ہو تو زبان کے نیچے رکھیں"
+        },
+        {
+          "name": "Clopidogrel",
+          "brandName": "Plavix, Clopilet",
+          "note": "Blood thinner after heart attack",
+          "note_ur": "دل کے دورے کے بعد خون پتلا کرنے والی دوا"
+        }
+      ],
+      "homeCare": [
+        "Call 1122 or Edhi ambulance IMMEDIATELY",
+        "Make person sit and rest",
+        "Loosen tight clothing",
+        "Do NOT give water or food"
+      ],
+      "homeCare_ur": [
+        "فوری 1122 یا ایدھی ایمبولینس کو کال کریں",
+        "مریض کو بٹھائیں اور آرام کروائیں",
+        "تنگ کپڑے ڈھیلے کریں",
+        "پانی یا کھانا بالکل نہ دیں"
+      ],
+      "seeDoctor": true,
+      "warning": "LIFE-THREATENING EMERGENCY - Left arm pain with chest discomfort is heart attack until proven otherwise. Rush to cardiac center immediately",
+      "warning_ur": "جان لیوا ایمرجنسی — سینے کی تکلیف کے ساتھ بائیں بازو کا درد دل کا دورہ ہے جب تک ثابت نہ ہو۔ فوری کارڈیک سنٹر جائیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Arthritis (Jor ka Dard)",
+      "common_ur": "گٹھیا (جوڑ کا درد)",
+      "medical": "Osteoarthritis / Rheumatoid Arthritis",
+      "medical_ur": "اوسٹیو آرتھرائٹس / ریوماٹائیڈ آرتھرائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Joint pain and stiffness",
+      "Swelling in joints",
+      "Reduced range of motion",
+      "Pain worse in morning or after rest",
+      "Joints may feel warm"
+    ],
+    "symptoms_ur": [
+      "جوڑوں میں درد اور اکڑاہٹ",
+      "جوڑوں میں سوجن",
+      "حرکت کی حد کم ہونا",
+      "صبح یا آرام کے بعد درد بڑھ جاتا ہے",
+      "جوڑ گرم محسوس ہو سکتے ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and inflammation",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Methotrexate",
+          "brandName": "Rheumatrex, Methotrexate",
+          "note": "For rheumatoid arthritis (prescription needed)",
+          "note_ur": "ریوماٹائیڈ آرتھرائٹس کے لیے (نسخہ ضروری)"
+        },
+        {
+          "name": "Glucosamine",
+          "brandName": "Glucosamine tablets",
+          "note": "Supplement for joint health",
+          "note_ur": "جوڑوں کی صحت کے لیے سپلیمنٹ"
+        }
+      ],
+      "homeCare": [
+        "Regular gentle exercise",
+        "Apply heat for stiffness, cold for swelling",
+        "Maintain healthy weight",
+        "Use joint support braces if needed"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ ہلکی ورزش کریں",
+        "اکڑاہٹ کے لیے گرم، سوجن کے لیے ٹھنڈا لگائیں",
+        "صحت مند وزن برقرار رکھیں",
+        "ضرورت ہو تو جوڑ کی سہارا دینے والی پٹی استعمال کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See rheumatologist for proper diagnosis. Rheumatoid arthritis needs early treatment to prevent joint damage",
+      "warning_ur": "مناسب تشخیص کے لیے ریوماٹولوجسٹ سے ملیں۔ ریوماٹائیڈ آرتھرائٹس میں جوڑ خراب ہونے سے بچانے کے لیے جلدی علاج ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Tendonitis (Naas ki Soojan)",
+      "common_ur": "ٹینڈونائٹس (نس کی سوزش)",
+      "medical": "Tendonitis",
+      "medical_ur": "ٹینڈونائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain along tendon",
+      "Pain worsens with movement",
+      "Mild swelling",
+      "Stiffness especially in morning",
+      "Tenderness when touching area"
+    ],
+    "symptoms_ur": [
+      "نس کے ساتھ ساتھ درد",
+      "حرکت سے درد بڑھتا ہے",
+      "ہلکی سوجن",
+      "خاص طور پر صبح اکڑاہٹ",
+      "جگہ چھونے پر تکلیف"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory medication",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel",
+          "note": "Apply on affected area",
+          "note_ur": "متاثرہ جگہ پر لگائیں"
+        },
+        {
+          "name": "Colchicine",
+          "brandName": "Colchicine",
+          "note": "For severe inflammation",
+          "note_ur": "شدید سوزش کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Rest the affected arm",
+        "Ice therapy for 15-20 minutes",
+        "Compression with elastic bandage",
+        "Elevate arm when resting"
+      ],
+      "homeCare_ur": [
+        "متاثرہ بازو کو آرام دیں",
+        "۱۵ سے ۲۰ منٹ برف لگائیں",
+        "لچکدار پٹی سے دبائیں",
+        "آرام کرتے وقت بازو اونچا رکھیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain persists more than 2 weeks or gets worse. May need physiotherapy or steroid injection",
+      "warning_ur": "اگر درد ۲ ہفتوں سے زیادہ رہے یا بڑھے تو ڈاکٹر سے ملیں۔ فزیوتھراپی یا سٹیرائیڈ انجیکشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Bursitis (Thaili ki Soojan)",
+      "common_ur": "برسائٹس (تھیلی کی سوزش)",
+      "medical": "Olecranon Bursitis",
+      "medical_ur": "اولیکرینون برسائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Swelling at elbow tip",
+      "Pain and tenderness",
+      "Warmth and redness if infected",
+      "Limited range of motion",
+      "Fluid-filled sac visible at elbow"
+    ],
+    "symptoms_ur": [
+      "کہنی کی نوک پر سوجن",
+      "درد اور چھونے پر تکلیف",
+      "انفیکشن ہو تو گرمی اور سرخی",
+      "حرکت کی حد محدود ہونا",
+      "کہنی پر پانی بھری تھیلی نظر آنا"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation and pain",
+          "note_ur": "سوزش اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Cephalexin",
+          "brandName": "Keflex, Ceporex",
+          "note": "Antibiotic if infected",
+          "note_ur": "انفیکشن ہو تو اینٹی بائیوٹک"
+        },
+        {
+          "name": "Aspiration procedure",
+          "brandName": "Fluid drainage by doctor",
+          "note": "May be needed for large swelling",
+          "note_ur": "بڑی سوجن میں ڈاکٹر کا پانی نکالنا ضروری ہو سکتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Avoid leaning on elbow",
+        "Apply ice pack several times daily",
+        "Use elbow pad for protection",
+        "Rest and elevate arm"
+      ],
+      "homeCare_ur": [
+        "کہنی پر ٹیک لگانے سے بچیں",
+        "دن میں کئی بار برف لگائیں",
+        "حفاظت کے لیے کہنی کا پیڈ استعمال کریں",
+        "آرام کریں اور بازو اونچا رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if severe swelling, fever, or redness spreading. Infected bursitis needs immediate treatment",
+      "warning_ur": "شدید سوجن، بخار یا پھیلتی سرخی ہو تو ڈاکٹر سے ملیں۔ انفیکشن والے برسائٹس کا فوری علاج ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Nerve Compression (Nas Dabna)",
+      "common_ur": "نس دبنا (اعصابی دباؤ)",
+      "medical": "Peripheral Nerve Compression",
+      "medical_ur": "پیریفرل نرو کمپریشن"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Numbness and tingling",
+      "Weakness in arm or hand",
+      "Shooting pain down arm",
+      "Loss of coordination",
+      "Symptoms worse with certain positions"
+    ],
+    "symptoms_ur": [
+      "سُن پن اور سنسناہٹ",
+      "بازو یا ہاتھ میں کمزوری",
+      "بازو میں تیز چبھنے والا درد",
+      "ہم آہنگی کا کھو جانا",
+      "بعض پوزیشنوں میں علامات بڑھ جاتی ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Nerve pain medication",
+          "note_ur": "اعصاب کے درد کی دوا"
+        },
+        {
+          "name": "Vitamin B complex",
+          "brandName": "Neurobion, Becosules",
+          "note": "Supports nerve health",
+          "note_ur": "اعصاب کی صحت کے لیے مددگار"
+        },
+        {
+          "name": "Pregabalin",
+          "brandName": "Lyrica, Pregabalin",
+          "note": "Alternative nerve pain treatment",
+          "note_ur": "اعصاب کے درد کا متبادل علاج"
+        }
+      ],
+      "homeCare": [
+        "Avoid positions that worsen symptoms",
+        "Gentle stretching exercises",
+        "Maintain good posture",
+        "Use ergonomic workstation setup"
+      ],
+      "homeCare_ur": [
+        "علامات بڑھانے والی پوزیشنوں سے بچیں",
+        "آہستہ اسٹریچنگ مشقیں کریں",
+        "اچھی پوزیشن برقرار رکھیں",
+        "کام کی جگہ ergonomic بنائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for nerve conduction studies. Prolonged compression can cause permanent nerve damage",
+      "warning_ur": "نرو کنڈکشن اسٹڈی کے لیے ڈاکٹر سے ملیں۔ طویل دباؤ سے اعصاب کو مستقل نقصان ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Cellulitis (Chamri ki Gehri Soojan)",
+      "common_ur": "سیلولائٹس (جلد کی گہری سوزش)",
+      "medical": "Cellulitis",
+      "medical_ur": "سیلولائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Red, swollen, warm area on arm",
+      "Pain and tenderness",
+      "Fever and chills",
+      "Red streaks spreading from area",
+      "Can develop after cut or insect bite"
+    ],
+    "symptoms_ur": [
+      "بازو پر سرخ، سوجی ہوئی اور گرم جگہ",
+      "درد اور چھونے پر تکلیف",
+      "بخار اور کپکپی",
+      "جگہ سے پھیلتی سرخ لکیریں",
+      "کٹ یا کیڑے کے کاٹنے کے بعد ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Cephalexin",
+          "brandName": "Keflex, Ceporex",
+          "note": "First-line oral antibiotic",
+          "note_ur": "پہلی پسند کی زبانی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Cloxacillin",
+          "brandName": "Cloxacillin",
+          "note": "Alternative antibiotic",
+          "note_ur": "متبادل اینٹی بائیوٹک"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "For fever and pain",
+          "note_ur": "بخار اور درد کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Keep arm elevated",
+        "Mark edges of redness to monitor spread",
+        "Complete full antibiotic course",
+        "Keep area clean and dry"
+      ],
+      "homeCare_ur": [
+        "بازو اونچا رکھیں",
+        "پھیلاؤ دیکھنے کے لیے سرخی کے کناروں پر نشان لگائیں",
+        "پوری اینٹی بائیوٹک کورس مکمل کریں",
+        "جگہ صاف اور خشک رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor immediately if spreading rapidly, high fever, or red streaks. Severe cases need IV antibiotics in hospital",
+      "warning_ur": "تیزی سے پھیلے، تیز بخار یا سرخ لکیریں ہوں تو فوری ڈاکٹر سے ملیں۔ شدید حالات میں ہسپتال میں نس کی اینٹی بائیوٹک ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Frozen Shoulder (Kandhe ka Jamna)",
+      "common_ur": "فروزن شولڈر (کندھا جم جانا)",
+      "medical": "Adhesive Capsulitis",
+      "medical_ur": "اڈہیسو کیپسولائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Severe shoulder stiffness",
+      "Difficulty moving arm above head",
+      "Pain worsens at night",
+      "Gradual onset over months",
+      "More common in diabetics"
+    ],
+    "symptoms_ur": [
+      "کندھے میں شدید اکڑاہٹ",
+      "بازو سر سے اوپر اٹھانے میں دشواری",
+      "رات کو درد بڑھ جاتا ہے",
+      "مہینوں میں آہستہ آہستہ شروع ہوتا ہے",
+      "ذیابیطس کے مریضوں میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain and inflammation",
+          "note_ur": "درد اور سوزش کے لیے"
+        },
+        {
+          "name": "Corticosteroid injection",
+          "brandName": "Kenacort injection",
+          "note": "Into shoulder joint by doctor",
+          "note_ur": "ڈاکٹر کا کندھے کے جوڑ میں انجیکشن"
+        },
+        {
+          "name": "Muscle relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "مسل کی اینٹھن کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Physiotherapy exercises essential",
+        "Apply heat before exercises",
+        "Gentle stretching daily",
+        "Be patient - recovery takes 1-3 years"
+      ],
+      "homeCare_ur": [
+        "فزیوتھراپی مشقیں لازمی ہیں",
+        "مشقوں سے پہلے گرم سینک لگائیں",
+        "روزانہ آہستہ اسٹریچنگ کریں",
+        "صبر رکھیں — صحتیابی میں ۱ سے ۳ سال لگتے ہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires orthopedic or physiotherapy consultation. Aggressive physiotherapy important to prevent permanent stiffness",
+      "warning_ur": "آرتھوپیڈک یا فزیوتھراپسٹ سے مشورہ ضروری ہے۔ مستقل اکڑاہٹ سے بچنے کے لیے جارحانہ فزیوتھراپی اہم ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Lymphedema (Pani ki Soojan)",
+      "common_ur": "لمفی ڈیما (پانی کی سوجن)",
+      "medical": "Lymphedema",
+      "medical_ur": "لمفی ڈیما"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Swelling in arm",
+      "Feeling of heaviness",
+      "Restricted range of motion",
+      "Skin feels tight",
+      "Can occur after breast cancer surgery"
+    ],
+    "symptoms_ur": [
+      "بازو میں سوجن",
+      "بھاری پن کا احساس",
+      "حرکت کی حد محدود ہونا",
+      "جلد تنی ہوئی محسوس ہوتی ہے",
+      "چھاتی کے کینسر کے آپریشن کے بعد ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Diuretics",
+          "brandName": "Furosemide, Lasix",
+          "note": "Limited benefit - not primary treatment",
+          "note_ur": "محدود فائدہ — بنیادی علاج نہیں"
+        },
+        {
+          "name": "Antibiotics if infected",
+          "brandName": "Cephalexin, Augmentin",
+          "note": "If skin infection develops",
+          "note_ur": "جلد کا انفیکشن ہو تو"
+        },
+        {
+          "name": "Compression therapy",
+          "brandName": "Compression sleeve",
+          "note": "Most important treatment",
+          "note_ur": "سب سے اہم علاج"
+        }
+      ],
+      "homeCare": [
+        "Wear compression sleeve daily",
+        "Elevate arm frequently",
+        "Gentle exercises and massage",
+        "Protect arm from cuts and burns"
+      ],
+      "homeCare_ur": [
+        "روزانہ کمپریشن آستین پہنیں",
+        "بار بار بازو اونچا رکھیں",
+        "ہلکی مشقیں اور مالش کریں",
+        "کٹ اور جلنے سے بازو بچائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs specialist evaluation. Can be chronic condition requiring ongoing management. Prevent infections by protecting arm",
+      "warning_ur": "ماہر کا معائنہ ضروری ہے۔ دائمی حالت ہو سکتی ہے جس کے لیے مستقل نگرانی ضروری ہے۔ بازو بچا کر انفیکشن سے بچیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Blood Clot (Khoon ka Thakka)",
+      "common_ur": "خون کا لوتھڑا (DVT)",
+      "medical": "Deep Vein Thrombosis (DVT)",
+      "medical_ur": "ڈیپ وین تھرومبوسس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Swelling in one arm",
+      "Pain and tenderness",
+      "Warm to touch",
+      "Redness or discoloration",
+      "Visible veins"
+    ],
+    "symptoms_ur": [
+      "ایک بازو میں سوجن",
+      "درد اور چھونے پر تکلیف",
+      "چھونے پر گرم",
+      "سرخی یا رنگ بدلنا",
+      "نسیں نظر آنا"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Heparin",
+          "brandName": "Clexane, Lovenox",
+          "note": "Injectable blood thinner - hospital use",
+          "note_ur": "انجیکشن والا خون پتلا کرنے والا — ہسپتال استعمال"
+        },
+        {
+          "name": "Warfarin",
+          "brandName": "Coumadin, Warf",
+          "note": "Oral anticoagulant for long-term",
+          "note_ur": "طویل مدتی زبانی خون پتلا کرنے والی دوا"
+        },
+        {
+          "name": "Rivaroxaban",
+          "brandName": "Xarelto",
+          "note": "Newer oral blood thinner",
+          "note_ur": "جدید زبانی خون پتلا کرنے والی دوا"
+        }
+      ],
+      "homeCare": [
+        "Keep arm elevated",
+        "Do not massage the area",
+        "Gentle movement as advised",
+        "Regular INR monitoring if on warfarin"
+      ],
+      "homeCare_ur": [
+        "بازو اونچا رکھیں",
+        "جگہ کی مالش بالکل نہ کریں",
+        "ہدایت کے مطابق آہستہ حرکت کریں",
+        "Warfarin پر ہوں تو باقاعدہ INR ٹیسٹ کروائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Can cause pulmonary embolism if clot breaks off. Needs immediate medical treatment with blood thinners",
+      "warning_ur": "فوری — لوتھڑا ٹوٹنے سے پھیپھڑوں میں جا سکتا ہے۔ خون پتلا کرنے والی دوا سے فوری علاج ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Rotator Cuff Tear (Kandhe ki Naas Phatna)",
+      "common_ur": "روٹیٹر کف ٹیئر (کندھے کی نس پھٹنا)",
+      "medical": "Rotator Cuff Tear",
+      "medical_ur": "روٹیٹر کف ٹیئر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Shoulder pain with overhead activities",
+      "Weakness when lifting arm",
+      "Popping sensation in shoulder",
+      "Pain at night",
+      "Difficulty reaching behind back"
+    ],
+    "symptoms_ur": [
+      "سر سے اوپر کام کرتے وقت کندھے میں درد",
+      "بازو اٹھانے میں کمزوری",
+      "کندھے میں چٹخنے کا احساس",
+      "رات کو درد",
+      "پیٹھ کے پیچھے ہاتھ لے جانے میں دشواری"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation and pain",
+          "note_ur": "سوزش اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "For severe pain",
+          "note_ur": "شدید درد کے لیے"
+        },
+        {
+          "name": "Corticosteroid injection",
+          "brandName": "Kenacort",
+          "note": "Temporary relief while healing",
+          "note_ur": "صحتیابی کے دوران عارضی آرام"
+        }
+      ],
+      "homeCare": [
+        "Rest and avoid overhead activities",
+        "Apply ice for pain relief",
+        "Physiotherapy exercises when pain reduces",
+        "Use sling temporarily if needed"
+      ],
+      "homeCare_ur": [
+        "آرام کریں اور سر سے اوپر کام سے بچیں",
+        "درد کم کرنے کے لیے برف لگائیں",
+        "درد کم ہو تو فزیوتھراپی مشقیں کریں",
+        "ضرورت ہو تو عارضی طور پر سلنگ استعمال کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic surgeon. MRI needed for diagnosis. Large tears may need surgery for full recovery",
+      "warning_ur": "آرتھوپیڈک سرجن سے ملیں۔ تشخیص کے لیے MRI ضروری ہے۔ بڑے پھٹاؤ کو مکمل صحتیابی کے لیے آپریشن چاہیے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Ganglion Cyst (Kalai par Gilthi)",
+      "common_ur": "گینگلیون سسٹ (کلائی پر گلٹی)",
+      "medical": "Ganglion Cyst",
+      "medical_ur": "گینگلیون سسٹ"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Lump on wrist or hand",
+      "Usually painless",
+      "May cause discomfort with movement",
+      "Size may vary",
+      "Soft and movable"
+    ],
+    "symptoms_ur": [
+      "کلائی یا ہاتھ پر گلٹی",
+      "عموماً بے درد",
+      "حرکت سے بے چینی ہو سکتی ہے",
+      "سائز بدل سکتا ہے",
+      "نرم اور ہلنے والی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "If cyst causes discomfort",
+          "note_ur": "اگر سسٹ سے بے چینی ہو"
+        },
+        {
+          "name": "Aspiration",
+          "brandName": "Fluid removal by doctor",
+          "note": "Draining the cyst with needle",
+          "note_ur": "ڈاکٹر کا سوئی سے سسٹ کا پانی نکالنا"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Surgical excision",
+          "note": "For persistent or painful cysts",
+          "note_ur": "مستقل یا دردناک سسٹ کے لیے آپریشن"
+        }
+      ],
+      "homeCare": [
+        "Avoid repetitive wrist movements",
+        "Wear wrist brace",
+        "Do not hit or rupture the cyst",
+        "Many resolve on their own"
+      ],
+      "homeCare_ur": [
+        "کلائی کی بار بار حرکت سے بچیں",
+        "کلائی کی پٹی پہنیں",
+        "سسٹ کو مت مارو یا پھوڑو",
+        "اکثر خود بخود ٹھیک ہو جاتے ہیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if painful, limiting movement, or growing. Many disappear without treatment",
+      "warning_ur": "دردناک ہو، حرکت محدود کرے یا بڑھے تو ڈاکٹر سے ملیں۔ اکثر علاج کے بغیر غائب ہو جاتے ہیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Skin Infection (Chamri ki Infection)",
+      "common_ur": "جلد کا انفیکشن",
+      "medical": "Impetigo / Skin Abscess",
+      "medical_ur": "امپیٹیگو / جلد کا پھوڑا"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Red sores or blisters",
+      "Yellow crusty patches",
+      "Itching and oozing",
+      "Can spread to other areas",
+      "Common in hot humid weather"
+    ],
+    "symptoms_ur": [
+      "سرخ زخم یا چھالے",
+      "پیلے چھلکے دار دھبے",
+      "خارش اور بہاؤ",
+      "دوسری جگہوں پر پھیل سکتا ہے",
+      "گرم اور نمی والے موسم میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Mupirocin",
+          "brandName": "Bactroban ointment",
+          "note": "Antibiotic ointment for skin",
+          "note_ur": "جلد کے لیے اینٹی بائیوٹک مرہم"
+        },
+        {
+          "name": "Cephalexin",
+          "brandName": "Keflex, Ceporex",
+          "note": "Oral antibiotic for severe cases",
+          "note_ur": "شدید حالات کے لیے زبانی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Antiseptic soap",
+          "brandName": "Dettol, Betadine",
+          "note": "Keep area clean",
+          "note_ur": "جگہ صاف رکھیں"
+        }
+      ],
+      "homeCare": [
+        "Keep area clean and dry",
+        "Do not scratch or touch sores",
+        "Use separate towels",
+        "Wash hands frequently"
+      ],
+      "homeCare_ur": [
+        "جگہ صاف اور خشک رکھیں",
+        "زخموں کو کھجائیں یا چھوئیں نہیں",
+        "الگ تولیے استعمال کریں",
+        "بار بار ہاتھ دھوئیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if spreading rapidly, fever develops, or not improving in 3-4 days",
+      "warning_ur": "تیزی سے پھیلے، بخار ہو یا ۳ سے ۴ دنوں میں بہتر نہ ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Gout (Jor mein Uric Acid)",
+      "common_ur": "گاؤٹ (جوڑ میں یورک ایسڈ)",
+      "medical": "Gout Arthritis",
+      "medical_ur": "گاؤٹ آرتھرائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sudden severe joint pain",
+      "Swelling and redness",
+      "Joint warm to touch",
+      "Usually affects big toe but can affect any joint",
+      "Attacks often at night"
+    ],
+    "symptoms_ur": [
+      "اچانک شدید جوڑ کا درد",
+      "سوجن اور سرخی",
+      "چھونے پر جوڑ گرم",
+      "عموماً انگوٹھے کو لیکن کوئی بھی جوڑ ہو سکتا ہے",
+      "دورے اکثر رات کو آتے ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Indomethacin",
+          "brandName": "Indocap, Indocin",
+          "note": "Fast relief for acute attack",
+          "note_ur": "شدید دورے میں جلدی آرام"
+        },
+        {
+          "name": "Colchicine",
+          "brandName": "Colchicine",
+          "note": "Reduces inflammation in gout",
+          "note_ur": "گاؤٹ میں سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Allopurinol",
+          "brandName": "Zyloric, Allopurinol",
+          "note": "Prevents future attacks - long-term",
+          "note_ur": "مستقبل کے دوروں سے بچاتا ہے — طویل مدتی"
+        }
+      ],
+      "homeCare": [
+        "Avoid red meat, organ meats, seafood",
+        "Drink plenty of water",
+        "Avoid alcohol especially beer",
+        "Maintain healthy weight"
+      ],
+      "homeCare_ur": [
+        "سرخ گوشت، آنتیں اور سمندری غذا سے پرہیز کریں",
+        "خوب پانی پیئیں",
+        "شراب خاص طور پر بیئر سے پرہیز کریں",
+        "صحت مند وزن برقرار رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for blood test (uric acid level). Untreated gout can damage joints permanently",
+      "warning_ur": "یورک ایسڈ کے خون کے ٹیسٹ کے لیے ڈاکٹر سے ملیں۔ علاج نہ ہو تو گاؤٹ جوڑوں کو مستقل نقصان پہنچا سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Dupuytren's Contracture (Hath ki Unglian Murna)",
+      "common_ur": "ڈوپوئٹرن کنٹریکچر (ہاتھ کی انگلیاں مڑنا)",
+      "medical": "Dupuytren's Contracture",
+      "medical_ur": "ڈوپوئٹرن کنٹریکچر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Thickening of palm tissue",
+      "Fingers bend toward palm",
+      "Unable to straighten fingers",
+      "Nodules in palm",
+      "Gradual progression over years"
+    ],
+    "symptoms_ur": [
+      "ہتھیلی کے ٹشو کا موٹا ہونا",
+      "انگلیاں ہتھیلی کی طرف مڑ جانا",
+      "انگلیاں سیدھی نہ کر پانا",
+      "ہتھیلی میں گانٹھیں",
+      "سالوں میں آہستہ آہستہ بڑھتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Collagenase injection",
+          "brandName": "Xiaflex",
+          "note": "Enzyme that dissolves tissue (expensive)",
+          "note_ur": "ٹشو گھلانے والا انزائم (مہنگا)"
+        },
+        {
+          "name": "Steroid injection",
+          "brandName": "Kenacort",
+          "note": "May slow early disease",
+          "note_ur": "ابتدائی بیماری کو سست کر سکتا ہے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Fasciectomy",
+          "note": "Removes thickened tissue",
+          "note_ur": "موٹا ٹشو نکالتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Hand stretching exercises",
+        "Massage palm area",
+        "Avoid gripping tools tightly",
+        "May need splinting"
+      ],
+      "homeCare_ur": [
+        "ہاتھ کی اسٹریچنگ مشقیں کریں",
+        "ہتھیلی کی مالش کریں",
+        "اوزار مضبوطی سے پکڑنے سے بچیں",
+        "اسپلنٹ کی ضرورت ہو سکتی ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "See hand surgeon when fingers can't be straightened. Surgery needed for severe cases",
+      "warning_ur": "جب انگلیاں سیدھی نہ ہو سکیں تو ہاتھ کے سرجن سے ملیں۔ شدید حالات میں آپریشن ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Raynaud's Disease (Ungliyon ka Safed Hona)",
+      "common_ur": "ریناڈز بیماری (انگلیاں سفید پڑنا)",
+      "medical": "Raynaud's Phenomenon",
+      "medical_ur": "ریناڈز فینومینن"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Fingers turn white or blue with cold",
+      "Numbness and tingling",
+      "Color returns when warm",
+      "May affect toes also",
+      "Worsens in winter or with stress"
+    ],
+    "symptoms_ur": [
+      "ٹھنڈ سے انگلیاں سفید یا نیلی پڑ جاتی ہیں",
+      "سُن پن اور سنسناہٹ",
+      "گرم ہونے پر رنگ واپس آ جاتا ہے",
+      "انگلیاں بھی متاثر ہو سکتی ہیں",
+      "سردی یا تناؤ سے بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Nifedipine",
+          "brandName": "Adalat, Nifedipine",
+          "note": "Calcium channel blocker - improves blood flow",
+          "note_ur": "کیلشیم چینل بلاکر — خون کی روانی بہتر کرتا ہے"
+        },
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin",
+          "note": "Low dose to prevent clots",
+          "note_ur": "خون کے لوتھڑے روکنے کے لیے کم مقدار"
+        },
+        {
+          "name": "Pentoxifylline",
+          "brandName": "Trental",
+          "note": "Improves circulation",
+          "note_ur": "خون کی گردش بہتر کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Keep hands warm - wear gloves",
+        "Avoid cold exposure",
+        "Don't smoke - worsens condition",
+        "Stress management techniques"
+      ],
+      "homeCare_ur": [
+        "ہاتھ گرم رکھیں — دستانے پہنیں",
+        "ٹھنڈ سے بچیں",
+        "سگریٹ نہ پیئیں — حالت بدتر ہوتی ہے",
+        "ذہنی تناؤ کم کرنے کے طریقے اپنائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if severe or developing ulcers. May be sign of underlying autoimmune disease",
+      "warning_ur": "شدید ہو یا زخم بن جائیں تو ڈاکٹر سے ملیں۔ کسی اندرونی قوت مدافعت کی بیماری کی علامت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Trigger Finger (Ungli ka Lock Hona)",
+      "common_ur": "ٹریگر فنگر (انگلی کا لاک ہونا)",
+      "medical": "Stenosing Tenosynovitis",
+      "medical_ur": "اسٹینوزنگ ٹینوسائنوائٹس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Finger gets stuck in bent position",
+      "Popping sensation when straightening",
+      "Stiffness in morning",
+      "Tender lump at base of finger",
+      "Common in thumb and ring finger"
+    ],
+    "symptoms_ur": [
+      "انگلی مڑی ہوئی پوزیشن میں پھنس جاتی ہے",
+      "سیدھا کرنے پر چٹخنے کا احساس",
+      "صبح اکڑاہٹ",
+      "انگلی کی جڑ میں دردناک گانٹھ",
+      "انگوٹھے اور چھوٹی انگلی میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Corticosteroid injection",
+          "brandName": "Kenacort injection",
+          "note": "Into tendon sheath - very effective",
+          "note_ur": "نس کے غلاف میں — بہت مؤثر"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Release procedure",
+          "note": "Minor surgery if injections fail",
+          "note_ur": "انجیکشن کام نہ کرے تو چھوٹا آپریشن"
+        }
+      ],
+      "homeCare": [
+        "Rest the finger",
+        "Gentle finger exercises",
+        "Use finger splint at night",
+        "Avoid gripping tightly"
+      ],
+      "homeCare_ur": [
+        "انگلی کو آرام دیں",
+        "آہستہ انگلی کی مشقیں کریں",
+        "رات کو انگلی کا اسپلنٹ استعمال کریں",
+        "مضبوطی سے پکڑنے سے بچیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for steroid injection - usually cures condition. Surgery if multiple injections don't work",
+      "warning_ur": "سٹیرائیڈ انجیکشن کے لیے ڈاکٹر سے ملیں — عموماً ٹھیک کر دیتا ہے۔ کئی انجیکشن کام نہ کریں تو آپریشن"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "De Quervain's Tenosynovitis (Kalai ki Naas ki Soojan)",
+      "common_ur": "ڈی کوئرون ٹینوسائنوائٹس (کلائی کی نس کی سوزش)",
+      "medical": "De Quervain's Tenosynovitis",
+      "medical_ur": "ڈی کوئرون ٹینوسائنوائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain at base of thumb near wrist",
+      "Pain when gripping or twisting",
+      "Swelling over thumb side of wrist",
+      "Difficulty making fist",
+      "Common in new mothers (lifting baby)"
+    ],
+    "symptoms_ur": [
+      "کلائی کے قریب انگوٹھے کی جڑ میں درد",
+      "پکڑنے یا گھمانے پر درد",
+      "کلائی کے انگوٹھے والی طرف سوجن",
+      "مٹھی بنانے میں دشواری",
+      "نئی ماؤں میں عام (بچہ اٹھانے سے)"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Corticosteroid injection",
+          "brandName": "Kenacort",
+          "note": "Into tendon sheath",
+          "note_ur": "نس کے غلاف میں انجیکشن"
+        },
+        {
+          "name": "Thumb splint",
+          "brandName": "Thumb spica splint",
+          "note": "Most important treatment",
+          "note_ur": "سب سے اہم علاج"
+        }
+      ],
+      "homeCare": [
+        "Wear thumb splint constantly",
+        "Avoid repetitive thumb movements",
+        "Apply ice several times daily",
+        "Rest for 4-6 weeks"
+      ],
+      "homeCare_ur": [
+        "مسلسل انگوٹھے کا اسپلنٹ پہنیں",
+        "انگوٹھے کی بار بار حرکت سے بچیں",
+        "دن میں کئی بار برف لگائیں",
+        "۴ سے ۶ ہفتے آرام کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper splint and possible injection. Most recover with rest and splinting",
+      "warning_ur": "مناسب اسپلنٹ اور ممکنہ انجیکشن کے لیے ڈاکٹر سے ملیں۔ زیادہ تر آرام اور اسپلنٹ سے ٹھیک ہو جاتے ہیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Cubital Tunnel Syndrome (Kohnee ki Nas Dabna)",
+      "common_ur": "کیوبیٹل ٹنل سنڈروم (کہنی کی نس دبنا)",
+      "medical": "Ulnar Nerve Entrapment",
+      "medical_ur": "السنار اعصاب کا دبنا"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Numbness in ring and little fingers",
+      "Tingling in fingers",
+      "Weakness in hand grip",
+      "Elbow pain",
+      "Symptoms worse when elbow bent"
+    ],
+    "symptoms_ur": [
+      "چھوٹی اور اس سے ملی انگلی میں سُن پن",
+      "انگلیوں میں سنسناہٹ",
+      "ہاتھ کی پکڑ میں کمزوری",
+      "کہنی کا درد",
+      "کہنی موڑنے سے علامات بڑھتی ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Vitamin B complex",
+          "brandName": "Neurobion, Becosules",
+          "note": "Supports nerve health",
+          "note_ur": "اعصاب کی صحت کے لیے مددگار"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For nerve pain",
+          "note_ur": "اعصاب کے درد کے لیے"
+        },
+        {
+          "name": "NSAIDs",
+          "brandName": "Ibuprofen, Brufen",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Avoid leaning on elbow",
+        "Use elbow pad at night to keep straight",
+        "Avoid activities that bend elbow for long",
+        "Gentle nerve gliding exercises"
+      ],
+      "homeCare_ur": [
+        "کہنی پر ٹیک لگانے سے بچیں",
+        "رات کو سیدھی رکھنے کے لیے کہنی کا پیڈ استعمال کریں",
+        "دیر تک کہنی موڑنے والی سرگرمیوں سے بچیں",
+        "آہستہ نرو گلائیڈنگ مشقیں کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for nerve conduction study. Severe cases may need surgery to release nerve",
+      "warning_ur": "نرو کنڈکشن اسٹڈی کے لیے ڈاکٹر سے ملیں۔ شدید حالات میں اعصاب آزاد کرنے کا آپریشن ضروری ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Psoriasis (Chamri par Chhilke)",
+      "common_ur": "بازو کا چنبل (جلد پر چھلکے)",
+      "medical": "Plaque Psoriasis",
+      "medical_ur": "پلیک سوریاسس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Red patches with silvery scales",
+      "Dry itchy skin",
+      "Cracked skin that may bleed",
+      "Thickened skin",
+      "Can affect elbows, knees, scalp"
+    ],
+    "symptoms_ur": [
+      "چاندی جیسے چھلکوں والے سرخ دھبے",
+      "خشک خارش دار جلد",
+      "پھٹی ہوئی جلد جس سے خون آ سکتا ہے",
+      "موٹی جلد",
+      "کہنیوں، گھٹنوں اور کھوپڑی کو متاثر کر سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Betamethasone cream",
+          "brandName": "Betnovate, Diprosone",
+          "note": "Steroid cream for patches",
+          "note_ur": "دھبوں کے لیے سٹیرائیڈ کریم"
+        },
+        {
+          "name": "Calcipotriol",
+          "brandName": "Daivonex",
+          "note": "Vitamin D cream for psoriasis",
+          "note_ur": "چنبل کے لیے وٹامن ڈی کریم"
+        },
+        {
+          "name": "Methotrexate",
+          "brandName": "Methotrexate",
+          "note": "Oral medication for severe cases",
+          "note_ur": "شدید حالات کے لیے زبانی دوا"
+        }
+      ],
+      "homeCare": [
+        "Moisturize frequently",
+        "Get sunlight exposure (15-20 min daily)",
+        "Avoid skin injury",
+        "Manage stress levels"
+      ],
+      "homeCare_ur": [
+        "بار بار موئسچرائزر لگائیں",
+        "روزانہ ۱۵ سے ۲۰ منٹ دھوپ لیں",
+        "جلد کو چوٹ سے بچائیں",
+        "ذہنی تناؤ کم رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See dermatologist for proper management. Can be chronic condition requiring long-term treatment",
+      "warning_ur": "مناسب علاج کے لیے جلد کے ڈاکٹر سے ملیں۔ دائمی حالت ہو سکتی ہے جس کے لیے طویل مدتی علاج ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Eczema (Kharish wali Chamri)",
+      "common_ur": "ایگزیما (خارش والی جلد)",
+      "medical": "Atopic Dermatitis",
+      "medical_ur": "ایٹوپک ڈرمیٹائٹس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Itchy inflamed skin",
+      "Red or brownish patches",
+      "Small raised bumps",
+      "Dry scaly skin",
+      "Worsens in dry winter weather"
+    ],
+    "symptoms_ur": [
+      "خارش دار سوجی ہوئی جلد",
+      "سرخ یا بھورے دھبے",
+      "چھوٹے ابھرے ہوئے دانے",
+      "خشک چھلکے دار جلد",
+      "خشک سردیوں میں بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Hydrocortisone cream",
+          "brandName": "Hydrocortisone 1%",
+          "note": "Mild steroid for itching",
+          "note_ur": "خارش کے لیے ہلکی سٹیرائیڈ کریم"
+        },
+        {
+          "name": "Cetirizine",
+          "brandName": "Zyrtec, Alerid",
+          "note": "Antihistamine for itching",
+          "note_ur": "خارش کے لیے اینٹی ہسٹامین"
+        },
+        {
+          "name": "Moisturizer",
+          "brandName": "Cetaphil, Aquaphor",
+          "note": "Most important - apply frequently",
+          "note_ur": "سب سے اہم — بار بار لگائیں"
+        }
+      ],
+      "homeCare": [
+        "Moisturize immediately after bathing",
+        "Use lukewarm water - not hot",
+        "Avoid harsh soaps and detergents",
+        "Wear soft cotton clothing"
+      ],
+      "homeCare_ur": [
+        "نہانے کے فوری بعد موئسچرائزر لگائیں",
+        "نیم گرم پانی استعمال کریں — گرم نہیں",
+        "سخت صابن اور ڈٹرجنٹ سے بچیں",
+        "نرم سوتی کپڑے پہنیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if infected (yellow crusts, pus), very severe, or not responding to treatment",
+      "warning_ur": "انفیکشن ہو (پیلے چھلکے، پیپ)، بہت شدید ہو یا علاج سے ٹھیک نہ ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Shingles (Aag ke Chhale)",
+      "common_ur": "شنگلز (آگ کے چھالے)",
+      "medical": "Herpes Zoster",
+      "medical_ur": "ہرپیز زوسٹر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Painful rash on one side",
+      "Burning or tingling before rash",
+      "Red blisters that crust over",
+      "Pain can be severe",
+      "Occurs in people who had chickenpox"
+    ],
+    "symptoms_ur": [
+      "ایک طرف دردناک دانے",
+      "دانوں سے پہلے جلن یا سنسناہٹ",
+      "سرخ چھالے جو بعد میں چھلکے بن جاتے ہیں",
+      "درد شدید ہو سکتا ہے",
+      "چیچک ہو چکے لوگوں میں ہوتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Acyclovir",
+          "brandName": "Zovirax, Acivir",
+          "note": "Antiviral - start within 72 hours",
+          "note_ur": "وائرس مخالف دوا — ۷۲ گھنٹے کے اندر شروع کریں"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For nerve pain",
+          "note_ur": "اعصاب کے درد کے لیے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Keep rash clean and covered",
+        "Apply cool compresses",
+        "Avoid contact with pregnant women and babies",
+        "Rest and reduce stress"
+      ],
+      "homeCare_ur": [
+        "دانوں کو صاف اور ڈھانپ کر رکھیں",
+        "ٹھنڈی سینک لگائیں",
+        "حاملہ خواتین اور بچوں سے دور رہیں",
+        "آرام کریں اور تناؤ کم کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor within 72 hours of rash appearing. Can cause long-term nerve pain (postherpetic neuralgia) if not treated early",
+      "warning_ur": "دانے نکلنے کے ۷۲ گھنٹے کے اندر ڈاکٹر سے ملیں۔ جلد علاج نہ ہو تو طویل مدتی اعصاب کا درد ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Burn Injury (Jalna)",
+      "common_ur": "جلنا (جھلسنا)",
+      "medical": "Thermal Burn",
+      "medical_ur": "تھرمل برن"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Red painful skin (1st degree)",
+      "Blisters (2nd degree)",
+      "White or charred skin (3rd degree)",
+      "Swelling",
+      "Common with hot oil, water, stove"
+    ],
+    "symptoms_ur": [
+      "سرخ دردناک جلد (پہلا درجہ)",
+      "چھالے (دوسرا درجہ)",
+      "سفید یا جلی کالی جلد (تیسرا درجہ)",
+      "سوجن",
+      "گرم تیل، پانی اور چولہے سے عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Silver Sulfadiazine",
+          "brandName": "Silvex, Flamazine",
+          "note": "Antibiotic cream for burns",
+          "note_ur": "جلنے کے لیے اینٹی بائیوٹک کریم"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Pain and inflammation relief",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Tetanus toxoid",
+          "brandName": "TT injection",
+          "note": "If not vaccinated in last 5 years",
+          "note_ur": "اگر پچھلے ۵ سال میں ویکسین نہ لگی ہو"
+        }
+      ],
+      "homeCare": [
+        "Cool burn with cool water for 10-15 minutes",
+        "Do NOT apply ice, ghee, toothpaste, or oil",
+        "Cover with clean cloth",
+        "Do NOT break blisters"
+      ],
+      "homeCare_ur": [
+        "جلنے کو ۱۰ سے ۱۵ منٹ ٹھنڈے پانی سے ٹھنڈا کریں",
+        "برف، گھی، ٹوتھ پیسٹ یا تیل بالکل نہ لگائیں",
+        "صاف کپڑے سے ڈھانپیں",
+        "چھالے بالکل نہ پھوڑیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Go to emergency if large area burned, 3rd degree burn, face/hands/joints involved, or if child or elderly",
+      "warning_ur": "بڑا حصہ جلے، تیسرے درجے کا جلنا، چہرہ/ہاتھ/جوڑ متاثر ہوں یا بچہ یا بزرگ ہو تو ایمرجنسی جائیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Vitiligo (Sufaid Daag)",
+      "common_ur": "وٹیلیگو (سفید داغ)",
+      "medical": "Vitiligo",
+      "medical_ur": "وٹیلیگو"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "White patches on skin",
+      "Loss of skin color in patches",
+      "Premature whitening of hair",
+      "Usually symmetrical",
+      "Not painful or contagious"
+    ],
+    "symptoms_ur": [
+      "جلد پر سفید دھبے",
+      "دھبوں میں رنگ کا کھو جانا",
+      "وقت سے پہلے بالوں کا سفید ہونا",
+      "عموماً دونوں طرف یکساں",
+      "نہ دردناک نہ متعدی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Tacrolimus cream",
+          "brandName": "Protopic",
+          "note": "Immune-modulating cream",
+          "note_ur": "قوت مدافعت کنٹرول کرنے والی کریم"
+        },
+        {
+          "name": "Psoralen + UV light",
+          "brandName": "PUVA therapy",
+          "note": "Phototherapy treatment",
+          "note_ur": "روشنی کا علاج"
+        },
+        {
+          "name": "Steroids",
+          "brandName": "Betnovate cream",
+          "note": "May help repigmentation",
+          "note_ur": "رنگ واپس لانے میں مدد کر سکتی ہے"
+        }
+      ],
+      "homeCare": [
+        "Protect from sun - use sunscreen",
+        "Cosmetic camouflage makeup available",
+        "Vitamin D and B12 supplements",
+        "Emotional support important"
+      ],
+      "homeCare_ur": [
+        "دھوپ سے بچائیں — سن اسکرین لگائیں",
+        "سفید دھبے چھپانے کا میک اپ دستیاب ہے",
+        "وٹامن ڈی اور بی ۱۲ سپلیمنٹ لیں",
+        "جذباتی سہارا ضروری ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "See dermatologist for proper treatment. Multiple treatments available. Can be chronic but not harmful",
+      "warning_ur": "مناسب علاج کے لیے جلد کے ڈاکٹر سے ملیں۔ کئی علاج دستیاب ہیں۔ دائمی ہو سکتا ہے لیکن نقصاندہ نہیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Lipoma (Charbi ki Gilthi)",
+      "common_ur": "لیپوما (چربی کی گلٹی)",
+      "medical": "Lipoma",
+      "medical_ur": "لیپوما"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Soft movable lump under skin",
+      "Usually painless",
+      "Slow growing",
+      "Made of fatty tissue",
+      "Can occur anywhere on body"
+    ],
+    "symptoms_ur": [
+      "جلد کے نیچے نرم ہلنے والی گلٹی",
+      "عموماً بے درد",
+      "آہستہ آہستہ بڑھتی ہے",
+      "چربی کے ٹشو سے بنی ہوتی ہے",
+      "جسم کے کسی بھی حصے میں ہو سکتی ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "No medication needed",
+          "brandName": "Usually observation only",
+          "note": "Lipomas are benign - not cancer",
+          "note_ur": "لیپوما بے ضرر ہے — کینسر نہیں"
+        },
+        {
+          "name": "Surgical removal",
+          "brandName": "Excision",
+          "note": "Only if painful or cosmetically bothering",
+          "note_ur": "صرف تب اگر دردناک ہو یا ظاہری طور پر پریشان کرے"
+        },
+        {
+          "name": "Liposuction",
+          "brandName": "Fat removal",
+          "note": "Alternative removal method",
+          "note_ur": "نکالنے کا متبادل طریقہ"
+        }
+      ],
+      "homeCare": [
+        "No treatment needed if not bothering",
+        "Monitor for changes in size",
+        "Most are harmless",
+        "Can be removed for cosmetic reasons"
+      ],
+      "homeCare_ur": [
+        "تکلیف نہ دے تو علاج کی ضرورت نہیں",
+        "سائز میں تبدیلی دیکھیں",
+        "زیادہ تر بے ضرر ہوتی ہیں",
+        "ظاہری وجوہات کے لیے نکلوائی جا سکتی ہے"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if rapidly growing, painful, or to confirm it's not something serious",
+      "warning_ur": "تیزی سے بڑھے، دردناک ہو یا کچھ سنگین نہ ہونے کی تصدیق کے لیے ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Warts (Maseein)",
+      "common_ur": "مسے",
+      "medical": "Verruca Vulgaris",
+      "medical_ur": "ویروکا ولگیرس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Small rough bumps on skin",
+      "Flesh-colored or gray",
+      "May have black dots inside",
+      "Can spread to other areas",
+      "Caused by HPV virus"
+    ],
+    "symptoms_ur": [
+      "جلد پر چھوٹے کھردرے دانے",
+      "جلد کے رنگ جیسے یا سرمئی",
+      "اندر کالے نقطے ہو سکتے ہیں",
+      "دوسری جگہوں پر پھیل سکتے ہیں",
+      "HPV وائرس سے ہوتے ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Salicylic acid",
+          "brandName": "Duofilm, Compound W",
+          "note": "Apply daily - peels away wart",
+          "note_ur": "روزانہ لگائیں — مسا چھیل دیتا ہے"
+        },
+        {
+          "name": "Cryotherapy",
+          "brandName": "Liquid nitrogen",
+          "note": "Freezing by doctor",
+          "note_ur": "ڈاکٹر کا مسا جمانا"
+        },
+        {
+          "name": "Imiquimod cream",
+          "brandName": "Aldara",
+          "note": "Immune cream for stubborn warts",
+          "note_ur": "ضدی مسوں کے لیے قوت مدافعت والی کریم"
+        }
+      ],
+      "homeCare": [
+        "Keep area clean and dry",
+        "Do not pick or scratch warts",
+        "Cover with bandage to prevent spread",
+        "May resolve on their own over time"
+      ],
+      "homeCare_ur": [
+        "جگہ صاف اور خشک رکھیں",
+        "مسوں کو نہ چھیڑیں اور نہ کھجائیں",
+        "پھیلاؤ روکنے کے لیے پٹی سے ڈھانپیں",
+        "وقت کے ساتھ خود بخود ٹھیک ہو سکتے ہیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if painful, spreading rapidly, on face/genitals, or not responding to home treatment",
+      "warning_ur": "دردناک ہوں، تیزی سے پھیلیں، چہرے یا شرمگاہ پر ہوں یا گھریلو علاج کام نہ کرے تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Left Arm",
+    "disease": {
+      "common": "Peripheral Artery Disease (Nas ki Tangi)",
+      "common_ur": "پیریفرل آرٹری ڈیزیز (نس کی تنگی)",
+      "medical": "Peripheral Arterial Disease (PAD)",
+      "medical_ur": "پیریفرل آرٹریل ڈیزیز"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Pain in arm with activity",
+      "Arm fatigue",
+      "Coolness in affected arm",
+      "Weak or absent pulse",
+      "More common in diabetics and smokers"
+    ],
+    "symptoms_ur": [
+      "سرگرمی سے بازو میں درد",
+      "بازو میں تھکاوٹ",
+      "متاثرہ بازو میں ٹھنڈک",
+      "نبض کمزور یا غائب",
+      "ذیابیطس اور سگریٹ نوشوں میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin, Aspirin",
+          "note": "Prevents clots",
+          "note_ur": "خون کے لوتھڑے روکتا ہے"
+        },
+        {
+          "name": "Clopidogrel",
+          "brandName": "Plavix, Clopilet",
+          "note": "Blood thinner",
+          "note_ur": "خون پتلا کرنے والی دوا"
+        },
+        {
+          "name": "Atorvastatin",
+          "brandName": "Lipitor, Atorva",
+          "note": "Controls cholesterol",
+          "note_ur": "کولیسٹرول کنٹرول کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Quit smoking immediately",
+        "Control diabetes and blood pressure",
+        "Regular exercise as tolerated",
+        "Protect arm from injury"
+      ],
+      "homeCare_ur": [
+        "فوری سگریٹ چھوڑ دیں",
+        "ذیابیطس اور بلڈ پریشر کنٹرول کریں",
+        "برداشت کے مطابق باقاعدہ ورزش کریں",
+        "بازو کو چوٹ سے بچائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires vascular surgeon evaluation. May need angioplasty or surgery. Can lead to gangrene if severe",
+      "warning_ur": "ویسکولر سرجن کا معائنہ ضروری ہے۔ انجیوپلاسٹی یا آپریشن کی ضرورت ہو سکتی ہے۔ شدید ہو تو گینگرین ہو سکتا ہے"
+    }
+  }
+]

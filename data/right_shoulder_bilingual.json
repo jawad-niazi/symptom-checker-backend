@@ -1,0 +1,1862 @@
+[
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Frozen Shoulder (Kandhe ka Jamna)",
+      "common_ur": "فروزن شولڈر (کندھا جم جانا)",
+      "medical": "Adhesive Capsulitis",
+      "medical_ur": "اڈہیسو کیپسولائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Severe shoulder stiffness",
+      "Difficulty moving arm above head",
+      "Pain worsens at night",
+      "Gradual onset over months",
+      "Epidemic in Pakistani diabetics - more common in right shoulder"
+    ],
+    "symptoms_ur": [
+      "کندھے میں شدید اکڑاہٹ",
+      "بازو سر سے اوپر اٹھانے میں دشواری",
+      "رات کو درد بڑھ جاتا ہے",
+      "مہینوں میں آہستہ آہستہ شروع ہوتا ہے",
+      "پاکستانی ذیابیطس مریضوں میں عام — دائیں کندھے میں زیادہ"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain and inflammation",
+          "note_ur": "درد اور سوزش کے لیے"
+        },
+        {
+          "name": "Corticosteroid injection",
+          "brandName": "Kenacort injection",
+          "note": "Into shoulder joint by doctor",
+          "note_ur": "ڈاکٹر کا کندھے کے جوڑ میں انجیکشن"
+        },
+        {
+          "name": "Muscle relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "مسل کی اینٹھن کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Physiotherapy exercises essential - do daily",
+        "Apply heat before exercises",
+        "Gentle stretching with towel or stick",
+        "Be patient - recovery takes 1-3 years"
+      ],
+      "homeCare_ur": [
+        "فزیوتھراپی مشقیں لازمی ہیں — روزانہ کریں",
+        "مشقوں سے پہلے گرم سینک لگائیں",
+        "تولیے یا چھڑی سے آہستہ اسٹریچنگ کریں",
+        "صبر رکھیں — صحتیابی میں ۱ سے ۳ سال لگتے ہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires orthopedic or physiotherapy consultation. Aggressive physiotherapy important to prevent permanent stiffness",
+      "warning_ur": "آرتھوپیڈک یا فزیوتھراپسٹ سے مشورہ ضروری ہے۔ مستقل اکڑاہٹ سے بچنے کے لیے فعال فزیوتھراپی اہم ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Rotator Cuff Tear (Kandhe ki Naas Phatna)",
+      "common_ur": "روٹیٹر کف ٹیئر (کندھے کی نس پھٹنا)",
+      "medical": "Rotator Cuff Tear",
+      "medical_ur": "روٹیٹر کف ٹیئر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Shoulder pain with overhead activities",
+      "Weakness when lifting arm",
+      "Popping sensation in shoulder",
+      "Pain at night",
+      "Very common in right shoulder - dominant arm overuse"
+    ],
+    "symptoms_ur": [
+      "سر سے اوپر کام کرتے وقت کندھے میں درد",
+      "بازو اٹھانے میں کمزوری",
+      "کندھے میں چٹخنے کا احساس",
+      "رات کو درد",
+      "دائیں کندھے میں بہت عام — غالب بازو کا زیادہ استعمال"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation and pain",
+          "note_ur": "سوزش اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "For severe pain",
+          "note_ur": "شدید درد کے لیے"
+        },
+        {
+          "name": "Corticosteroid injection",
+          "brandName": "Kenacort",
+          "note": "Temporary relief while healing",
+          "note_ur": "صحتیابی کے دوران عارضی آرام"
+        }
+      ],
+      "homeCare": [
+        "Rest and avoid overhead activities",
+        "Apply ice for pain relief",
+        "Physiotherapy exercises when pain reduces",
+        "Use sling temporarily if needed"
+      ],
+      "homeCare_ur": [
+        "آرام کریں اور سر سے اوپر کام سے بچیں",
+        "درد کم کرنے کے لیے برف لگائیں",
+        "درد کم ہو تو فزیوتھراپی مشقیں کریں",
+        "ضرورت ہو تو عارضی طور پر سلنگ استعمال کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic surgeon. MRI needed for diagnosis. Large tears may need surgery for full recovery",
+      "warning_ur": "آرتھوپیڈک سرجن سے ملیں۔ تشخیص کے لیے MRI ضروری ہے۔ بڑے پھٹاؤ کو مکمل صحتیابی کے لیے آپریشن چاہیے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Shoulder Dislocation (Kandha Utar Jana)",
+      "common_ur": "شولڈر ڈسلوکیشن (کندھا اتر جانا)",
+      "medical": "Shoulder Joint Dislocation",
+      "medical_ur": "کندھے کے جوڑ کی ہڈی اترنا"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe shoulder pain",
+      "Visible shoulder deformity",
+      "Unable to move arm",
+      "Swelling and bruising",
+      "Common in sports, falls, motorcycle accidents"
+    ],
+    "symptoms_ur": [
+      "کندھے میں شدید درد",
+      "کندھے کی نظر آنے والی خرابی",
+      "بازو ہلانے میں ناکامی",
+      "سوجن اور چوٹ کے نشان",
+      "کھیلوں، گرنے اور موٹرسائیکل حادثات میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "Strong pain relief",
+          "note_ur": "طاقتور درد کم کرنے والی دوا"
+        },
+        {
+          "name": "Muscle relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "Before reduction procedure",
+          "note_ur": "ہڈی واپس لگانے سے پہلے"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "After reduction for inflammation",
+          "note_ur": "ہڈی لگنے کے بعد سوزش کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Go to emergency immediately",
+        "Immobilize arm with sling",
+        "Apply ice if possible",
+        "Do NOT try to pop it back yourself"
+      ],
+      "homeCare_ur": [
+        "فوری ایمرجنسی جائیں",
+        "سلنگ سے بازو کو حرکت سے روکیں",
+        "ممکن ہو تو برف لگائیں",
+        "خود سے ہڈی واپس لگانے کی کوشش بالکل نہ کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs immediate medical attention. Doctor will relocate shoulder. X-ray needed. May need surgery if recurrent",
+      "warning_ur": "فوری — طبی توجہ فوری ضروری ہے۔ ڈاکٹر کندھا واپس لگائے گا۔ ایکس رے ضروری ہے۔ بار بار ہو تو آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Shoulder Impingement (Kandhe mein Dabao)",
+      "common_ur": "شولڈر امپنجمنٹ (کندھے میں دباؤ)",
+      "medical": "Subacromial Impingement Syndrome",
+      "medical_ur": "سب اکرومیل امپنجمنٹ سنڈروم"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain when lifting arm to side",
+      "Pain between 60-120 degrees of arm elevation",
+      "Shoulder weakness",
+      "Night pain",
+      "Common in painters, construction workers, cricket bowlers"
+    ],
+    "symptoms_ur": [
+      "بازو پہلو میں اٹھانے پر درد",
+      "بازو اٹھانے کے ۶۰ سے ۱۲۰ ڈگری کے درمیان درد",
+      "کندھے میں کمزوری",
+      "رات کو درد",
+      "پینٹرز، تعمیراتی مزدوروں اور کرکٹ بولرز میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel",
+          "note": "Apply on shoulder",
+          "note_ur": "کندھے پر لگائیں"
+        },
+        {
+          "name": "Subacromial injection",
+          "brandName": "Steroid injection",
+          "note": "By orthopedic doctor",
+          "note_ur": "آرتھوپیڈک ڈاکٹر کا انجیکشن"
+        }
+      ],
+      "homeCare": [
+        "Avoid overhead activities",
+        "Ice therapy after activities",
+        "Shoulder strengthening exercises",
+        "Posture correction important"
+      ],
+      "homeCare_ur": [
+        "سر سے اوپر کام سے بچیں",
+        "سرگرمیوں کے بعد برف تھراپی کریں",
+        "کندھے کو مضبوط کرنے کی مشقیں کریں",
+        "پوزیشن کی درستگی اہم ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if not improving with rest. Physiotherapy essential. Severe cases may need surgery",
+      "warning_ur": "آرام سے بہتر نہ ہو تو ڈاکٹر سے ملیں۔ فزیوتھراپی لازمی ہے۔ شدید حالات میں آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Bursitis (Thaili ki Soojan)",
+      "common_ur": "برسائٹس (تھیلی کی سوزش)",
+      "medical": "Subacromial Bursitis",
+      "medical_ur": "سب اکرومیل برسائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain on top of shoulder",
+      "Pain when lying on shoulder",
+      "Swelling",
+      "Reduced range of motion",
+      "Common from repetitive overhead work"
+    ],
+    "symptoms_ur": [
+      "کندھے کے اوپر درد",
+      "کندھے پر لیٹنے پر درد",
+      "سوجن",
+      "حرکت کی حد کم ہونا",
+      "بار بار سر سے اوپر کام سے عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation and pain",
+          "note_ur": "سوزش اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Additional pain relief",
+          "note_ur": "اضافی درد کم کرتا ہے"
+        },
+        {
+          "name": "Corticosteroid injection",
+          "brandName": "Kenacort",
+          "note": "Into bursa for severe cases",
+          "note_ur": "شدید حالات میں تھیلی میں انجیکشن"
+        }
+      ],
+      "homeCare": [
+        "Rest shoulder",
+        "Apply ice several times daily",
+        "Avoid repetitive overhead movements",
+        "Gentle range of motion exercises"
+      ],
+      "homeCare_ur": [
+        "کندھے کو آرام دیں",
+        "دن میں کئی بار برف لگائیں",
+        "سر سے اوپر بار بار حرکت سے بچیں",
+        "آہستہ حرکت کی مشقیں کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if severe swelling, fever, or not improving. May need injection or aspiration",
+      "warning_ur": "شدید سوجن، بخار یا بہتری نہ ہو تو ڈاکٹر سے ملیں۔ انجیکشن یا پانی نکالنے کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Tendonitis (Naas ki Soojan)",
+      "common_ur": "ٹینڈونائٹس (نس کی سوزش)",
+      "medical": "Biceps Tendonitis",
+      "medical_ur": "بائی سیپس ٹینڈونائٹس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain in front of shoulder",
+      "Pain worsens with lifting",
+      "Tenderness over tendon",
+      "Weakness in arm",
+      "Very common in right dominant arm from overuse"
+    ],
+    "symptoms_ur": [
+      "کندھے کے سامنے درد",
+      "اٹھانے سے درد بڑھتا ہے",
+      "نس کے اوپر چھونے پر تکلیف",
+      "بازو میں کمزوری",
+      "دائیں غالب بازو کے زیادہ استعمال سے بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel",
+          "note": "Apply on shoulder",
+          "note_ur": "کندھے پر لگائیں"
+        },
+        {
+          "name": "Rest and ice",
+          "brandName": "Cold therapy",
+          "note": "Most important initial treatment",
+          "note_ur": "ابتدائی سب سے اہم علاج"
+        }
+      ],
+      "homeCare": [
+        "Rest from aggravating activities",
+        "Ice therapy 15-20 minutes",
+        "Gentle stretching when pain allows",
+        "Avoid heavy lifting"
+      ],
+      "homeCare_ur": [
+        "تکلیف بڑھانے والی سرگرمیوں سے آرام کریں",
+        "۱۵ سے ۲۰ منٹ برف تھراپی کریں",
+        "درد ہو تو آہستہ اسٹریچنگ کریں",
+        "بھاری سامان اٹھانے سے بچیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain persists more than 2 weeks or sudden pop in shoulder. May need physiotherapy",
+      "warning_ur": "درد ۲ ہفتوں سے زیادہ رہے یا کندھے میں اچانک چٹخ آئے تو ڈاکٹر سے ملیں۔ فزیوتھراپی کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Arthritis (Jor ka Dard)",
+      "common_ur": "کندھے کا گٹھیا (جوڑ کا درد)",
+      "medical": "Glenohumeral Osteoarthritis",
+      "medical_ur": "گلینوہیومرل اوسٹیو آرتھرائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Deep aching shoulder pain",
+      "Stiffness especially in morning",
+      "Grinding or clicking sensation",
+      "Reduced range of motion",
+      "More common in older laborers, farmers"
+    ],
+    "symptoms_ur": [
+      "کندھے میں گہرا دردناک درد",
+      "خاص طور پر صبح اکڑاہٹ",
+      "پیسنے یا چٹخنے کا احساس",
+      "حرکت کی حد کم ہونا",
+      "بوڑھے مزدوروں اور کسانوں میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Regular pain relief",
+          "note_ur": "باقاعدہ درد کم کرتا ہے"
+        },
+        {
+          "name": "Glucosamine",
+          "brandName": "Glucosamine tablets",
+          "note": "Joint health supplement",
+          "note_ur": "جوڑ کی صحت کا سپلیمنٹ"
+        }
+      ],
+      "homeCare": [
+        "Regular gentle exercise",
+        "Heat therapy before activity",
+        "Ice after activity",
+        "Maintain healthy weight"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ ہلکی ورزش کریں",
+        "سرگرمی سے پہلے گرم تھراپی",
+        "سرگرمی کے بعد برف لگائیں",
+        "صحت مند وزن برقرار رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic doctor. Severe cases may need shoulder replacement surgery",
+      "warning_ur": "آرتھوپیڈک ڈاکٹر سے ملیں۔ شدید حالات میں کندھے کی تبدیلی کا آپریشن ضروری ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Fracture (Haddi Tootna)",
+      "common_ur": "ہڈی ٹوٹنا (فریکچر)",
+      "medical": "Shoulder Fracture (Clavicle/Humerus)",
+      "medical_ur": "کندھے کی ہڈی کا فریکچر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe pain after fall or accident",
+      "Visible deformity",
+      "Unable to move arm",
+      "Swelling and bruising",
+      "Very common in motorcycle accidents on Pakistani roads"
+    ],
+    "symptoms_ur": [
+      "گرنے یا حادثے کے بعد شدید درد",
+      "نظر آنے والی خرابی",
+      "بازو ہلانے میں ناکامی",
+      "سوجن اور چوٹ کے نشان",
+      "پاکستانی سڑکوں پر موٹرسائیکل حادثات میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "Strong pain relief",
+          "note_ur": "طاقتور درد کم کرنے والی دوا"
+        },
+        {
+          "name": "Diclofenac",
+          "brandName": "Voltaren injection",
+          "note": "Pain and inflammation",
+          "note_ur": "درد اور سوزش"
+        },
+        {
+          "name": "Calcium and Vitamin D",
+          "brandName": "Caltrate, CalD",
+          "note": "Aids bone healing",
+          "note_ur": "ہڈی جوڑنے میں مدد دیتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Immobilize arm in sling",
+        "Apply ice if no open wound",
+        "Go to emergency for X-ray",
+        "Follow orthopedic surgeon's advice"
+      ],
+      "homeCare_ur": [
+        "بازو کو سلنگ میں حرکت سے روکیں",
+        "کھلا زخم نہ ہو تو برف لگائیں",
+        "ایکس رے کے لیے ایمرجنسی جائیں",
+        "آرتھوپیڈک سرجن کی ہدایت پر عمل کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Go to emergency immediately. May need surgery depending on fracture type. Do not move arm",
+      "warning_ur": "فوری — ایمرجنسی جائیں۔ فریکچر کی قسم کے مطابق آپریشن کی ضرورت ہو سکتی ہے۔ بازو نہ ہلائیں"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "SLAP Tear (Labrum ka Phatna)",
+      "common_ur": "SLAP ٹیئر (لیبرم کا پھٹنا)",
+      "medical": "Superior Labrum Anterior Posterior Tear",
+      "medical_ur": "سپیریئر لیبرم اینٹیریئر پوسٹیریئر ٹیئر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Deep shoulder pain",
+      "Catching or locking sensation",
+      "Pain with overhead activities",
+      "Shoulder instability",
+      "Epidemic in Pakistani cricket fast bowlers"
+    ],
+    "symptoms_ur": [
+      "کندھے میں گہرا درد",
+      "پھنسنے یا لاک ہونے کا احساس",
+      "سر سے اوپر سرگرمیوں میں درد",
+      "کندھے میں عدم استحکام",
+      "پاکستانی کرکٹ فاسٹ بولرز میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Arthroscopic repair",
+          "note": "Often needed for complete tears",
+          "note_ur": "مکمل پھٹاؤ میں اکثر ضروری"
+        }
+      ],
+      "homeCare": [
+        "Rest from throwing activities",
+        "Ice therapy",
+        "Physical therapy exercises",
+        "Avoid overhead activities"
+      ],
+      "homeCare_ur": [
+        "پھینکنے والی سرگرمیوں سے آرام کریں",
+        "برف تھراپی کریں",
+        "فزیکل تھراپی مشقیں کریں",
+        "سر سے اوپر سرگرمیوں سے بچیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires MRI for diagnosis. Very common in cricket fast bowlers. May need arthroscopic surgery",
+      "warning_ur": "تشخیص کے لیے MRI ضروری ہے۔ کرکٹ فاسٹ بولرز میں بہت عام۔ آرتھروسکوپک آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "AC Joint Separation (Kandhe ka Jor Alag Hona)",
+      "common_ur": "AC جوائنٹ سیپریشن (کندھے کا جوڑ الگ ہونا)",
+      "medical": "Acromioclavicular Joint Separation",
+      "medical_ur": "اکرومیوکلیوکیولر جوائنٹ سیپریشن"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain at top of shoulder",
+      "Visible bump at shoulder",
+      "Pain with arm movements across body",
+      "Tenderness over AC joint",
+      "Common from falls, sports injuries"
+    ],
+    "symptoms_ur": [
+      "کندھے کے اوپر درد",
+      "کندھے پر نظر آنے والا ابھار",
+      "بازو جسم کے آر پار ہلانے پر درد",
+      "AC جوائنٹ پر چھونے سے تکلیف",
+      "گرنے اور کھیلوں کی چوٹوں سے عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "For severe pain",
+          "note_ur": "شدید درد کے لیے"
+        },
+        {
+          "name": "Sling immobilization",
+          "brandName": "Shoulder sling",
+          "note": "For 2-4 weeks",
+          "note_ur": "۲ سے ۴ ہفتوں کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Ice therapy regularly",
+        "Wear sling as directed",
+        "Gentle exercises after healing",
+        "Avoid contact sports initially"
+      ],
+      "homeCare_ur": [
+        "باقاعدگی سے برف تھراپی کریں",
+        "ہدایت کے مطابق سلنگ پہنیں",
+        "صحتیابی کے بعد آہستہ مشقیں کریں",
+        "شروع میں رابطہ کھیلوں سے بچیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic doctor. Needs X-ray. Severe separations (Grade 3+) may need surgery",
+      "warning_ur": "آرتھوپیڈک ڈاکٹر سے ملیں۔ ایکس رے ضروری ہے۔ شدید علیحدگی (گریڈ ۳ سے زیادہ) کو آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Referred Pain from Neck (Gardan se Aane wala Dard)",
+      "common_ur": "گردن سے آنے والا درد (سروائیکل ریڈیکیولوپیتھی)",
+      "medical": "Cervical Radiculopathy",
+      "medical_ur": "سروائیکل ریڈیکیولوپیتھی"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Shoulder and arm pain",
+      "Pain starts from neck",
+      "Numbness or tingling in arm",
+      "Weakness in arm",
+      "Common in office workers, drivers"
+    ],
+    "symptoms_ur": [
+      "کندھے اور بازو میں درد",
+      "درد گردن سے شروع ہوتا ہے",
+      "بازو میں سُن پن یا سنسناہٹ",
+      "بازو میں کمزوری",
+      "دفتری کارکنوں اور ڈرائیوروں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Nerve pain medication",
+          "note_ur": "اعصاب کے درد کی دوا"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Vitamin B complex",
+          "brandName": "Neurobion, Becosules",
+          "note": "Supports nerve health",
+          "note_ur": "اعصاب کی صحت کے لیے مددگار"
+        }
+      ],
+      "homeCare": [
+        "Neck exercises and stretches",
+        "Improve posture",
+        "Apply heat to neck",
+        "Cervical pillow for sleeping"
+      ],
+      "homeCare_ur": [
+        "گردن کی مشقیں اور اسٹریچنگ کریں",
+        "پوزیشن بہتر کریں",
+        "گردن پر گرم سینک لگائیں",
+        "سونے کے لیے سروائیکل تکیہ استعمال کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis. May need MRI of neck. Physiotherapy important",
+      "warning_ur": "مناسب تشخیص کے لیے ڈاکٹر سے ملیں۔ گردن کا MRI ضروری ہو سکتا ہے۔ فزیوتھراپی اہم ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Calcific Tendonitis (Naas mein Calcium)",
+      "common_ur": "کیلسیفک ٹینڈونائٹس (نس میں کیلشیم)",
+      "medical": "Calcific Tendonitis",
+      "medical_ur": "کیلسیفک ٹینڈونائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sudden severe shoulder pain",
+      "Pain worsens at night",
+      "Restricted movement",
+      "Swelling and warmth",
+      "Can occur without any injury"
+    ],
+    "symptoms_ur": [
+      "اچانک شدید کندھے کا درد",
+      "رات کو درد بڑھ جاتا ہے",
+      "حرکت محدود ہو جانا",
+      "سوجن اور گرمی",
+      "بغیر کسی چوٹ کے ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory - high dose",
+          "note_ur": "سوزش مخالف — زیادہ خوراک"
+        },
+        {
+          "name": "Colchicine",
+          "brandName": "Colchicine",
+          "note": "Helps with calcium inflammation",
+          "note_ur": "کیلشیم کی سوزش میں مدد کرتا ہے"
+        },
+        {
+          "name": "Barbotage procedure",
+          "brandName": "Needle lavage",
+          "note": "By radiologist to remove calcium",
+          "note_ur": "ریڈیولوجسٹ کا سوئی سے کیلشیم نکالنا"
+        }
+      ],
+      "homeCare": [
+        "Ice therapy for pain",
+        "Rest shoulder",
+        "Gentle exercises when pain allows",
+        "May resolve spontaneously over months"
+      ],
+      "homeCare_ur": [
+        "درد کے لیے برف تھراپی",
+        "کندھے کو آرام دیں",
+        "درد ہو تو آہستہ مشقیں کریں",
+        "مہینوں میں خود بخود ٹھیک ہو سکتا ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor. Needs X-ray or ultrasound. Severe cases may need injection or surgery to remove deposits",
+      "warning_ur": "ڈاکٹر سے ملیں۔ ایکس رے یا الٹراساؤنڈ ضروری ہے۔ شدید حالات میں کیلشیم نکالنے کے لیے انجیکشن یا آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Shoulder Blade Pain (Kandhay ki Patti ka Dard)",
+      "common_ur": "کندھے کی پٹی کا درد (اسکیپولر درد)",
+      "medical": "Scapular Winging / Scapular Dyskinesis",
+      "medical_ur": "اسکیپولر وِنگنگ"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain around shoulder blade",
+      "Visible winging of scapula",
+      "Weakness with arm elevation",
+      "Shoulder blade sticks out",
+      "Can follow trauma or nerve injury"
+    ],
+    "symptoms_ur": [
+      "کندھے کی پٹی کے گرد درد",
+      "کندھے کی پٹی کا نظر آنے والا ابھار",
+      "بازو اٹھانے میں کمزوری",
+      "کندھے کی پٹی باہر نکل آتی ہے",
+      "چوٹ یا اعصابی نقصان کے بعد ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain and inflammation",
+          "note_ur": "درد اور سوزش کے لیے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Physical therapy",
+          "brandName": "Scapular stabilization exercises",
+          "note": "Most important treatment",
+          "note_ur": "سب سے اہم علاج"
+        }
+      ],
+      "homeCare": [
+        "Scapular strengthening exercises",
+        "Posture correction",
+        "Avoid heavy lifting initially",
+        "Regular physiotherapy essential"
+      ],
+      "homeCare_ur": [
+        "کندھے کی پٹی مضبوط کرنے کی مشقیں",
+        "پوزیشن کی درستگی",
+        "شروع میں بھاری سامان اٹھانے سے بچیں",
+        "باقاعدہ فزیوتھراپی لازمی ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires physical therapy evaluation. May be nerve injury if severe. Most improve with physiotherapy",
+      "warning_ur": "فزیکل تھراپی معائنہ ضروری ہے۔ شدید ہو تو اعصابی نقصان ہو سکتا ہے۔ زیادہ تر فزیوتھراپی سے بہتر ہو جاتے ہیں"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Thoracic Outlet Syndrome (Nas aur Rag ka Dabna)",
+      "common_ur": "تھوریسک آؤٹلیٹ سنڈروم (نس اور رگ کا دبنا)",
+      "medical": "Thoracic Outlet Syndrome",
+      "medical_ur": "تھوریسک آؤٹلیٹ سنڈروم"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Shoulder and arm pain",
+      "Numbness and tingling in arm and fingers",
+      "Weakness in hand",
+      "Swelling in arm",
+      "Symptoms worse with arm overhead"
+    ],
+    "symptoms_ur": [
+      "کندھے اور بازو میں درد",
+      "بازو اور انگلیوں میں سُن پن اور سنسناہٹ",
+      "ہاتھ میں کمزوری",
+      "بازو میں سوجن",
+      "بازو اوپر لے جانے سے علامات بڑھتی ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "مسل کی اینٹھن کے لیے"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For nerve symptoms",
+          "note_ur": "اعصابی علامات کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Physical therapy exercises",
+        "Posture correction important",
+        "Avoid carrying heavy bags on shoulder",
+        "Shoulder and neck stretches"
+      ],
+      "homeCare_ur": [
+        "فزیکل تھراپی مشقیں کریں",
+        "پوزیشن کی درستگی اہم ہے",
+        "کندھے پر بھاری بیگ اٹھانے سے بچیں",
+        "کندھے اور گردن کی اسٹریچنگ کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis. May need nerve conduction studies. Severe cases may need surgery",
+      "warning_ur": "مناسب تشخیص کے لیے ڈاکٹر سے ملیں۔ نرو کنڈکشن اسٹڈی کی ضرورت ہو سکتی ہے۔ شدید حالات میں آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Supraspinatus Tear (Upar ki Naas Phatna)",
+      "common_ur": "سپراسپائینیٹس ٹیئر (اوپر کی نس پھٹنا)",
+      "medical": "Supraspinatus Tendon Tear",
+      "medical_ur": "سپراسپائینیٹس ٹینڈن ٹیئر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain on top of shoulder",
+      "Weakness lifting arm to side",
+      "Night pain",
+      "Difficulty with overhead activities",
+      "Most common rotator cuff tear location"
+    ],
+    "symptoms_ur": [
+      "کندھے کے اوپر درد",
+      "بازو پہلو میں اٹھانے میں کمزوری",
+      "رات کو درد",
+      "سر سے اوپر سرگرمیوں میں دشواری",
+      "روٹیٹر کف میں سب سے عام پھٹنے کی جگہ"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "For severe pain",
+          "note_ur": "شدید درد کے لیے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Arthroscopic repair",
+          "note": "For complete tears",
+          "note_ur": "مکمل پھٹاؤ کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Rest from overhead activities",
+        "Ice therapy",
+        "Gentle exercises when pain allows",
+        "Physical therapy essential"
+      ],
+      "homeCare_ur": [
+        "سر سے اوپر سرگرمیوں سے آرام کریں",
+        "برف تھراپی کریں",
+        "درد ہو تو آہستہ مشقیں کریں",
+        "فزیکل تھراپی لازمی ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires MRI for diagnosis. Small tears may heal with physiotherapy. Large tears often need surgery",
+      "warning_ur": "تشخیص کے لیے MRI ضروری ہے۔ چھوٹے پھٹاؤ فزیوتھراپی سے ٹھیک ہو سکتے ہیں۔ بڑے پھٹاؤ کو اکثر آپریشن کی ضرورت ہوتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Polymyalgia Rheumatica (Buzurgon ka Dard)",
+      "common_ur": "پولیمیالجیا ریوماٹیکا (بزرگوں کا درد)",
+      "medical": "Polymyalgia Rheumatica",
+      "medical_ur": "پولیمیالجیا ریوماٹیکا"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Severe shoulder stiffness and pain",
+      "Both shoulders affected",
+      "Morning stiffness lasting hours",
+      "Fatigue and low fever",
+      "Affects people over 50"
+    ],
+    "symptoms_ur": [
+      "کندھے میں شدید اکڑاہٹ اور درد",
+      "دونوں کندھے متاثر",
+      "صبح کی اکڑاہٹ گھنٹوں تک رہتی ہے",
+      "تھکاوٹ اور ہلکا بخار",
+      "۵۰ سال سے زیادہ عمر کو متاثر کرتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Prednisolone",
+          "brandName": "Deltacortril, Wysolone",
+          "note": "Low-dose steroid - very effective",
+          "note_ur": "کم خوراک سٹیرائیڈ — بہت مؤثر"
+        },
+        {
+          "name": "Calcium and Vitamin D",
+          "brandName": "Caltrate, CalD",
+          "note": "Protects bones while on steroids",
+          "note_ur": "سٹیرائیڈ لیتے وقت ہڈیاں محفوظ رکھتا ہے"
+        },
+        {
+          "name": "Omeprazole",
+          "brandName": "Omez, Risek",
+          "note": "Protects stomach from steroids",
+          "note_ur": "سٹیرائیڈ سے معدہ محفوظ رکھتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Gentle exercise as tolerated",
+        "Hot shower in morning",
+        "Regular follow-up important",
+        "Usually improves dramatically with steroids"
+      ],
+      "homeCare_ur": [
+        "برداشت کے مطابق ہلکی ورزش کریں",
+        "صبح گرم شاور لیں",
+        "باقاعدہ فالو اپ اہم ہے",
+        "عموماً سٹیرائیڈ سے فوری بہتری آتی ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires rheumatologist. Responds dramatically to low-dose steroids. Monitor for giant cell arteritis",
+      "warning_ur": "ریوماٹولوجسٹ ضروری ہے۔ کم خوراک سٹیرائیڈ سے نمایاں بہتری۔ جائنٹ سیل آرٹیرائٹس کے لیے نگرانی کریں"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Shoulder Instability (Kandha Dhila Hona)",
+      "common_ur": "شولڈر انسٹیبیلیٹی (کندھا ڈھیلا ہونا)",
+      "medical": "Shoulder Instability",
+      "medical_ur": "کندھے کا عدم استحکام"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Feeling of shoulder slipping",
+      "Shoulder gives way",
+      "Repeated dislocations",
+      "Apprehension with certain movements",
+      "Common after first dislocation in young athletes"
+    ],
+    "symptoms_ur": [
+      "کندھا سرکنے کا احساس",
+      "کندھا دے جانا",
+      "بار بار اترنا",
+      "بعض حرکات میں خوف",
+      "نوجوان کھلاڑیوں میں پہلی بار اترنے کے بعد عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Physical therapy",
+          "brandName": "Strengthening exercises",
+          "note": "Most important treatment",
+          "note_ur": "سب سے اہم علاج"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Bankart repair",
+          "note": "For recurrent dislocations",
+          "note_ur": "بار بار اترنے کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Rotator cuff strengthening",
+        "Avoid risky positions",
+        "Regular exercises",
+        "May need brace during activities"
+      ],
+      "homeCare_ur": [
+        "روٹیٹر کف مضبوط کرنے کی مشقیں کریں",
+        "خطرناک پوزیشنوں سے بچیں",
+        "باقاعدہ مشقیں کریں",
+        "سرگرمیوں کے دوران بریس کی ضرورت ہو سکتی ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic surgeon. Young active people with recurrent dislocations often need surgery",
+      "warning_ur": "آرتھوپیڈک سرجن سے ملیں۔ بار بار اترنے والے نوجوان فعال افراد کو اکثر آپریشن کی ضرورت ہوتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Snapping Shoulder (Kandhe mein Awaaz)",
+      "common_ur": "اسنیپنگ شولڈر (کندھے میں آواز)",
+      "medical": "Snapping Scapula Syndrome",
+      "medical_ur": "اسنیپنگ اسکیپولا سنڈروم"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Grinding or popping sound",
+      "Usually painless or mild pain",
+      "Sensation of catching",
+      "Occurs with shoulder movement",
+      "Can be disturbing but often benign"
+    ],
+    "symptoms_ur": [
+      "پیسنے یا چٹخنے کی آواز",
+      "عموماً بے درد یا ہلکا درد",
+      "پھنسنے کا احساس",
+      "کندھا ہلانے پر ہوتا ہے",
+      "پریشان کن ہو سکتا ہے لیکن اکثر بے ضرر"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "If painful",
+          "note_ur": "دردناک ہو تو"
+        },
+        {
+          "name": "Physical therapy",
+          "brandName": "Scapular exercises",
+          "note": "Most effective treatment",
+          "note_ur": "سب سے مؤثر علاج"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief if needed",
+          "note_ur": "ضرورت ہو تو درد کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Scapular strengthening exercises",
+        "Posture correction",
+        "Often improves with exercises",
+        "Usually not serious"
+      ],
+      "homeCare_ur": [
+        "کندھے کی پٹی مضبوط کرنے کی مشقیں",
+        "پوزیشن کی درستگی",
+        "اکثر مشقوں سے بہتر ہو جاتا ہے",
+        "عموماً سنگین نہیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if painful or worsening. X-ray may show bone spurs. Surgery rarely needed",
+      "warning_ur": "دردناک ہو یا بڑھے تو ڈاکٹر سے ملیں۔ ایکس رے میں ہڈی کی سوئیاں نظر آ سکتی ہیں۔ آپریشن شاذ و نادر ضروری ہوتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Biceps Tendon Rupture (Bazu ki Naas Phatna)",
+      "common_ur": "بائی سیپس ٹینڈن ریپچر (بازو کی نس پھٹنا)",
+      "medical": "Biceps Tendon Rupture",
+      "medical_ur": "بائی سیپس ٹینڈن ریپچر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sudden pop in shoulder",
+      "Immediate pain then relief",
+      "Visible bulge in upper arm (Popeye sign)",
+      "Weakness in elbow flexion",
+      "More common in right dominant arm"
+    ],
+    "symptoms_ur": [
+      "کندھے میں اچانک چٹخ",
+      "فوری درد پھر آرام",
+      "بازو کے اوپری حصے میں نظر آنے والا ابھار (پوپائی نشانی)",
+      "کہنی موڑنے میں کمزوری",
+      "دائیں غالب بازو میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Tendon repair",
+          "note": "For young active people",
+          "note_ur": "نوجوان فعال افراد کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Ice therapy initially",
+        "Rest arm in sling",
+        "Gentle exercises after healing",
+        "Many do well without surgery"
+      ],
+      "homeCare_ur": [
+        "شروع میں برف تھراپی",
+        "سلنگ میں بازو آرام دیں",
+        "صحتیابی کے بعد آہستہ مشقیں",
+        "بہت سے لوگ آپریشن کے بغیر ٹھیک ہو جاتے ہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic surgeon. Most elderly people do well non-surgically. Surgery for young active individuals",
+      "warning_ur": "آرتھوپیڈک سرجن سے ملیں۔ بزرگ لوگ اکثر آپریشن کے بغیر ٹھیک ہو جاتے ہیں۔ نوجوان فعال افراد کو آپریشن کی ضرورت ہوتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Rheumatoid Arthritis (Gathiya)",
+      "common_ur": "ریوماٹائیڈ آرتھرائٹس (گٹھیا)",
+      "medical": "Rheumatoid Arthritis of Shoulder",
+      "medical_ur": "کندھے کا ریوماٹائیڈ آرتھرائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Shoulder pain and swelling",
+      "Morning stiffness lasting hours",
+      "Both shoulders usually affected",
+      "Other joints also affected",
+      "Progressive joint damage"
+    ],
+    "symptoms_ur": [
+      "کندھے میں درد اور سوجن",
+      "صبح کی اکڑاہٹ گھنٹوں تک",
+      "دونوں کندھے عموماً متاثر",
+      "دیگر جوڑ بھی متاثر",
+      "جوڑوں کو آہستہ آہستہ نقصان"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Methotrexate",
+          "brandName": "Rheumatrex, Methotrexate",
+          "note": "Disease modifying drug",
+          "note_ur": "بیماری تبدیل کرنے والی دوا"
+        },
+        {
+          "name": "Hydroxychloroquine",
+          "brandName": "Plaquenil",
+          "note": "Disease modifying medication",
+          "note_ur": "بیماری تبدیل کرنے والی دوا"
+        },
+        {
+          "name": "Prednisolone",
+          "brandName": "Deltacortril, Wysolone",
+          "note": "Steroid for flare-ups",
+          "note_ur": "شدید دوروں کے لیے سٹیرائیڈ"
+        }
+      ],
+      "homeCare": [
+        "Regular gentle exercise",
+        "Hot water therapy",
+        "Joint protection techniques",
+        "Adequate rest during flares"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ ہلکی ورزش کریں",
+        "گرم پانی سے تھراپی",
+        "جوڑ بچانے کی تکنیک",
+        "شدید دوروں میں کافی آرام کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires rheumatologist. Early treatment prevents joint damage. Regular monitoring essential",
+      "warning_ur": "ریوماٹولوجسٹ ضروری ہے۔ جلد علاج جوڑوں کے نقصان سے بچاتا ہے۔ باقاعدہ نگرانی لازمی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Muscle Strain (Kandhe ki Muscle ka Khinchao)",
+      "common_ur": "کندھے کی مسل کا کھنچاؤ",
+      "medical": "Deltoid Muscle Strain",
+      "medical_ur": "ڈیلٹائیڈ مسل اسٹرین"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain after lifting or sudden movement",
+      "Muscle tenderness",
+      "Swelling and bruising",
+      "Difficulty lifting arm",
+      "Very common in right arm from overuse"
+    ],
+    "symptoms_ur": [
+      "اٹھانے یا اچانک حرکت کے بعد درد",
+      "مسل میں چھونے پر تکلیف",
+      "سوجن اور چوٹ کے نشان",
+      "بازو اٹھانے میں دشواری",
+      "دائیں بازو کے زیادہ استعمال سے بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "مسل کی اینٹھن کے لیے"
+        }
+      ],
+      "homeCare": [
+        "RICE: Rest, Ice, Compression, Elevation",
+        "Ice for first 48 hours",
+        "Gentle stretching after pain reduces",
+        "Avoid heavy lifting"
+      ],
+      "homeCare_ur": [
+        "RICE: آرام، برف، دباؤ، اونچائی",
+        "پہلے ۴۸ گھنٹے برف لگائیں",
+        "درد کم ہو تو آہستہ اسٹریچنگ کریں",
+        "بھاری سامان اٹھانے سے بچیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if severe pain, not improving in 1 week, or cannot move arm",
+      "warning_ur": "شدید درد ہو، ایک ہفتے میں بہتری نہ ہو یا بازو نہ ہلا پائیں تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Nerve Injury (Nas ka Nuqsan)",
+      "common_ur": "اعصابی نقصان (نس کا نقصان)",
+      "medical": "Axillary Nerve Injury",
+      "medical_ur": "ایگزیلری نرو انجری"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Shoulder weakness",
+      "Cannot lift arm to side",
+      "Numbness over shoulder",
+      "Muscle wasting",
+      "After shoulder dislocation or fracture"
+    ],
+    "symptoms_ur": [
+      "کندھے میں کمزوری",
+      "بازو پہلو میں نہیں اٹھا سکتے",
+      "کندھے پر سُن پن",
+      "مسل کا گھٹنا",
+      "کندھا اترنے یا فریکچر کے بعد"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Vitamin B complex",
+          "brandName": "Neurobion, Becosules",
+          "note": "Supports nerve healing",
+          "note_ur": "اعصاب کی صحتیابی میں مدد"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For nerve pain",
+          "note_ur": "اعصاب کے درد کے لیے"
+        },
+        {
+          "name": "Physiotherapy",
+          "brandName": "Exercises and electrical stimulation",
+          "note": "Most important treatment",
+          "note_ur": "سب سے اہم علاج"
+        }
+      ],
+      "homeCare": [
+        "Regular physiotherapy exercises",
+        "Protect shoulder from further injury",
+        "Nerve may take months to heal",
+        "Be patient with recovery"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ فزیوتھراپی مشقیں کریں",
+        "کندھے کو مزید چوٹ سے بچائیں",
+        "اعصاب کو ٹھیک ہونے میں مہینے لگ سکتے ہیں",
+        "صحتیابی میں صبر رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires nerve conduction studies. Needs specialist evaluation. Some cases may need surgery",
+      "warning_ur": "نرو کنڈکشن اسٹڈی ضروری ہے۔ ماہر کا معائنہ چاہیے۔ کچھ حالات میں آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Gout (Kandhe mein Uric Acid)",
+      "common_ur": "گاؤٹ (کندھے میں یورک ایسڈ)",
+      "medical": "Gout Arthritis",
+      "medical_ur": "گاؤٹ آرتھرائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sudden severe shoulder pain",
+      "Red, swollen, hot joint",
+      "Cannot touch shoulder",
+      "Usually affects other joints too",
+      "More common in men eating high-meat diet"
+    ],
+    "symptoms_ur": [
+      "اچانک شدید کندھے کا درد",
+      "سرخ، سوجا ہوا اور گرم جوڑ",
+      "کندھا چھو نہیں سکتے",
+      "عموماً دیگر جوڑ بھی متاثر",
+      "زیادہ گوشت کھانے والے مردوں میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Indomethacin",
+          "brandName": "Indocap, Indocin",
+          "note": "Fast relief for acute attack",
+          "note_ur": "شدید دورے میں جلدی آرام"
+        },
+        {
+          "name": "Colchicine",
+          "brandName": "Colchicine",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Allopurinol",
+          "brandName": "Zyloric, Allopurinol",
+          "note": "Prevents future attacks",
+          "note_ur": "مستقبل کے دوروں سے بچاتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Avoid red meat, nihari, paye, kebabs",
+        "Drink plenty of water",
+        "Avoid alcohol",
+        "Ice therapy for acute pain"
+      ],
+      "homeCare_ur": [
+        "سرخ گوشت، نہاری، پائے اور کباب سے پرہیز",
+        "خوب پانی پیئیں",
+        "شراب سے پرہیز کریں",
+        "شدید درد کے لیے برف تھراپی"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for blood test (uric acid). Rare in shoulder but can occur",
+      "warning_ur": "یورک ایسڈ کے خون کے ٹیسٹ کے لیے ڈاکٹر سے ملیں۔ کندھے میں کم ہوتا ہے لیکن ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Infection (Kandhe ki Infection)",
+      "common_ur": "کندھے کا انفیکشن (سیپٹک آرتھرائٹس)",
+      "medical": "Septic Arthritis",
+      "medical_ur": "سیپٹک آرتھرائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe shoulder pain",
+      "Hot, red, swollen joint",
+      "High fever and chills",
+      "Cannot move shoulder",
+      "Can follow injection or surgery"
+    ],
+    "symptoms_ur": [
+      "کندھے میں شدید درد",
+      "گرم، سرخ اور سوجا ہوا جوڑ",
+      "تیز بخار اور کپکپی",
+      "کندھا نہیں ہلا سکتے",
+      "انجیکشن یا آپریشن کے بعد ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "IV Antibiotics",
+          "brandName": "Vancomycin, Ceftriaxone",
+          "note": "Given in hospital",
+          "note_ur": "ہسپتال میں نس کے ذریعے دی جاتی ہے"
+        },
+        {
+          "name": "Joint drainage",
+          "brandName": "Aspiration or surgery",
+          "note": "Essential to drain pus",
+          "note_ur": "پیپ نکالنا لازمی ہے"
+        },
+        {
+          "name": "Strong pain medications",
+          "brandName": "Morphine, Tramadol",
+          "note": "In hospital",
+          "note_ur": "ہسپتال میں"
+        }
+      ],
+      "homeCare": [
+        "Requires hospitalization",
+        "Cannot treat at home",
+        "Complete antibiotic course",
+        "Physiotherapy after treatment"
+      ],
+      "homeCare_ur": [
+        "ہسپتال میں داخلہ ضروری ہے",
+        "گھر میں علاج ممکن نہیں",
+        "اینٹی بائیوٹک کا پورا کورس مکمل کریں",
+        "علاج کے بعد فزیوتھراپی"
+      ],
+      "seeDoctor": true,
+      "warning": "EMERGENCY - Needs immediate hospitalization. Can destroy joint if not treated urgently. More common in diabetics",
+      "warning_ur": "ایمرجنسی — فوری ہسپتال داخلہ ضروری ہے۔ فوری علاج نہ ہو تو جوڑ تباہ ہو سکتا ہے۔ ذیابیطس میں زیادہ عام"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Shoulder Tumor (Kandhe ka Rasoli)",
+      "common_ur": "کندھے کی رسولی",
+      "medical": "Bone or Soft Tissue Tumor",
+      "medical_ur": "ہڈی یا نرم ٹشو کی رسولی"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Progressive shoulder pain",
+      "Pain worse at night",
+      "Swelling or lump",
+      "Weight loss",
+      "Pathological fracture possible"
+    ],
+    "symptoms_ur": [
+      "کندھے کا بڑھتا ہوا درد",
+      "رات کو درد بڑھتا ہے",
+      "سوجن یا گلٹی",
+      "وزن میں کمی",
+      "ہڈی ٹوٹنا ممکن"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Pain medications",
+          "brandName": "Morphine, Tramadol",
+          "note": "Strong pain relief",
+          "note_ur": "طاقتور درد کم کرتا ہے"
+        },
+        {
+          "name": "Chemotherapy",
+          "brandName": "Depends on tumor type",
+          "note": "For malignant tumors",
+          "note_ur": "مہلک رسولیوں کے لیے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Tumor resection",
+          "note": "Primary treatment",
+          "note_ur": "بنیادی علاج"
+        }
+      ],
+      "homeCare": [
+        "Follow oncologist's advice",
+        "Nutritious diet",
+        "Emotional support important",
+        "Regular follow-up essential"
+      ],
+      "homeCare_ur": [
+        "کینسر کے ماہر کی ہدایت پر عمل کریں",
+        "غذائیت سے بھرپور خوراک",
+        "جذباتی سہارا ضروری ہے",
+        "باقاعدہ فالو اپ لازمی ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs X-ray, MRI, and biopsy. Requires orthopedic oncologist. Free treatment at SKMCH, available at AKU",
+      "warning_ur": "فوری — ایکس رے، MRI اور بایوپسی ضروری ہے۔ آرتھوپیڈک اونکولوجسٹ چاہیے۔ SKMCH میں مفت، AKU میں دستیاب"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Repetitive Strain (Bar Bar Istemal)",
+      "common_ur": "ریپیٹیٹو اسٹرین (بار بار استعمال کی چوٹ)",
+      "medical": "Repetitive Strain Injury",
+      "medical_ur": "ریپیٹیٹو اسٹرین انجری"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Gradual onset shoulder pain",
+      "Pain with repetitive activities",
+      "Aching and stiffness",
+      "Worsens throughout work day",
+      "Epidemic in assembly workers, tailors, painters"
+    ],
+    "symptoms_ur": [
+      "آہستہ آہستہ کندھے کا درد",
+      "بار بار سرگرمیوں سے درد",
+      "دردناک اکڑاہٹ",
+      "کام کے دن میں بڑھتا جاتا ہے",
+      "اسمبلی کارکنوں، درزیوں اور پینٹرز میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Rest from activity",
+          "brandName": "Work modification",
+          "note": "Most important",
+          "note_ur": "سب سے اہم"
+        }
+      ],
+      "homeCare": [
+        "Take frequent breaks",
+        "Vary tasks to avoid repetition",
+        "Stretching exercises",
+        "Improve work ergonomics"
+      ],
+      "homeCare_ur": [
+        "بار بار وقفہ لیں",
+        "تکرار سے بچنے کے لیے کام بدلتے رہیں",
+        "اسٹریچنگ مشقیں کریں",
+        "کام کی جگہ ergonomic بنائیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if not improving. May need workplace modification or physiotherapy",
+      "warning_ur": "بہتر نہ ہو تو ڈاکٹر سے ملیں۔ کام کی جگہ کی تبدیلی یا فزیوتھراپی کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Post-Surgical Pain (Operation ke Baad Dard)",
+      "common_ur": "آپریشن کے بعد درد",
+      "medical": "Post-Operative Shoulder Pain",
+      "medical_ur": "پوسٹ آپریٹو شولڈر پین"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain after shoulder surgery",
+      "Stiffness",
+      "Swelling",
+      "Difficulty with rehabilitation",
+      "Expected after rotator cuff or other surgery"
+    ],
+    "symptoms_ur": [
+      "کندھے کے آپریشن کے بعد درد",
+      "اکڑاہٹ",
+      "سوجن",
+      "بحالی میں دشواری",
+      "روٹیٹر کف یا دیگر آپریشن کے بعد متوقع"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "Pain relief post-surgery",
+          "note_ur": "آپریشن کے بعد درد کم کرتا ہے"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Ice therapy",
+          "brandName": "Cold packs",
+          "note": "Reduces swelling",
+          "note_ur": "سوجن کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Follow surgeon's protocol strictly",
+        "Physiotherapy as prescribed",
+        "Ice regularly",
+        "Be patient - recovery takes months"
+      ],
+      "homeCare_ur": [
+        "سرجن کے پروٹوکول پر سختی سے عمل کریں",
+        "تجویز کردہ فزیوتھراپی کریں",
+        "باقاعدگی سے برف لگائیں",
+        "صبر رکھیں — صحتیابی میں مہینے لگتے ہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See surgeon if severe pain, fever, or wound problems. Follow all post-op instructions carefully",
+      "warning_ur": "شدید درد، بخار یا زخم کی مشکلات ہوں تو سرجن سے ملیں۔ تمام آپریشن کے بعد کی ہدایات احتیاط سے مانیں"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Cricket Bowler's Shoulder (Cricket ka Dard)",
+      "common_ur": "کرکٹ بولر کا کندھہ (کرکٹ کا درد)",
+      "medical": "Overhead Athlete Shoulder Pain",
+      "medical_ur": "اوور ہیڈ ایتھلیٹ شولڈر پین"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Shoulder pain when bowling",
+      "Pain during delivery stride",
+      "Loss of pace or accuracy",
+      "Shoulder fatigue",
+      "Common in fast bowlers and spinners"
+    ],
+    "symptoms_ur": [
+      "بولنگ کرتے وقت کندھے میں درد",
+      "ڈیلیوری کے دوران درد",
+      "رفتار یا درستگی کا کھو جانا",
+      "کندھے کی تھکاوٹ",
+      "فاسٹ بولرز اور اسپنرز میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Ice therapy",
+          "brandName": "Cold packs after bowling",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Physiotherapy",
+          "brandName": "Strengthening exercises",
+          "note": "Most important",
+          "note_ur": "سب سے اہم"
+        }
+      ],
+      "homeCare": [
+        "Reduce bowling workload temporarily",
+        "Work on bowling technique",
+        "Shoulder strengthening exercises",
+        "Ice after practice/matches"
+      ],
+      "homeCare_ur": [
+        "عارضی طور پر بولنگ کا بوجھ کم کریں",
+        "بولنگ تکنیک پر کام کریں",
+        "کندھے مضبوط کرنے کی مشقیں کریں",
+        "پریکٹس یا میچ کے بعد برف لگائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See sports medicine doctor. May need bowling action analysis. Common in Pakistani cricketers",
+      "warning_ur": "اسپورٹس میڈیسن ڈاکٹر سے ملیں۔ بولنگ ایکشن کا تجزیہ ضروری ہو سکتا ہے۔ پاکستانی کرکٹرز میں عام"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Sleeping Wrong (Ghalat Soye)",
+      "common_ur": "غلط سونے سے درد",
+      "medical": "Sleep-Related Shoulder Pain",
+      "medical_ur": "نیند سے متعلق کندھے کا درد"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Shoulder pain after waking",
+      "Pain from sleeping on shoulder",
+      "Stiffness in morning",
+      "Improves during day",
+      "Common with poor pillow or old mattress"
+    ],
+    "symptoms_ur": [
+      "اٹھنے کے بعد کندھے میں درد",
+      "کندھے پر سونے سے درد",
+      "صبح اکڑاہٹ",
+      "دن میں بہتر ہو جاتا ہے",
+      "خراب تکیے یا پرانے گدے سے عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For morning pain",
+          "note_ur": "صبح کے درد کے لیے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Better pillow",
+          "brandName": "Supportive pillow",
+          "note": "Most important change",
+          "note_ur": "سب سے اہم تبدیلی"
+        }
+      ],
+      "homeCare": [
+        "Don't sleep on affected shoulder",
+        "Use supportive pillow",
+        "Sleep on back or other side",
+        "Gentle stretching in morning"
+      ],
+      "homeCare_ur": [
+        "متاثرہ کندھے پر نہ سوئیں",
+        "سہارا دینے والا تکیہ استعمال کریں",
+        "پیٹھ کے بل یا دوسری طرف سوئیں",
+        "صبح آہستہ اسٹریچنگ کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "If pain persists despite position change, see doctor to rule out other causes",
+      "warning_ur": "پوزیشن بدلنے کے باوجود درد رہے تو دیگر وجوہات رد کرنے کے لیے ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Right Shoulder",
+    "disease": {
+      "common": "Workplace Injury (Kaam ki Chot)",
+      "common_ur": "کام کی چوٹ (پیشہ ورانہ کندھے کی چوٹ)",
+      "medical": "Occupational Shoulder Injury",
+      "medical_ur": "پیشہ ورانہ کندھے کی چوٹ"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Shoulder pain from work activities",
+      "Pain with specific work tasks",
+      "Gradual or sudden onset",
+      "Affects ability to work",
+      "Common in construction, manual labor"
+    ],
+    "symptoms_ur": [
+      "کام کی سرگرمیوں سے کندھے میں درد",
+      "مخصوص کام کے کاموں سے درد",
+      "آہستہ یا اچانک شروع ہونا",
+      "کام کرنے کی صلاحیت متاثر",
+      "تعمیراتی اور ہاتھ سے کام میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "For severe pain",
+          "note_ur": "شدید درد کے لیے"
+        },
+        {
+          "name": "Physiotherapy",
+          "brandName": "Work conditioning",
+          "note": "Return to work program",
+          "note_ur": "کام پر واپسی پروگرام"
+        }
+      ],
+      "homeCare": [
+        "Rest from aggravating tasks",
+        "Ice therapy",
+        "Strengthening exercises",
+        "Gradual return to work"
+      ],
+      "homeCare_ur": [
+        "تکلیف بڑھانے والے کاموں سے آرام کریں",
+        "برف تھراپی کریں",
+        "مضبوطی کی مشقیں کریں",
+        "آہستہ آہستہ کام پر واپس جائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis. Document for workplace injury claim. May need modified duties",
+      "warning_ur": "مناسب تشخیص کے لیے ڈاکٹر سے ملیں۔ کام کی جگہ کے نقصان کے دعوے کے لیے ریکارڈ رکھیں۔ تبدیل شدہ فرائض کی ضرورت ہو سکتی ہے"
+    }
+  }
+]

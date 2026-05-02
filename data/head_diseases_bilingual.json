@@ -1,0 +1,1930 @@
+[
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Migraine (Aadha Seesri)",
+      "common_ur": "مائیگرین (آدھا سیسری)",
+      "medical": "Migraine Headache",
+      "medical_ur": "مائیگرین سردرد"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Throbbing headache on one side",
+      "Pain worsens in bright sunlight and heat",
+      "Nausea (Jee Machlaana)",
+      "Sensitivity to light and sound",
+      "Visual disturbances before headache starts"
+    ],
+    "symptoms_ur": [
+      "ایک طرف دھڑکتا ہوا سردرد",
+      "تیز دھوپ اور گرمی میں درد بڑھ جاتا ہے",
+      "متلی (جی متلانا)",
+      "روشنی اور آواز سے تکلیف",
+      "سردرد شروع ہونے سے پہلے نظر میں تبدیلی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Disprol, Calpol",
+          "note": "Helps relieve mild to moderate headache pain",
+          "note_ur": "ہلکے سے درمیانے سردرد میں آرام دیتا ہے"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation and pain",
+          "note_ur": "سوزش اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Sumatriptan",
+          "brandName": "Imigran, Sumatab",
+          "note": "Specific migraine medication that narrows blood vessels",
+          "note_ur": "مائیگرین کی خاص دوا جو خون کی نالیاں سکیڑتی ہے"
+        }
+      ],
+      "homeCare": [
+        "Rest in a dark, cool room with AC or fan",
+        "Apply cold compress on forehead",
+        "Avoid direct sunlight during peak hours (12-4 PM)",
+        "Stay hydrated with ORS or water"
+      ],
+      "homeCare_ur": [
+        "AC یا پنکھے والے اندھیرے ٹھنڈے کمرے میں آرام کریں",
+        "ماتھے پر ٹھنڈا کپڑا رکھیں",
+        "عروج کے اوقات (۱۲ سے ۴ بجے) میں دھوپ سے بچیں",
+        "ORS یا پانی پیتے رہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Consult a doctor if headaches are frequent (more than 2-3 times per week), very severe, or accompanied by vision changes, confusion, or weakness",
+      "warning_ur": "اگر سردرد بار بار ہو (ہفتے میں ۲ سے ۳ بار سے زیادہ)، بہت شدید ہو یا نظر کی تبدیلی، الجھن یا کمزوری کے ساتھ ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Tension Headache (Tanaao ka Dard)",
+      "common_ur": "تناؤ کا سردرد",
+      "medical": "Tension-Type Headache",
+      "medical_ur": "تناؤ سے سردرد"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Dull aching pain all over head",
+      "Tightness around forehead like a tight band",
+      "Neck and shoulder stiffness",
+      "Worsens with stress and long working hours",
+      "Mild pressure behind eyes"
+    ],
+    "symptoms_ur": [
+      "پورے سر میں مدھم درد",
+      "ماتھے کے گرد پٹی جیسی جکڑن",
+      "گردن اور کندھوں میں اکڑاہٹ",
+      "تناؤ اور لمبے کام کے اوقات سے بڑھتا ہے",
+      "آنکھوں کے پیچھے ہلکا دباؤ"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Disprol",
+          "note": "First choice for tension headaches",
+          "note_ur": "تناؤ کے سردرد کی پہلی پسند"
+        },
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin, Aspro",
+          "note": "Relieves pain and reduces inflammation",
+          "note_ur": "درد کم کرتا اور سوزش گھٹاتا ہے"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Good for muscle tension and pain",
+          "note_ur": "مسل کے تناؤ اور درد میں مفید"
+        }
+      ],
+      "homeCare": [
+        "Take short breaks from mobile and computer screens",
+        "Massage neck and shoulders with warm oil",
+        "Practice deep breathing for 10 minutes",
+        "Maintain good sitting posture while working"
+      ],
+      "homeCare_ur": [
+        "موبائل اور کمپیوٹر سے چھوٹے چھوٹے وقفے لیں",
+        "گرم تیل سے گردن اور کندھوں کی مالش کریں",
+        "۱۰ منٹ گہری سانس لیں",
+        "کام کرتے وقت بیٹھنے کی درست پوزیشن برقرار رکھیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See a doctor if headaches persist for more than a week or become progressively worse",
+      "warning_ur": "اگر سردرد ایک ہفتے سے زیادہ رہے یا آہستہ آہستہ بڑھتا جائے تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Sinus Infection (Naak ki Soojan)",
+      "common_ur": "سائنس کا انفیکشن (ناک کی سوزش)",
+      "medical": "Sinusitis",
+      "medical_ur": "سائنوسائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Facial pain and pressure around nose and eyes",
+      "Blocked nose with thick yellow or green discharge",
+      "Headache that worsens when bending forward",
+      "Reduced sense of smell",
+      "Worsens during monsoon season and with dust"
+    ],
+    "symptoms_ur": [
+      "ناک اور آنکھوں کے گرد چہرے میں درد اور دباؤ",
+      "ناک بند، گاڑھا پیلا یا سبز بہاؤ",
+      "آگے جھکنے سے سردرد بڑھ جاتا ہے",
+      "سونگھنے کی صلاحیت کم ہو جانا",
+      "مون سون اور گرد سے بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Calpol",
+          "note": "Reduces pain and fever",
+          "note_ur": "درد اور بخار کم کرتا ہے"
+        },
+        {
+          "name": "Pseudoephedrine",
+          "brandName": "Sudafed, Actifed",
+          "note": "Decongestant that reduces nasal congestion",
+          "note_ur": "ناک کی بندش کھولنے والی دوا"
+        },
+        {
+          "name": "Amoxicillin",
+          "brandName": "Amoxil, Mox",
+          "note": "Antibiotic for bacterial infection (prescription required)",
+          "note_ur": "بیکٹیریل انفیکشن کی اینٹی بائیوٹک (نسخہ ضروری)"
+        },
+        {
+          "name": "Cetirizine",
+          "brandName": "Zyrtec, Alerid",
+          "note": "Antihistamine for allergic sinusitis",
+          "note_ur": "الرجی کی وجہ سے سائنوسائٹس کے لیے اینٹی ہسٹامین"
+        }
+      ],
+      "homeCare": [
+        "Steam inhalation (bhaar lena) 2-3 times daily",
+        "Apply warm cloth on face",
+        "Drink plenty of warm water and soups",
+        "Use saline nasal drops or spray"
+      ],
+      "homeCare_ur": [
+        "دن میں ۲ سے ۳ بار بھاپ لیں",
+        "چہرے پر گرم کپڑا رکھیں",
+        "خوب گرم پانی اور یخنی پیئیں",
+        "نمکین ناک کے قطرے یا اسپرے استعمال کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Consult a doctor if symptoms last more than 10 days, high fever, severe facial pain, or swelling around eyes",
+      "warning_ur": "اگر علامات ۱۰ دن سے زیادہ رہیں، تیز بخار، شدید چہرے کا درد یا آنکھوں کے گرد سوجن ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Heat Stroke (Loo Lagna / Garmi ka Daura)",
+      "common_ur": "لو لگنا / گرمی کا دورہ",
+      "medical": "Hyperthermia / Heat Stroke",
+      "medical_ur": "ہیٹ اسٹروک / گرمی سے بے ہوشی"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe headache with dizziness",
+      "Very high body temperature (above 104°F)",
+      "Hot, dry skin with no sweating",
+      "Confusion or altered consciousness",
+      "Occurs during extreme heat (May-August in Pakistan)"
+    ],
+    "symptoms_ur": [
+      "چکر کے ساتھ شدید سردرد",
+      "جسم کا بہت زیادہ درجہ حرارت (۱۰۴°F سے زیادہ)",
+      "گرم، خشک جلد، پسینہ نہیں آتا",
+      "الجھن یا بے ہوشی",
+      "پاکستان میں مئی سے اگست کی شدید گرمی میں ہوتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "ORS (Oral Rehydration Salts)",
+          "brandName": "Jeevan Jal, ORS Salts",
+          "note": "Restores electrolytes and fluids immediately",
+          "note_ur": "فوری طور پر نمکیات اور پانی کی کمی پوری کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Reduces fever but NOT first-line treatment",
+          "note_ur": "بخار کم کرتا ہے لیکن پہلا علاج نہیں"
+        },
+        {
+          "name": "IV Fluids",
+          "brandName": "Normal Saline, Ringer Lactate",
+          "note": "Given in hospital for severe dehydration",
+          "note_ur": "شدید پانی کی کمی پر ہسپتال میں نس کے ذریعے"
+        }
+      ],
+      "homeCare": [
+        "Move to cool, shaded area immediately",
+        "Remove excess clothing",
+        "Pour cool water over body or use wet towels",
+        "Give small sips of cool water or ORS"
+      ],
+      "homeCare_ur": [
+        "فوری ٹھنڈی چھاؤں میں لے جائیں",
+        "زیادہ کپڑے اتاریں",
+        "جسم پر ٹھنڈا پانی ڈالیں یا گیلے تولیے لگائیں",
+        "ٹھنڈا پانی یا ORS کے چھوٹے گھونٹ پلائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "EMERGENCY - Go to hospital immediately. Heat stroke is life-threatening and can cause organ damage. Call 1122 (Rescue) if person is unconscious",
+      "warning_ur": "ایمرجنسی — فوری ہسپتال جائیں۔ لو لگنا جان لیوا ہے اور اعضاء کو نقصان پہنچا سکتا ہے۔ بے ہوش ہو تو 1122 پر کال کریں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Dengue Headache (Dengue ka Bukhar)",
+      "common_ur": "ڈینگی کا بخار",
+      "medical": "Dengue Fever",
+      "medical_ur": "ڈینگی بخار"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe headache behind eyes",
+      "High fever (103-105°F) during monsoon season",
+      "Severe body pain and joint pain",
+      "Skin rash after 2-3 days",
+      "Nausea and vomiting"
+    ],
+    "symptoms_ur": [
+      "آنکھوں کے پیچھے شدید سردرد",
+      "مون سون میں تیز بخار (۱۰۳ سے ۱۰۵°F)",
+      "شدید جسم اور جوڑوں کا درد",
+      "۲ سے ۳ دن بعد جلد پر دانے",
+      "متلی اور قے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Calpol",
+          "note": "ONLY safe painkiller for dengue - do NOT use aspirin or brufen",
+          "note_ur": "ڈینگی میں صرف یہی محفوظ دوا ہے — Aspirin یا Brufen بالکل نہ لیں"
+        },
+        {
+          "name": "ORS",
+          "brandName": "Jeevan Jal, WHO-ORS",
+          "note": "Maintains hydration and electrolytes",
+          "note_ur": "پانی اور نمکیات کا توازن برقرار رکھتا ہے"
+        },
+        {
+          "name": "Papaya Leaf Extract",
+          "brandName": "Caripill, Papaya Syrup",
+          "note": "May help increase platelet count",
+          "note_ur": "پلیٹلیٹ گنتی بڑھانے میں مددگار ہو سکتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Complete bed rest",
+        "Drink plenty of fluids - water, coconut water, juices",
+        "Monitor platelet count every 24 hours",
+        "Use mosquito nets and repellents"
+      ],
+      "homeCare_ur": [
+        "مکمل بستر آرام",
+        "خوب پانی، ناریل پانی اور جوس پیئیں",
+        "ہر ۲۴ گھنٹے بعد پلیٹلیٹ گنتی چیک کروائیں",
+        "مچھر دانی اور مچھر بھگانے والی دوا استعمال کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Get blood test immediately if suspected. Go to hospital if severe abdominal pain, bleeding from nose/gums, persistent vomiting, or platelets below 50,000",
+      "warning_ur": "فوری — شک ہو تو فوری خون کا ٹیسٹ کروائیں۔ شدید پیٹ درد، ناک یا مسوڑوں سے خون، مسلسل قے یا پلیٹلیٹ ۵۰,۰۰۰ سے کم ہوں تو فوری ہسپتال جائیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Meningitis (Dimagh ki Jhilli ki Soojan)",
+      "common_ur": "میننجائٹس (دماغ کی جھلی کی سوزش)",
+      "medical": "Meningitis",
+      "medical_ur": "میننجائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe headache with stiff neck",
+      "Very high fever",
+      "Confusion or drowsiness",
+      "Sensitivity to bright light",
+      "Vomiting and inability to touch chin to chest"
+    ],
+    "symptoms_ur": [
+      "گردن اکڑنے کے ساتھ شدید سردرد",
+      "بہت تیز بخار",
+      "الجھن یا نیند کا غلبہ",
+      "تیز روشنی سے تکلیف",
+      "قے اور ٹھوڑی سینے سے نہ لگا پانا"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ceftriaxone",
+          "brandName": "Rocephin, Cefaxone",
+          "note": "IV antibiotic given in hospital",
+          "note_ur": "ہسپتال میں نس کے ذریعے اینٹی بائیوٹک"
+        },
+        {
+          "name": "Vancomycin",
+          "brandName": "Vancocin",
+          "note": "Additional antibiotic for resistant bacteria",
+          "note_ur": "مزاحم بیکٹیریا کے لیے اضافی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Dexamethasone",
+          "brandName": "Decadron",
+          "note": "Steroid to reduce brain inflammation",
+          "note_ur": "دماغ کی سوزش کم کرنے کا سٹیرائیڈ"
+        }
+      ],
+      "homeCare": [
+        "Call 1122 or Edhi ambulance immediately",
+        "Keep person calm and still",
+        "Do not give food or water by mouth",
+        "Note time when symptoms started"
+      ],
+      "homeCare_ur": [
+        "فوری 1122 یا ایدھی ایمبولینس کو کال کریں",
+        "مریض کو پرسکون اور ساکن رکھیں",
+        "منہ سے کھانا یا پانی نہ دیں",
+        "علامات شروع ہونے کا وقت نوٹ کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "MEDICAL EMERGENCY - Go to hospital IMMEDIATELY. Meningitis can be fatal within hours. Requires immediate hospitalization and IV antibiotics",
+      "warning_ur": "طبی ایمرجنسی — فوری ہسپتال جائیں۔ میننجائٹس چند گھنٹوں میں جان لے سکتا ہے۔ فوری ہسپتال داخلہ اور نس کی اینٹی بائیوٹک ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Typhoid Fever Headache (Motijal ka Bukhar)",
+      "common_ur": "ٹائیفائیڈ بخار کا سردرد (موتی جھرا)",
+      "medical": "Typhoid Fever / Enteric Fever",
+      "medical_ur": "ٹائیفائیڈ بخار / انٹرک فیور"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe frontal headache",
+      "High fever that rises gradually (step-ladder pattern)",
+      "Weakness and fatigue",
+      "Abdominal pain and constipation initially",
+      "Common during summer and monsoon due to contaminated water"
+    ],
+    "symptoms_ur": [
+      "ماتھے میں شدید سردرد",
+      "بخار جو آہستہ آہستہ بڑھتا ہے (سیڑھی جیسا نمونہ)",
+      "کمزوری اور تھکاوٹ",
+      "شروع میں پیٹ درد اور قبض",
+      "گرمی اور مون سون میں آلودہ پانی سے عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Azithromycin",
+          "brandName": "Zithromax, Azee",
+          "note": "First-line antibiotic for typhoid in Pakistan",
+          "note_ur": "پاکستان میں ٹائیفائیڈ کی پہلی پسند اینٹی بائیوٹک"
+        },
+        {
+          "name": "Ceftriaxone",
+          "brandName": "Rocephin, Cefaxone",
+          "note": "Injectable antibiotic for severe cases",
+          "note_ur": "شدید حالات میں انجیکشن اینٹی بائیوٹک"
+        },
+        {
+          "name": "Ciprofloxacin",
+          "brandName": "Cipro, Ciprofloxacin",
+          "note": "Alternative antibiotic (resistance increasing in Pakistan)",
+          "note_ur": "متبادل اینٹی بائیوٹک (پاکستان میں مزاحمت بڑھ رہی ہے)"
+        }
+      ],
+      "homeCare": [
+        "Complete bed rest for 2-3 weeks",
+        "Drink boiled and filtered water only",
+        "Eat light, easily digestible food",
+        "Maintain strict hygiene and handwashing"
+      ],
+      "homeCare_ur": [
+        "۲ سے ۳ ہفتے مکمل آرام",
+        "صرف ابلا یا فلٹر شدہ پانی پیئیں",
+        "ہلکا اور آسانی سے ہضم ہونے والا کھانا کھائیں",
+        "سختی سے صفائی اور بار بار ہاتھ دھونا"
+      ],
+      "seeDoctor": true,
+      "warning": "Consult doctor immediately for blood culture test. Typhoid requires proper antibiotic treatment to prevent complications like intestinal perforation",
+      "warning_ur": "بلڈ کلچر ٹیسٹ کے لیے فوری ڈاکٹر سے ملیں۔ آنتوں میں سوراخ جیسی پیچیدگیوں سے بچنے کے لیے مناسب اینٹی بائیوٹک ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Concussion (Chot / Dimagh ka Jhatka)",
+      "common_ur": "کنکشن (دماغ کو چوٹ)",
+      "medical": "Mild Traumatic Brain Injury",
+      "medical_ur": "ہلکی دماغی چوٹ"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Headache after head injury",
+      "Dizziness or confusion",
+      "Nausea or vomiting",
+      "Difficulty remembering events before/after injury",
+      "Sensitivity to light and noise"
+    ],
+    "symptoms_ur": [
+      "سر پر چوٹ کے بعد سردرد",
+      "چکر یا الجھن",
+      "متلی یا قے",
+      "چوٹ سے پہلے یا بعد کی باتیں یاد نہ رہنا",
+      "روشنی اور شور سے تکلیف"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Disprol",
+          "note": "Safe pain relief - avoid NSAIDs like brufen initially",
+          "note_ur": "محفوظ درد کی دوا — شروع میں Brufen جیسی دوائیں پرہیز کریں"
+        },
+        {
+          "name": "Ondansetron",
+          "brandName": "Zofran, Emeset",
+          "note": "Controls nausea and vomiting",
+          "note_ur": "متلی اور قے کنٹرول کرتا ہے"
+        },
+        {
+          "name": "Melatonin",
+          "brandName": "Melatonin tablets",
+          "note": "Helps with sleep problems during recovery",
+          "note_ur": "صحتیابی کے دوران نیند کی دشواری میں مدد"
+        }
+      ],
+      "homeCare": [
+        "Complete physical and mental rest",
+        "Avoid mobile phone and TV for first 24-48 hours",
+        "Someone should check on you every 2-3 hours",
+        "No driving, sports or physical work"
+      ],
+      "homeCare_ur": [
+        "مکمل جسمانی اور ذہنی آرام",
+        "پہلے ۲۴ سے ۴۸ گھنٹے موبائل اور ٹی وی سے پرہیز",
+        "ہر ۲ سے ۳ گھنٹے بعد کوئی حال احوال لیتا رہے",
+        "گاڑی چلانے، کھیل یا جسمانی کام سے پرہیز"
+      ],
+      "seeDoctor": true,
+      "warning": "Go to emergency if repeated vomiting, severe headache getting worse, slurred speech, seizures, or unconsciousness. Get CT scan if recommended",
+      "warning_ur": "بار بار قے، شدید بڑھتا سردرد، بولنے میں دشواری، دورے یا بے ہوشی ہو تو فوری ایمرجنسی جائیں۔ ڈاکٹر کہے تو CT اسکین کروائیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Dandruff (Seesri / Rusi)",
+      "common_ur": "خشکی (رُسی)",
+      "medical": "Seborrheic Dermatitis",
+      "medical_ur": "سیبورائک ڈرمیٹائٹس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "White flakes on scalp, hair and shoulders",
+      "Itchy scalp (Khujli)",
+      "Dry or oily scalp",
+      "Worsens in winter due to dry weather",
+      "Red or irritated scalp patches"
+    ],
+    "symptoms_ur": [
+      "سر، بالوں اور کندھوں پر سفید پرتیں",
+      "سر میں خارش",
+      "خشک یا چکنی کھوپڑی",
+      "سردیوں میں خشک موسم سے بڑھ جاتی ہے",
+      "کھوپڑی پر سرخ یا جلی ہوئی جگہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ketoconazole Shampoo",
+          "brandName": "Nizoral, Scalpe Plus",
+          "note": "Antifungal shampoo - use twice weekly",
+          "note_ur": "فنگس مخالف شیمپو — ہفتے میں دو بار استعمال کریں"
+        },
+        {
+          "name": "Zinc Pyrithione Shampoo",
+          "brandName": "Head & Shoulders, Selsun",
+          "note": "Reduces flaking and controls fungus",
+          "note_ur": "خشکی کم کرتا اور فنگس کنٹرول کرتا ہے"
+        },
+        {
+          "name": "Selenium Sulfide",
+          "brandName": "Selsun Blue",
+          "note": "Controls severe dandruff and itching",
+          "note_ur": "شدید خشکی اور خارش کنٹرول کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Wash hair 2-3 times per week",
+        "Apply coconut oil or almond oil before washing",
+        "Avoid scratching scalp",
+        "Rinse hair thoroughly after shampooing"
+      ],
+      "homeCare_ur": [
+        "ہفتے میں ۲ سے ۳ بار بال دھوئیں",
+        "دھونے سے پہلے ناریل یا بادام کا تیل لگائیں",
+        "کھوپڑی کھجانے سے پرہیز کریں",
+        "شیمپو کے بعد بالوں کو اچھی طرح دھوئیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See a doctor if dandruff doesn't improve after 2-3 weeks of treatment or if scalp becomes very red and painful",
+      "warning_ur": "اگر ۲ سے ۳ ہفتے علاج کے بعد بھی خشکی ٹھیک نہ ہو یا کھوپڑی بہت سرخ اور دردناک ہو جائے تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Head Lice (Jooein)",
+      "common_ur": "سر کی جوئیں",
+      "medical": "Pediculosis Capitis",
+      "medical_ur": "پیڈیکیولوسس کیپیٹس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Intense itching on scalp",
+      "Visible lice or white eggs (nits) in hair",
+      "Tickling sensation on head",
+      "Small red bumps from scratching",
+      "Common in school children"
+    ],
+    "symptoms_ur": [
+      "کھوپڑی میں شدید خارش",
+      "بالوں میں جوئیں یا سفید انڈے (لیکھیں) نظر آنا",
+      "سر پر گدگدی کا احساس",
+      "کھجانے سے چھوٹے سرخ دانے",
+      "اسکول جانے والے بچوں میں عام ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Permethrin Lotion",
+          "brandName": "Lyclear, Permethrin",
+          "note": "Apply to dry hair, leave 10 minutes, rinse - kills lice and eggs",
+          "note_ur": "خشک بالوں پر لگائیں، ۱۰ منٹ رکھیں، دھوئیں — جوئیں اور انڈے مارتا ہے"
+        },
+        {
+          "name": "Ivermectin Lotion",
+          "brandName": "Sklice, Ivermectin",
+          "note": "Single application treatment for resistant lice",
+          "note_ur": "مزاحم جوؤں کے لیے ایک مرتبہ استعمال کی دوا"
+        },
+        {
+          "name": "Neem Oil",
+          "brandName": "Neem Oil (herbal)",
+          "note": "Natural alternative - apply overnight",
+          "note_ur": "قدرتی متبادل — رات بھر لگائیں"
+        }
+      ],
+      "homeCare": [
+        "Use fine-toothed lice comb (nit comb) daily",
+        "Wash all bedding, clothes in very hot water",
+        "Soak combs and brushes in hot water",
+        "Check all family members for lice"
+      ],
+      "homeCare_ur": [
+        "روزانہ باریک دانتوں والی جوؤں کی کنگھی استعمال کریں",
+        "تمام بستر اور کپڑے بہت گرم پانی میں دھوئیں",
+        "کنگھے اور برش گرم پانی میں بھگوئیں",
+        "گھر کے تمام افراد کا جوؤں کے لیے معائنہ کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "See a doctor if over-the-counter treatment fails after 2 attempts or if scalp infection develops from scratching",
+      "warning_ur": "اگر ۲ بار علاج کے بعد بھی کام نہ آئے یا کھجانے سے کھوپڑی میں انفیکشن ہو جائے تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Scalp Ringworm (Daad)",
+      "common_ur": "سر کا داد",
+      "medical": "Tinea Capitis",
+      "medical_ur": "ٹینیا کیپیٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Round scaly patches on scalp",
+      "Hair loss in affected areas",
+      "Itchy scalp with redness",
+      "Black dots where hair broke off",
+      "Spreads easily in humid monsoon weather"
+    ],
+    "symptoms_ur": [
+      "کھوپڑی پر گول چھلکے دار دھبے",
+      "متاثرہ جگہوں پر بال گرنا",
+      "سرخی کے ساتھ خارش دار کھوپڑی",
+      "جہاں بال ٹوٹے وہاں کالے نقطے",
+      "مون سون کی نمی میں آسانی سے پھیلتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Griseofulvin",
+          "brandName": "Grisovin, Fulvicin",
+          "note": "Oral antifungal - must take for 6-8 weeks",
+          "note_ur": "زبانی فنگس مخالف دوا — ۶ سے ۸ ہفتے لازمی لینی ہے"
+        },
+        {
+          "name": "Terbinafine",
+          "brandName": "Lamisil, Terbinex",
+          "note": "Alternative oral antifungal tablet",
+          "note_ur": "متبادل زبانی فنگس مخالف گولی"
+        },
+        {
+          "name": "Ketoconazole Shampoo",
+          "brandName": "Nizoral, Scalpe",
+          "note": "Use alongside oral medication to reduce spread",
+          "note_ur": "زبانی دوا کے ساتھ پھیلاؤ روکنے کے لیے استعمال کریں"
+        }
+      ],
+      "homeCare": [
+        "Do not share combs, towels or caps",
+        "Wash hair with antifungal shampoo daily",
+        "Keep scalp clean and dry",
+        "Wash bedding and towels in hot water"
+      ],
+      "homeCare_ur": [
+        "کنگھے، تولیے یا ٹوپیاں بانٹنے سے پرہیز کریں",
+        "روزانہ فنگس مخالف شیمپو سے بال دھوئیں",
+        "کھوپڑی صاف اور خشک رکھیں",
+        "بستر اور تولیے گرم پانی میں دھوئیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Doctor visit required for prescription oral medication. Topical creams alone don't work for scalp ringworm. Treatment takes 6-8 weeks",
+      "warning_ur": "نسخے کی زبانی دوا کے لیے ڈاکٹر سے ملنا ضروری ہے۔ صرف کریم لگانے سے کام نہیں چلتا۔ علاج ۶ سے ۸ ہفتے کا ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Stroke (Falij / Brain Attack)",
+      "common_ur": "فالج / برین اٹیک",
+      "medical": "Cerebrovascular Accident (CVA)",
+      "medical_ur": "سیریبروویسکیولر حادثہ (فالج)"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Sudden severe headache",
+      "One side of face drooping",
+      "Arm or leg weakness on one side",
+      "Slurred or confused speech",
+      "Loss of balance or vision"
+    ],
+    "symptoms_ur": [
+      "اچانک شدید سردرد",
+      "چہرے کا ایک طرف لٹک جانا",
+      "ایک طرف بازو یا ٹانگ میں کمزوری",
+      "بولنے میں دشواری یا الجھی ہوئی بات",
+      "توازن یا نظر کا کھو جانا"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin, Aspirin",
+          "note": "Given immediately for blood clot prevention",
+          "note_ur": "خون کے لوتھڑے روکنے کے لیے فوری دی جاتی ہے"
+        },
+        {
+          "name": "Atorvastatin",
+          "brandName": "Lipitor, Atorva",
+          "note": "Cholesterol medication to prevent future strokes",
+          "note_ur": "مستقبل کے فالج روکنے کے لیے کولیسٹرول دوا"
+        },
+        {
+          "name": "Clopidogrel",
+          "brandName": "Plavix, Clopilet",
+          "note": "Blood thinner to prevent clots",
+          "note_ur": "خون کے لوتھڑے روکنے کی دوا"
+        }
+      ],
+      "homeCare": [
+        "Call 1122 (Rescue) or ambulance IMMEDIATELY",
+        "Note exact time symptoms started",
+        "Do NOT give food, water or medicines by mouth",
+        "Keep person calm and lying down"
+      ],
+      "homeCare_ur": [
+        "فوری 1122 یا ایمبولینس کو کال کریں",
+        "علامات شروع ہونے کا عین وقت نوٹ کریں",
+        "منہ سے کھانا، پانی یا دوا بالکل نہ دیں",
+        "مریض کو پرسکون اور لیٹا کر رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "LIFE-THREATENING EMERGENCY - Every minute counts! Rush to nearest hospital with CT scan. Golden hour is within 4.5 hours for clot-busting treatment",
+      "warning_ur": "جان لیوا ایمرجنسی — ہر منٹ قیمتی ہے! CT اسکین والے قریبی ہسپتال فوری جائیں۔ خون پتلا کرنے کے علاج کے لیے ساڑھے ۴ گھنٹے کا گولڈن وقت ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Cluster Headache (Aankhon ka Shadeed Dard)",
+      "common_ur": "کلسٹر سردرد (آنکھوں کا شدید درد)",
+      "medical": "Cluster Headache Syndrome",
+      "medical_ur": "کلسٹر سردرد سنڈروم"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Extremely severe pain around one eye",
+      "Watery and red eye on painful side",
+      "Runny or blocked nose on same side",
+      "Restlessness during attack",
+      "Attacks occur at same time daily, often at night"
+    ],
+    "symptoms_ur": [
+      "ایک آنکھ کے گرد انتہائی شدید درد",
+      "درد والی طرف آنکھ سے پانی اور سرخی",
+      "اسی طرف ناک بہنا یا بند ہونا",
+      "دورے کے دوران بے چینی",
+      "دورے روزانہ ایک ہی وقت آتے ہیں، اکثر رات کو"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Sumatriptan Injection",
+          "brandName": "Imigran, Sumatab",
+          "note": "Fast-acting injection to stop attack within 15 minutes",
+          "note_ur": "۱۵ منٹ میں دورہ روکنے والا تیز اثر انجیکشن"
+        },
+        {
+          "name": "Oxygen Therapy",
+          "brandName": "Medical Oxygen",
+          "note": "Breathing pure oxygen for 15-20 minutes stops attack",
+          "note_ur": "۱۵ سے ۲۰ منٹ خالص آکسیجن لینے سے دورہ رک جاتا ہے"
+        },
+        {
+          "name": "Verapamil",
+          "brandName": "Isoptin, Veramil",
+          "note": "Daily preventive medicine to reduce frequency",
+          "note_ur": "تعداد کم کرنے کے لیے روزانہ احتیاطی دوا"
+        }
+      ],
+      "homeCare": [
+        "Keep oxygen cylinder at home if prescribed",
+        "Maintain regular sleep schedule",
+        "Avoid alcohol during cluster period",
+        "Keep headache diary with timings"
+      ],
+      "homeCare_ur": [
+        "تجویز ہو تو گھر میں آکسیجن سلنڈر رکھیں",
+        "سونے کا باقاعدہ وقت مقرر رکھیں",
+        "کلسٹر کے دور میں شراب سے پرہیز کریں",
+        "اوقات سمیت سردرد کی ڈائری رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires neurologist consultation. Cluster headaches need specialized treatment. Regular painkillers don't work",
+      "warning_ur": "نیورولوجسٹ سے مشورہ ضروری ہے۔ کلسٹر سردرد کے لیے خصوصی علاج چاہیے۔ عام درد کی دوائیں کام نہیں کرتیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Tension Neck Pain (Gardan ka Dard)",
+      "common_ur": "گردن کا درد (سروائیکوجینک سردرد)",
+      "medical": "Cervicogenic Headache",
+      "medical_ur": "سروائیکوجینک سردرد"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain starting from neck going to head",
+      "One-sided headache",
+      "Neck stiffness and limited movement",
+      "Pain worsens with poor sitting posture",
+      "Common in people working on computers or mobile phones"
+    ],
+    "symptoms_ur": [
+      "گردن سے شروع ہو کر سر تک جانے والا درد",
+      "ایک طرف سردرد",
+      "گردن میں اکڑاہٹ اور محدود حرکت",
+      "غلط بیٹھنے کی پوزیشن سے درد بڑھتا ہے",
+      "کمپیوٹر یا موبائل پر کام کرنے والوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces neck inflammation and pain",
+          "note_ur": "گردن کی سوزش اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Muscle Relaxant",
+          "brandName": "Myoril, Norflex",
+          "note": "Relieves neck muscle spasms (prescription needed)",
+          "note_ur": "گردن کی مسل کی اینٹھن کم کرتا ہے (نسخہ ضروری)"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel, Dicloran",
+          "note": "Apply on neck for local pain relief",
+          "note_ur": "گردن پر لگائیں مقامی درد کم کرنے کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Apply warm mustard oil massage on neck",
+        "Do gentle neck stretches and rotations",
+        "Improve sitting posture while using phone/computer",
+        "Use proper pillow height for sleeping"
+      ],
+      "homeCare_ur": [
+        "گرم سرسوں کے تیل سے گردن کی مالش کریں",
+        "گردن کی آہستہ اسٹریچنگ اور گھمانا کریں",
+        "موبائل یا کمپیوٹر استعمال کرتے وقت بیٹھنے کی پوزیشن درست کریں",
+        "سونے کے لیے مناسب اونچائی کا تکیہ استعمال کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if neck pain is severe, radiates to arms with numbness, or doesn't improve in 1-2 weeks. May need physiotherapy",
+      "warning_ur": "اگر گردن کا درد شدید ہو، بازوؤں میں سنسناہٹ کے ساتھ پھیلے یا ۱ سے ۲ ہفتوں میں بہتر نہ ہو تو ڈاکٹر سے ملیں۔ فزیوتھراپی کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Brain Tumor (Dimagh ka Rasoli)",
+      "common_ur": "دماغ کی رسولی",
+      "medical": "Intracranial Neoplasm",
+      "medical_ur": "انٹراکرینیل نیوپلازم"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Persistent worsening headaches",
+      "Vomiting especially in morning",
+      "Seizures or fits",
+      "Vision or hearing problems",
+      "Personality or behavior changes"
+    ],
+    "symptoms_ur": [
+      "مسلسل بڑھتے ہوئے سردرد",
+      "خاص طور پر صبح قے",
+      "دورے یا مرگی",
+      "نظر یا سماعت کی دشواریاں",
+      "شخصیت یا رویے میں تبدیلی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Dexamethasone",
+          "brandName": "Decadron, Dexona",
+          "note": "Reduces brain swelling and pressure",
+          "note_ur": "دماغ کی سوجن اور دباؤ کم کرتا ہے"
+        },
+        {
+          "name": "Levetiracetam",
+          "brandName": "Keppra, Levera",
+          "note": "Prevents and controls seizures",
+          "note_ur": "دوروں کو روکتا اور کنٹرول کرتا ہے"
+        },
+        {
+          "name": "Temozolomide",
+          "brandName": "Temodar",
+          "note": "Chemotherapy for certain brain tumors",
+          "note_ur": "بعض دماغی رسولیوں کے لیے کیموتھراپی"
+        }
+      ],
+      "homeCare": [
+        "Complete rest as advised by doctor",
+        "Take all medications on time",
+        "Attend all follow-up appointments",
+        "Family support and counseling important"
+      ],
+      "homeCare_ur": [
+        "ڈاکٹر کی ہدایت کے مطابق مکمل آرام",
+        "تمام دوائیں وقت پر لیں",
+        "تمام فالو اپ معائنوں میں حاضر ہوں",
+        "خاندانی سہارا اور مشاورت ضروری ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs immediate MRI/CT scan and specialist. Go to major hospital with neurosurgery (PIMS, SKMCH, AKU, Jinnah Hospital)",
+      "warning_ur": "فوری — MRI/CT اسکین اور ماہر کی فوری ضرورت ہے۔ نیوروسرجری والے بڑے ہسپتال جائیں (PIMS، SKMCH، AKU، جناح ہسپتال)"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Malaria Headache (Malaria ka Bukhar)",
+      "common_ur": "ملیریا کا بخار",
+      "medical": "Plasmodium Infection",
+      "medical_ur": "پلازموڈیم انفیکشن (ملیریا)"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe headache with high fever",
+      "Fever with chills and sweating (comes in cycles)",
+      "Body aches and fatigue",
+      "Nausea and vomiting",
+      "Common in rural areas and during/after monsoon"
+    ],
+    "symptoms_ur": [
+      "تیز بخار کے ساتھ شدید سردرد",
+      "کپکپی اور پسینے کے ساتھ بخار (چکروں میں آتا ہے)",
+      "جسم کا درد اور تھکاوٹ",
+      "متلی اور قے",
+      "دیہی علاقوں اور مون سون کے دوران یا بعد میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Chloroquine",
+          "brandName": "Resochin, Aralen",
+          "note": "For P. vivax malaria (common in Pakistan)",
+          "note_ur": "P. vivax ملیریا کے لیے (پاکستان میں عام)"
+        },
+        {
+          "name": "Artemether-Lumefantrine",
+          "brandName": "Coartem, Falcilon",
+          "note": "For P. falciparum (severe malaria)",
+          "note_ur": "P. falciparum (شدید ملیریا) کے لیے"
+        },
+        {
+          "name": "Primaquine",
+          "brandName": "Primaquine",
+          "note": "Prevents relapse of P. vivax malaria",
+          "note_ur": "P. vivax ملیریا کے دوبارہ ہونے سے بچاتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Complete bed rest during treatment",
+        "Drink plenty of fluids",
+        "Use mosquito nets while sleeping",
+        "Complete full course of medicine even if feeling better"
+      ],
+      "homeCare_ur": [
+        "علاج کے دوران مکمل آرام",
+        "خوب پانی پیئیں",
+        "سوتے وقت مچھردانی استعمال کریں",
+        "بہتر محسوس ہو تو بھی پوری دوا مکمل کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Get blood test (MP/MPS) immediately if malaria suspected. Start treatment within 24 hours. Severe malaria needs hospital admission",
+      "warning_ur": "ملیریا کا شک ہو تو فوری خون کا ٹیسٹ (MP/MPS) کروائیں۔ ۲۴ گھنٹے کے اندر علاج شروع کریں۔ شدید ملیریا میں ہسپتال داخلہ ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "TMJ Pain (Jabde ka Dard)",
+      "common_ur": "جبڑے کا درد (TMJ)",
+      "medical": "Temporomandibular Joint Disorder",
+      "medical_ur": "ٹیمپورومینڈیبولر جوائنٹ خرابی"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain in jaw joint near ear",
+      "Clicking sound when opening mouth",
+      "Difficulty chewing or yawning",
+      "Headache and earache",
+      "Jaw locks or gets stuck"
+    ],
+    "symptoms_ur": [
+      "کان کے قریب جبڑے کے جوڑ میں درد",
+      "منہ کھولنے پر کڑکنے کی آواز",
+      "چبانے یا جمائی لینے میں دشواری",
+      "سردرد اور کان کا درد",
+      "جبڑا بند ہو جانا یا پھنس جانا"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces jaw joint inflammation",
+          "note_ur": "جبڑے کے جوڑ کی سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Muscle Relaxant",
+          "brandName": "Myoril, Norflex",
+          "note": "Relaxes jaw muscles",
+          "note_ur": "جبڑے کی مسلوں کو آرام دیتا ہے"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel",
+          "note": "Apply on jaw area for pain relief",
+          "note_ur": "جبڑے کی جگہ پر درد کم کرنے کے لیے لگائیں"
+        }
+      ],
+      "homeCare": [
+        "Eat soft foods (daal, khichdi, yogurt)",
+        "Apply warm compress on jaw",
+        "Avoid chewing gum and hard foods",
+        "Do gentle jaw exercises as advised"
+      ],
+      "homeCare_ur": [
+        "نرم کھانے کھائیں (دال، کھچڑی، دہی)",
+        "جبڑے پر گرم سینک لگائیں",
+        "چیونگم اور سخت کھانے سے پرہیز کریں",
+        "ہدایت کے مطابق آہستہ جبڑے کی مشقیں کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See dentist or oral surgeon if pain persists. May need mouth guard (night guard) or physiotherapy",
+      "warning_ur": "درد رہے تو دانتوں کے ڈاکٹر یا اورل سرجن سے ملیں۔ رات کے لیے ماؤتھ گارڈ یا فزیوتھراپی کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Bell's Palsy (Moonh ka Laqwa)",
+      "common_ur": "بیلز پالسی (منہ کا لقوہ)",
+      "medical": "Facial Nerve Paralysis",
+      "medical_ur": "چہرے کے اعصاب کا فالج"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sudden weakness on one side of face",
+      "Cannot close eye on affected side",
+      "Drooping of mouth corner",
+      "Drooling and difficulty eating",
+      "Loss of taste on front of tongue"
+    ],
+    "symptoms_ur": [
+      "اچانک چہرے کے ایک طرف کمزوری",
+      "متاثرہ طرف آنکھ بند نہیں کر پاتے",
+      "منہ کا کونا لٹک جانا",
+      "لعاب گرنا اور کھانے میں دشواری",
+      "زبان کے اگلے حصے پر ذائقے کا ختم ہونا"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Prednisolone",
+          "brandName": "Deltacortril, Wysolone",
+          "note": "Steroid to reduce nerve inflammation (start within 72 hours)",
+          "note_ur": "اعصاب کی سوزش کم کرنے کا سٹیرائیڈ (۷۲ گھنٹے کے اندر شروع کریں)"
+        },
+        {
+          "name": "Acyclovir",
+          "brandName": "Zovirax, Acivir",
+          "note": "Antiviral if viral cause suspected",
+          "note_ur": "وائرس کی وجہ شک ہو تو وائرس مخالف دوا"
+        },
+        {
+          "name": "Artificial Tears",
+          "brandName": "Refresh Tears, Systane",
+          "note": "Protects eye from drying (use every 2 hours)",
+          "note_ur": "آنکھ کو خشک ہونے سے بچاتا ہے (ہر ۲ گھنٹے استعمال کریں)"
+        }
+      ],
+      "homeCare": [
+        "Wear eye patch at night to protect eye",
+        "Tape eye closed if needed",
+        "Do facial exercises - smile, blow, whistle practice",
+        "Massage face gently with oil"
+      ],
+      "homeCare_ur": [
+        "آنکھ بچانے کے لیے رات کو آئی پیچ لگائیں",
+        "ضرورت ہو تو ٹیپ سے آنکھ بند کریں",
+        "چہرے کی مشقیں کریں — مسکرانا، پھونکنا، سیٹی بجانا",
+        "تیل سے چہرے کی آہستہ مالش کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor within 72 hours of symptoms starting. Early treatment (steroids) improves recovery. Most people recover fully in 3-6 months",
+      "warning_ur": "علامات شروع ہونے کے ۷۲ گھنٹے کے اندر ڈاکٹر سے ملیں۔ جلدی علاج (سٹیرائیڈ) صحتیابی بہتر کرتا ہے۔ زیادہ تر لوگ ۳ سے ۶ ماہ میں مکمل صحتیاب ہو جاتے ہیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Scalp Psoriasis (Seesri par Chhilke)",
+      "common_ur": "سر کی کھوپڑی کا چنبل",
+      "medical": "Scalp Psoriasis",
+      "medical_ur": "اسکیلپ سوریاسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Thick red patches on scalp",
+      "Silvery-white scales",
+      "Dry itchy scalp",
+      "Temporary hair loss in patches",
+      "Worsens in winter and dry weather"
+    ],
+    "symptoms_ur": [
+      "کھوپڑی پر موٹے سرخ دھبے",
+      "چاندی سفید چھلکے",
+      "خشک خارش دار کھوپڑی",
+      "دھبوں میں عارضی بال گرنا",
+      "سردیوں اور خشک موسم میں بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Coal Tar Shampoo",
+          "brandName": "T-Gel, Sebitar",
+          "note": "Reduces scaling and inflammation",
+          "note_ur": "چھلکے اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Salicylic Acid Lotion",
+          "brandName": "Keralyt Scalp",
+          "note": "Removes scales from scalp",
+          "note_ur": "کھوپڑی سے چھلکے اتارتا ہے"
+        },
+        {
+          "name": "Betamethasone Scalp Lotion",
+          "brandName": "Betnovate Scalp, Diprosone",
+          "note": "Steroid lotion to reduce inflammation",
+          "note_ur": "سوزش کم کرنے کا سٹیرائیڈ لوشن"
+        }
+      ],
+      "homeCare": [
+        "Apply coconut or olive oil overnight",
+        "Use gentle, fragrance-free shampoo",
+        "Don't scratch scalp even if itchy",
+        "Get some sunlight (morning sun is best)"
+      ],
+      "homeCare_ur": [
+        "رات کو ناریل یا زیتون کا تیل لگائیں",
+        "ہلکا، خوشبو سے پاک شیمپو استعمال کریں",
+        "خارش ہو تو بھی کھوپڑی نہ کھجائیں",
+        "تھوڑی دھوپ لیں (صبح کی دھوپ بہترین ہے)"
+      ],
+      "seeDoctor": true,
+      "warning": "See dermatologist if over-the-counter treatments don't help in 2-3 weeks or if condition spreads",
+      "warning_ur": "اگر ۲ سے ۳ ہفتوں میں دوائیں کام نہ کریں یا بیماری پھیلے تو جلد کے ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Trigeminal Neuralgia (Chehre ka Bijli Jaisa Dard)",
+      "common_ur": "چہرے کا بجلی جیسا درد (ٹرائجیمنل نیورالجیا)",
+      "medical": "Tic Douloureux",
+      "medical_ur": "ٹرائجیمنل نیورالجیا"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Sudden severe facial pain like electric shock",
+      "Pain triggered by touching face, eating, talking",
+      "Brief episodes lasting seconds to minutes",
+      "Pain on one side of face",
+      "Multiple attacks throughout the day"
+    ],
+    "symptoms_ur": [
+      "بجلی کے جھٹکے جیسا اچانک شدید چہرے کا درد",
+      "چہرہ چھونے، کھانے یا بات کرنے سے درد شروع ہوتا ہے",
+      "سیکنڈوں سے منٹوں کے مختصر دورے",
+      "چہرے کے ایک طرف درد",
+      "دن میں کئی دفعہ دورے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Carbamazepine",
+          "brandName": "Tegretol, Mazetol",
+          "note": "First-line medicine for nerve pain - very effective",
+          "note_ur": "اعصاب کے درد کی پہلی دوا — بہت مؤثر"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Alternative nerve pain medication",
+          "note_ur": "متبادل اعصاب کے درد کی دوا"
+        },
+        {
+          "name": "Baclofen",
+          "brandName": "Lioresal",
+          "note": "Muscle relaxant that helps reduce nerve pain",
+          "note_ur": "مسل آرام دہ دوا جو اعصاب کا درد کم کرتی ہے"
+        }
+      ],
+      "homeCare": [
+        "Eat soft foods at room temperature",
+        "Avoid cold air or wind on face",
+        "Gently wash face with lukewarm water",
+        "Identify and avoid personal triggers"
+      ],
+      "homeCare_ur": [
+        "کمرے کے درجہ حرارت پر نرم کھانا کھائیں",
+        "چہرے پر ٹھنڈی ہوا یا ہوا سے بچیں",
+        "چہرہ آہستہ نیم گرم پانی سے دھوئیں",
+        "ذاتی محرکات پہچانیں اور بچیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires neurologist consultation. May need MRI scan. Some cases need surgery if medicines don't work",
+      "warning_ur": "نیورولوجسٹ سے مشورہ ضروری ہے۔ MRI اسکین کی ضرورت ہو سکتی ہے۔ کچھ حالات میں دوا کام نہ کرے تو آپریشن ضروری ہوتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Alopecia (Ganjapan / Baal Girna)",
+      "common_ur": "گنجاپن / بال گرنا (الوپیشیا)",
+      "medical": "Alopecia Areata",
+      "medical_ur": "الوپیشیا اریاٹا"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sudden hair loss in round patches",
+      "Smooth bald spots without redness",
+      "Hair loss may include eyebrows or beard",
+      "Nails may have small pits",
+      "Can be triggered by stress"
+    ],
+    "symptoms_ur": [
+      "گول دھبوں میں اچانک بال گرنا",
+      "سرخی کے بغیر ہموار گنجے دھبے",
+      "ابرو یا داڑھی کے بال بھی گر سکتے ہیں",
+      "ناخنوں پر چھوٹے گڑھے ہو سکتے ہیں",
+      "ذہنی تناؤ سے شروع ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Corticosteroid Injections",
+          "brandName": "Kenacort, Triamcinolone",
+          "note": "Injected into bald patches by doctor monthly",
+          "note_ur": "ڈاکٹر ماہانہ گنجے دھبوں میں انجیکشن لگاتا ہے"
+        },
+        {
+          "name": "Minoxidil Solution",
+          "brandName": "Regaine, Mintop",
+          "note": "Apply twice daily to promote hair regrowth",
+          "note_ur": "بالوں کی نشوونما کے لیے دن میں دو بار لگائیں"
+        },
+        {
+          "name": "Biotin",
+          "brandName": "Biotin tablets",
+          "note": "Vitamin supplement to support hair growth",
+          "note_ur": "بالوں کی نشوونما کے لیے وٹامن سپلیمنٹ"
+        }
+      ],
+      "homeCare": [
+        "Protect scalp from sun with cap or dupatta",
+        "Eat protein-rich diet (eggs, meat, daal, nuts)",
+        "Reduce stress through exercise or meditation",
+        "Be patient - hair may regrow in 6-12 months"
+      ],
+      "homeCare_ur": [
+        "ٹوپی یا دوپٹے سے کھوپڑی کو دھوپ سے بچائیں",
+        "پروٹین والی خوراک کھائیں (انڈے، گوشت، دال، مغزیات)",
+        "ورزش یا مراقبے سے ذہنی تناؤ کم کریں",
+        "صبر کریں — ۶ سے ۱۲ ماہ میں بال واپس آ سکتے ہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See dermatologist for proper diagnosis. Hair often regrows spontaneously but treatment speeds recovery",
+      "warning_ur": "مناسب تشخیص کے لیے جلد کے ڈاکٹر سے ملیں۔ بال اکثر خود بخود واپس آتے ہیں لیکن علاج صحتیابی تیز کرتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Occipital Neuralgia (Peechay ka Dard)",
+      "common_ur": "پیچھے کا درد (اوکسیپیٹل نیورالجیا)",
+      "medical": "Occipital Nerve Pain",
+      "medical_ur": "اوکسیپیٹل اعصاب کا درد"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sharp shooting pain at back of head",
+      "Pain radiates from neck to scalp",
+      "Pain behind one or both eyes",
+      "Scalp sensitive to touch",
+      "Pain worsens with neck movement"
+    ],
+    "symptoms_ur": [
+      "سر کے پچھلے حصے میں تیز چبھنے والا درد",
+      "گردن سے کھوپڑی تک درد پھیلتا ہے",
+      "ایک یا دونوں آنکھوں کے پیچھے درد",
+      "چھونے سے کھوپڑی میں درد",
+      "گردن ہلانے سے درد بڑھتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Nerve pain medication",
+          "note_ur": "اعصاب کے درد کی دوا"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "Relieves muscle tension around nerves",
+          "note_ur": "اعصاب کے گرد مسل کا تناؤ کم کرتا ہے"
+        },
+        {
+          "name": "Amitriptyline",
+          "brandName": "Tryptomer, Amitone",
+          "note": "Prevents chronic nerve pain (low dose at night)",
+          "note_ur": "دائمی اعصاب کے درد سے بچاتا ہے (رات کو کم خوراک)"
+        }
+      ],
+      "homeCare": [
+        "Apply heat pack on neck and back of head",
+        "Gentle neck stretches and rotations",
+        "Improve posture when sitting and sleeping",
+        "Massage neck muscles with warm oil"
+      ],
+      "homeCare_ur": [
+        "گردن اور سر کے پچھلے حصے پر گرم سینک لگائیں",
+        "گردن کی آہستہ اسٹریچنگ اور گھمانا کریں",
+        "بیٹھنے اور سونے کی پوزیشن بہتر کریں",
+        "گرم تیل سے گردن کی مالش کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if pain is severe or frequent. May need nerve block injections or physiotherapy",
+      "warning_ur": "درد شدید یا بار بار ہو تو ڈاکٹر سے ملیں۔ نرو بلاک انجیکشن یا فزیوتھراپی کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Sebaceous Cyst (Seesri par Gilthi)",
+      "common_ur": "سر کی جلد پر گلٹی (سیباشس سسٹ)",
+      "medical": "Epidermoid Cyst",
+      "medical_ur": "ایپیڈرمائیڈ سسٹ"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Round painless lump under scalp skin",
+      "Moves slightly when pressed",
+      "Can become red, swollen and painful if infected",
+      "May have small opening in center",
+      "Grows slowly over time"
+    ],
+    "symptoms_ur": [
+      "کھوپڑی کی جلد کے نیچے گول بے درد گلٹی",
+      "دبانے سے تھوڑا ہلتا ہے",
+      "انفیکشن ہو تو سرخ، سوجا اور دردناک ہو سکتا ہے",
+      "درمیان میں چھوٹا سوراخ ہو سکتا ہے",
+      "وقت کے ساتھ آہستہ آہستہ بڑھتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and swelling if inflamed",
+          "note_ur": "سوجن کی صورت میں درد اور سوجن کم کرتا ہے"
+        },
+        {
+          "name": "Cephalexin",
+          "brandName": "Keflex, Ceporex",
+          "note": "Antibiotic if cyst becomes infected",
+          "note_ur": "سسٹ میں انفیکشن ہو تو اینٹی بائیوٹک"
+        },
+        {
+          "name": "Warm Compress",
+          "brandName": "Not medicine - use hot water cloth",
+          "note": "Helps cyst drain naturally",
+          "note_ur": "سسٹ کو قدرتی طور پر نکلنے میں مدد دیتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Apply warm cloth 3-4 times daily for 15 minutes",
+        "Keep area clean with antiseptic",
+        "Do NOT squeeze or try to pop the cyst",
+        "Cover with clean bandage if draining"
+      ],
+      "homeCare_ur": [
+        "روزانہ ۳ سے ۴ بار ۱۵ منٹ گرم کپڑا لگائیں",
+        "جگہ کو اینٹی سیپٹک سے صاف رکھیں",
+        "سسٹ کو دبائیں یا پھوڑنے کی کوشش بالکل نہ کریں",
+        "بہہ رہا ہو تو صاف پٹی سے ڈھانپیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if cyst is painful, infected, growing fast, or if you want surgical removal. Minor surgery needed for permanent cure",
+      "warning_ur": "اگر سسٹ دردناک، انفیکشن والا یا تیزی سے بڑھ رہا ہو یا نکلوانا ہو تو ڈاکٹر سے ملیں۔ مستقل علاج کے لیے چھوٹا آپریشن ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Hydrocephalus (Dimagh mein Paani)",
+      "common_ur": "دماغ میں پانی (ہائیڈروسیفالس)",
+      "medical": "Water on the Brain",
+      "medical_ur": "ہائیڈروسیفالس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe persistent headache",
+      "Nausea and vomiting",
+      "Blurred or double vision",
+      "Difficulty walking and balance problems",
+      "Memory and thinking problems"
+    ],
+    "symptoms_ur": [
+      "شدید مسلسل سردرد",
+      "متلی اور قے",
+      "دھندلی یا دوہری نظر",
+      "چلنے میں دشواری اور توازن کی خرابی",
+      "یادداشت اور سوچنے میں دشواری"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Acetazolamide",
+          "brandName": "Diamox, Acetazolamide",
+          "note": "Reduces fluid production temporarily",
+          "note_ur": "عارضی طور پر دماغی پانی کی پیداوار کم کرتا ہے"
+        },
+        {
+          "name": "Furosemide",
+          "brandName": "Lasix, Frusenex",
+          "note": "Diuretic to manage fluid buildup",
+          "note_ur": "پانی جمع ہونے کے انتظام کے لیے پیشاب آور"
+        },
+        {
+          "name": "Antibiotics",
+          "brandName": "Various",
+          "note": "Prevent infection if shunt surgery done",
+          "note_ur": "شنٹ آپریشن ہو تو انفیکشن روکنے کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Follow neurosurgeon's instructions strictly",
+        "Watch for signs of shunt problems if surgery done",
+        "Regular medical follow-ups essential",
+        "Report any new symptoms immediately"
+      ],
+      "homeCare_ur": [
+        "نیوروسرجن کی ہدایات سختی سے مانیں",
+        "آپریشن ہو تو شنٹ کی خرابی کی علامات دیکھیں",
+        "باقاعدہ طبی فالو اپ لازمی ہے",
+        "کوئی بھی نئی علامت فوری بتائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "SERIOUS - Needs neurosurgeon evaluation and likely surgery (VP shunt). Go to major hospital with neurosurgery (PIMS, AKU, SKMCH, Jinnah Hospital)",
+      "warning_ur": "سنگین — نیوروسرجن کا معائنہ اور ممکنہ آپریشن (VP شنٹ) ضروری ہے۔ نیوروسرجری والے بڑے ہسپتال جائیں (PIMS، AKU، SKMCH، جناح ہسپتال)"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Exertional Headache (Mehnat ka Dard)",
+      "common_ur": "محنت کا سردرد",
+      "medical": "Primary Exercise Headache",
+      "medical_ur": "پرائمری ایکسرسائز سردرد"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Headache during or after physical work/exercise",
+      "Throbbing pain on both sides",
+      "Occurs especially in hot weather",
+      "Lasts few minutes to few hours",
+      "More common in summer months in Pakistan"
+    ],
+    "symptoms_ur": [
+      "جسمانی کام یا ورزش کے دوران یا بعد سردرد",
+      "دونوں طرف دھڑکتا ہوا درد",
+      "خاص طور پر گرم موسم میں ہوتا ہے",
+      "چند منٹوں سے چند گھنٹوں تک رہتا ہے",
+      "پاکستان میں گرمی کے مہینوں میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Indomethacin",
+          "brandName": "Indocap, Indocin",
+          "note": "Take 30 minutes before exercise to prevent",
+          "note_ur": "روکنے کے لیے ورزش سے ۳۰ منٹ پہلے لیں"
+        },
+        {
+          "name": "Propranolol",
+          "brandName": "Inderal, Ciplar",
+          "note": "Daily prevention if headaches are frequent",
+          "note_ur": "بار بار ہو تو روزانہ روک تھام کے لیے"
+        },
+        {
+          "name": "Naproxen",
+          "brandName": "Naprosyn, Xenobid",
+          "note": "Alternative prevention before physical activity",
+          "note_ur": "جسمانی سرگرمی سے پہلے متبادل روک تھام"
+        }
+      ],
+      "homeCare": [
+        "Warm up properly before exercise or heavy work",
+        "Stay well hydrated - drink water before, during and after",
+        "Avoid working in peak sun hours (12-4 PM)",
+        "Gradually increase exercise intensity"
+      ],
+      "homeCare_ur": [
+        "ورزش یا بھاری کام سے پہلے وارم اپ کریں",
+        "پانی کافی پیئیں — پہلے، دوران اور بعد میں",
+        "عروج کے اوقات (۱۲ سے ۴ بجے) کام سے بچیں",
+        "ورزش کی شدت آہستہ آہستہ بڑھائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "First episode needs doctor evaluation to rule out serious problems. After that, can manage with prevention",
+      "warning_ur": "پہلے دورے میں سنگین مسائل رد کرنے کے لیے ڈاکٹر کا معائنہ ضروری ہے۔ اس کے بعد روک تھام سے قابو پایا جا سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Temporal Arteritis (Kaan ki Nas ka Dard)",
+      "common_ur": "کنپٹی کی نس کا درد (ٹیمپورل آرٹیرائٹس)",
+      "medical": "Giant Cell Arteritis",
+      "medical_ur": "جائنٹ سیل آرٹیرائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe headache on temples (sides of forehead)",
+      "Scalp painful to touch",
+      "Jaw pain when chewing food",
+      "Vision problems or blurred vision",
+      "Fatigue and fever, more common in elderly"
+    ],
+    "symptoms_ur": [
+      "کنپٹیوں پر شدید سردرد",
+      "چھونے سے کھوپڑی میں درد",
+      "کھانا چباتے وقت جبڑے میں درد",
+      "نظر کی دشواری یا دھندلا پن",
+      "تھکاوٹ اور بخار، بزرگوں میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Prednisolone",
+          "brandName": "Deltacortril, Wysolone",
+          "note": "High-dose steroid to prevent blindness - URGENT",
+          "note_ur": "اندھے پن سے بچانے کے لیے زیادہ خوراک سٹیرائیڈ — فوری"
+        },
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin",
+          "note": "Reduces risk of blood clots and vision loss",
+          "note_ur": "خون کے لوتھڑے اور نظر جانے کا خطرہ کم کرتا ہے"
+        },
+        {
+          "name": "Calcium and Vitamin D",
+          "brandName": "Caltrate, CalD",
+          "note": "Protects bones when taking steroids long-term",
+          "note_ur": "طویل مدت سٹیرائیڈ لینے میں ہڈیاں محفوظ رکھتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Take medicines exactly as prescribed",
+        "Regular blood sugar monitoring (steroids raise sugar)",
+        "Eat calcium-rich foods (milk, yogurt, cheese)",
+        "Attend all follow-up appointments"
+      ],
+      "homeCare_ur": [
+        "بالکل تجویز کردہ طریقے سے دوائیں لیں",
+        "باقاعدہ بلڈ شوگر چیک کریں (سٹیرائیڈ شوگر بڑھاتے ہیں)",
+        "کیلشیم والی غذائیں کھائیں (دودھ، دہی، پنیر)",
+        "تمام فالو اپ معائنوں میں حاضر ہوں"
+      ],
+      "seeDoctor": true,
+      "warning": "EMERGENCY - Can cause permanent blindness if not treated immediately. Go to hospital urgently, especially if over 50 years old",
+      "warning_ur": "ایمرجنسی — فوری علاج نہ ہو تو مستقل اندھا پن ہو سکتا ہے۔ فوری ہسپتال جائیں، خاص طور پر ۵۰ سال سے زیادہ عمر ہو تو"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Post-Concussion Syndrome (Chot ke Baad ka Dard)",
+      "common_ur": "چوٹ کے بعد کا سردرد (پوسٹ کنکشن سنڈروم)",
+      "medical": "Persistent Post-Concussive Symptoms",
+      "medical_ur": "مستقل پوسٹ کنکشن علامات"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Headaches continuing weeks after head injury",
+      "Dizziness and imbalance",
+      "Memory and concentration problems",
+      "Irritability and mood changes",
+      "Difficulty sleeping"
+    ],
+    "symptoms_ur": [
+      "سر کی چوٹ کے بعد ہفتوں تک سردرد",
+      "چکر اور توازن کی خرابی",
+      "یادداشت اور توجہ کی دشواریاں",
+      "چڑچڑاپن اور موڈ کی تبدیلی",
+      "سونے میں دشواری"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Amitriptyline",
+          "brandName": "Tryptomer, Amitone",
+          "note": "Helps with headaches and sleep - low dose at night",
+          "note_ur": "سردرد اور نیند میں مدد — رات کو کم خوراک"
+        },
+        {
+          "name": "Propranolol",
+          "brandName": "Inderal, Ciplar",
+          "note": "Prevents post-concussion headaches",
+          "note_ur": "چوٹ کے بعد سردرد روکتا ہے"
+        },
+        {
+          "name": "Melatonin",
+          "brandName": "Melatonin tablets",
+          "note": "Improves sleep pattern",
+          "note_ur": "نیند کا نظام بہتر کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Gradually increase daily activities - don't rush",
+        "Take frequent breaks from mental work",
+        "Regular sleep schedule - same time daily",
+        "Light exercise like walking when tolerated"
+      ],
+      "homeCare_ur": [
+        "روزمرہ سرگرمیاں آہستہ آہستہ بڑھائیں — جلدی نہ کریں",
+        "ذہنی کام سے بار بار وقفہ لیں",
+        "سونے کا باقاعدہ وقت — روزانہ ایک ہی وقت",
+        "برداشت ہو تو چلنا جیسی ہلکی ورزش کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs ongoing medical supervision. May require physiotherapy, cognitive therapy, or rehabilitation. Recovery can take weeks to months",
+      "warning_ur": "مسلسل طبی نگرانی ضروری ہے۔ فزیوتھراپی، ذہنی علاج یا بحالی کی ضرورت ہو سکتی ہے۔ صحتیابی میں ہفتوں سے مہینے لگ سکتے ہیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Hemicrania Continua (Aik Taraf ka Lagai Dard)",
+      "common_ur": "ایک طرف کا لگاتار درد (ہیمیکرانیا کنٹینیوا)",
+      "medical": "Continuous One-Sided Headache",
+      "medical_ur": "مسلسل ایک طرف سردرد"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Continuous pain on one side of head only",
+      "Pain intensity varies but never completely goes",
+      "Eye watering and redness on painful side",
+      "Nasal congestion on affected side",
+      "Pain increases with physical activity"
+    ],
+    "symptoms_ur": [
+      "صرف سر کے ایک طرف مسلسل درد",
+      "درد کی شدت بدلتی رہتی ہے لیکن کبھی مکمل ختم نہیں ہوتا",
+      "درد والی طرف آنکھ سے پانی اور سرخی",
+      "متاثرہ طرف ناک بند ہونا",
+      "جسمانی سرگرمی سے درد بڑھتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Indomethacin",
+          "brandName": "Indocap, Indocin",
+          "note": "ONLY medicine that works - complete relief is diagnostic",
+          "note_ur": "صرف یہی دوا کام کرتی ہے — مکمل آرام تشخیص کی تصدیق کرتا ہے"
+        },
+        {
+          "name": "Omeprazole",
+          "brandName": "Omez, Losec",
+          "note": "Protects stomach from indomethacin side effects",
+          "note_ur": "Indomethacin کے ضمنی اثرات سے معدہ بچاتا ہے"
+        },
+        {
+          "name": "Topiramate",
+          "brandName": "Topamax, Topaz",
+          "note": "Alternative if indomethacin causes side effects",
+          "note_ur": "Indomethacin کے ضمنی اثرات ہوں تو متبادل"
+        }
+      ],
+      "homeCare": [
+        "Take indomethacin with food always",
+        "Keep detailed headache diary",
+        "Avoid triggers that worsen pain",
+        "Regular doctor follow-ups"
+      ],
+      "homeCare_ur": [
+        "Indomethacin ہمیشہ کھانے کے ساتھ لیں",
+        "تفصیلی سردرد کی ڈائری رکھیں",
+        "درد بڑھانے والے محرکات سے بچیں",
+        "باقاعدہ ڈاکٹر فالو اپ کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires neurologist for proper diagnosis. Complete response to indomethacin confirms diagnosis",
+      "warning_ur": "مناسب تشخیص کے لیے نیورولوجسٹ ضروری ہے۔ Indomethacin سے مکمل آرام تشخیص کی تصدیق کرتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Ice Pick Headache (Suyi Jaisa Dard)",
+      "common_ur": "سوئی جیسا سردرد",
+      "medical": "Primary Stabbing Headache",
+      "medical_ur": "پرائمری اسٹیبنگ سردرد"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Sudden stabbing pain like needle or ice pick",
+      "Pain lasts only 1-2 seconds",
+      "Can happen several times a day",
+      "No warning before it starts",
+      "Usually same spot on head"
+    ],
+    "symptoms_ur": [
+      "سوئی یا آئس پک جیسا اچانک چبھنے والا درد",
+      "درد صرف ۱ سے ۲ سیکنڈ رہتا ہے",
+      "دن میں کئی بار ہو سکتا ہے",
+      "شروع ہونے سے پہلے کوئی اشارہ نہیں",
+      "عموماً سر کی ایک ہی جگہ ہوتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Indomethacin",
+          "brandName": "Indocap, Indocin",
+          "note": "Most effective if attacks are frequent",
+          "note_ur": "دورے بار بار ہوں تو سب سے مؤثر"
+        },
+        {
+          "name": "Melatonin",
+          "brandName": "Melatonin 3mg",
+          "note": "May reduce frequency of attacks",
+          "note_ur": "دوروں کی تعداد کم کر سکتا ہے"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Alternative preventive option",
+          "note_ur": "متبادل روک تھام کا آپشن"
+        }
+      ],
+      "homeCare": [
+        "Keep diary of when attacks happen",
+        "Identify and avoid triggers",
+        "Manage stress levels",
+        "Ensure good sleep 7-8 hours"
+      ],
+      "homeCare_ur": [
+        "دورے کب آتے ہیں اس کی ڈائری رکھیں",
+        "محرکات پہچانیں اور بچیں",
+        "ذہنی تناؤ کم رکھیں",
+        "۷ سے ۸ گھنٹے نیند یقینی بنائیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if attacks become very frequent (more than 10 per day) or if accompanied by other symptoms",
+      "warning_ur": "اگر دورے بہت بار بار ہوں (دن میں ۱۰ سے زیادہ) یا دیگر علامات ساتھ ہوں تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Frontal Sinus Headache (Maathay ka Dard)",
+      "common_ur": "ماتھے کا درد (فرنٹل سائنوسائٹس)",
+      "medical": "Frontal Sinusitis",
+      "medical_ur": "فرنٹل سائنوسائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain in forehead above eyebrows",
+      "Pain worsens when bending forward or lying down",
+      "Thick yellow or green nasal discharge",
+      "Feeling of pressure in face",
+      "Worsens during monsoon and with dust exposure"
+    ],
+    "symptoms_ur": [
+      "ابرو کے اوپر ماتھے میں درد",
+      "آگے جھکنے یا لیٹنے سے درد بڑھتا ہے",
+      "گاڑھا پیلا یا سبز ناک کا بہاؤ",
+      "چہرے میں دباؤ کا احساس",
+      "مون سون اور گرد کے سامنے بڑھ جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Calpol",
+          "note": "Relieves pain and fever",
+          "note_ur": "درد اور بخار کم کرتا ہے"
+        },
+        {
+          "name": "Phenylephrine Nasal Spray",
+          "brandName": "Otrivin, Nasivion",
+          "note": "Decongestant spray - use max 3 days only",
+          "note_ur": "ناک کھولنے کا اسپرے — زیادہ سے زیادہ ۳ دن استعمال کریں"
+        },
+        {
+          "name": "Amoxicillin-Clavulanate",
+          "brandName": "Augmentin, Klavam",
+          "note": "Antibiotic for bacterial sinus infection",
+          "note_ur": "بیکٹیریل سائنس انفیکشن کی اینٹی بائیوٹک"
+        }
+      ],
+      "homeCare": [
+        "Steam inhalation (bhaar) with eucalyptus oil 2-3 times daily",
+        "Warm compress on forehead and cheeks",
+        "Nasal saline rinse or spray frequently",
+        "Drink warm fluids - soups, herbal tea"
+      ],
+      "homeCare_ur": [
+        "یوکالپٹس تیل کے ساتھ دن میں ۲ سے ۳ بار بھاپ لیں",
+        "ماتھے اور گالوں پر گرم سینک لگائیں",
+        "نمکین ناک کا رنس یا اسپرے بار بار استعمال کریں",
+        "گرم مائعات پیئیں — یخنی، جڑی بوٹیوں کی چائے"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if symptoms last more than 10 days, high fever, severe pain, or swelling around eyes. May need antibiotics or CT scan",
+      "warning_ur": "اگر علامات ۱۰ دن سے زیادہ رہیں، تیز بخار، شدید درد یا آنکھوں کے گرد سوجن ہو تو ڈاکٹر سے ملیں۔ اینٹی بائیوٹک یا CT اسکین کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Head",
+    "disease": {
+      "common": "Brain Freeze (Thandi Cheez ka Dard)",
+      "common_ur": "ٹھنڈی چیز کا سردرد (برین فریز)",
+      "medical": "Sphenopalatine Ganglioneuralgia",
+      "medical_ur": "اسفینوپیلیٹائن گینگلیونیورالجیا"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Sudden sharp pain in forehead or temples",
+      "Happens after eating ice cream, cold drink, kulfi",
+      "Lasts only 30 seconds to 2 minutes",
+      "Stabbing pain that comes quickly",
+      "Pain goes away on its own"
+    ],
+    "symptoms_ur": [
+      "ماتھے یا کنپٹیوں میں اچانک تیز درد",
+      "آئس کریم، ٹھنڈا مشروب یا کلفی کھانے کے بعد ہوتا ہے",
+      "صرف ۳۰ سیکنڈ سے ۲ منٹ تک رہتا ہے",
+      "جلدی آنے والا چبھنے والا درد",
+      "خود بخود ٹھیک ہو جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "No medicine needed",
+          "brandName": "Resolves naturally",
+          "note": "Condition goes away by itself quickly",
+          "note_ur": "خود بخود جلدی ٹھیک ہو جاتا ہے"
+        },
+        {
+          "name": "Warm water",
+          "brandName": "Plain warm water",
+          "note": "Drink warm water for faster relief",
+          "note_ur": "جلدی آرام کے لیے گرم پانی پیئیں"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Only if pain persists (rarely needed)",
+          "note_ur": "صرف تب اگر درد رہے (شاذ و نادر ضرورت)"
+        }
+      ],
+      "homeCare": [
+        "Press tongue to roof of mouth",
+        "Drink warm water slowly",
+        "Eat cold foods slowly - small bites",
+        "Wait for it to pass - usually under 2 minutes"
+      ],
+      "homeCare_ur": [
+        "زبان کو تالو سے لگائیں",
+        "آہستہ گرم پانی پیئیں",
+        "ٹھنڈی چیزیں آہستہ کھائیں — چھوٹے لقمے",
+        "انتظار کریں — عموماً ۲ منٹ سے کم میں ٹھیک ہو جاتا ہے"
+      ],
+      "seeDoctor": false,
+      "warning": "No doctor needed. If headaches happen without cold triggers, then see doctor",
+      "warning_ur": "ڈاکٹر کی ضرورت نہیں۔ اگر ٹھنڈی چیز کے بغیر سردرد ہو تو ڈاکٹر سے ملیں"
+    }
+  }
+]

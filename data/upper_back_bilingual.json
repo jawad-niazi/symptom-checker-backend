@@ -1,0 +1,1862 @@
+[
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Muscle Strain (Peeth ki Muscle mein Khinchao)",
+      "common_ur": "پیٹھ کی مسل کا کھنچاؤ",
+      "medical": "Thoracic Muscle Strain",
+      "medical_ur": "تھوریسک مسل اسٹرین"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain and stiffness in upper back",
+      "Pain worsens with movement",
+      "Muscle tenderness",
+      "Can follow heavy lifting or sudden movement",
+      "Very common in laborers and rickshaw drivers"
+    ],
+    "symptoms_ur": [
+      "اوپری پیٹھ میں درد اور اکڑاہٹ",
+      "حرکت سے درد بڑھ جاتا ہے",
+      "مسل میں چھونے پر تکلیف",
+      "بھاری سامان اٹھانے یا اچانک حرکت کے بعد ہو سکتا ہے",
+      "مزدوروں اور رکشہ ڈرائیوروں میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and inflammation",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol, Calpol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "Relieves muscle spasm",
+          "note_ur": "مسل کی اینٹھن کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Apply warm mustard oil massage",
+        "Use hot water bottle on back",
+        "Rest but avoid complete bed rest",
+        "Gentle stretching after 48 hours"
+      ],
+      "homeCare_ur": [
+        "گرم سرسوں کے تیل سے مالش کریں",
+        "پیٹھ پر گرم پانی کی بوتل رکھیں",
+        "آرام کریں لیکن مکمل بستر آرام نہ کریں",
+        "۴۸ گھنٹے بعد آہستہ اسٹریچنگ کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain is severe, radiates to arms or legs, or doesn't improve in 1 week",
+      "warning_ur": "اگر درد شدید ہو، بازوؤں یا ٹانگوں میں پھیلے یا ایک ہفتے میں بہتر نہ ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Poor Posture Pain (Ghalat Tareeqe se Baithne ka Dard)",
+      "common_ur": "غلط طریقے سے بیٹھنے کا درد (پوسچر درد)",
+      "medical": "Postural Back Pain",
+      "medical_ur": "پوسچرل بیک پین"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Aching between shoulder blades",
+      "Pain after sitting for long periods",
+      "Stiffness when straightening up",
+      "Headache from neck tension",
+      "Very common in students, office workers, mobile users"
+    ],
+    "symptoms_ur": [
+      "کندھوں کی پٹیوں کے درمیان درد",
+      "دیر تک بیٹھنے کے بعد درد",
+      "سیدھے ہونے پر اکڑاہٹ",
+      "گردن کے تناؤ سے سردرد",
+      "طلباء، دفتری کارکنوں اور موبائل صارفین میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain relief",
+          "note_ur": "درد کم کرنے کے لیے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Mild pain relief",
+          "note_ur": "ہلکا درد کم کرتا ہے"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle tension",
+          "note_ur": "مسل کے تناؤ کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Sit with back straight and supported",
+        "Take breaks every 30 minutes",
+        "Do shoulder rolls and back stretches",
+        "Reduce mobile phone use especially lying down"
+      ],
+      "homeCare_ur": [
+        "سیدھی پیٹھ اور سہارے کے ساتھ بیٹھیں",
+        "ہر ۳۰ منٹ بعد وقفہ لیں",
+        "کندھے گھمانے اور پیٹھ کی اسٹریچنگ کریں",
+        "خاص طور پر لیٹ کر موبائل استعمال کم کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain persists despite posture correction or if numbness develops",
+      "warning_ur": "پوزیشن درست کرنے کے باوجود درد رہے یا سُن پن آئے تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Shoulder Blade Pain (Kandhay ki Haddi ka Dard)",
+      "common_ur": "کندھے کی ہڈی کا درد (اسکیپولر درد)",
+      "medical": "Scapular Pain / Periscapular Pain",
+      "medical_ur": "اسکیپولر درد"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain around or under shoulder blade",
+      "Pain radiates to arm or neck",
+      "Worsens with arm movement",
+      "Knot or tightness under blade",
+      "Common in people working with arms overhead"
+    ],
+    "symptoms_ur": [
+      "کندھے کی پٹی کے گرد یا نیچے درد",
+      "بازو یا گردن میں درد پھیلنا",
+      "بازو ہلانے سے بڑھ جاتا ہے",
+      "پٹی کے نیچے گانٹھ یا جکڑن",
+      "سر سے اوپر بازوؤں سے کام کرنے والوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation and pain",
+          "note_ur": "سوزش اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel, Dicloran",
+          "note": "Apply on painful area",
+          "note_ur": "درد والی جگہ پر لگائیں"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "Relieves muscle tension",
+          "note_ur": "مسل کے تناؤ سے آرام دیتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Apply warm compress on blade area",
+        "Tennis ball massage - roll between back and wall",
+        "Shoulder blade squeeze exercises",
+        "Posture correction"
+      ],
+      "homeCare_ur": [
+        "کندھے کی پٹی کی جگہ گرم سینک لگائیں",
+        "ٹینس بال مالش — پیٹھ اور دیوار کے درمیان گھمائیں",
+        "کندھے کی پٹی دبانے کی مشقیں کریں",
+        "پوزیشن درست کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if pain radiates to arm with numbness or if severe. May be related to neck or shoulder problem",
+      "warning_ur": "سُن پن کے ساتھ بازو میں پھیلے یا شدید ہو تو ڈاکٹر سے ملیں۔ گردن یا کندھے کی بیماری سے جڑا ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Thoracic Spine Arthritis (Peeth ki Reerh ki Haddi ka Dard)",
+      "common_ur": "تھوریسک ریڑھ کی ہڈی کا گٹھیا",
+      "medical": "Thoracic Osteoarthritis / Spondylosis",
+      "medical_ur": "تھوریسک اوسٹیو آرتھرائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Chronic mid-back pain and stiffness",
+      "Pain worsens in morning",
+      "Reduced spinal movement",
+      "Clicking or grinding sensation",
+      "More common in older people and heavy laborers"
+    ],
+    "symptoms_ur": [
+      "درمیانی پیٹھ میں دائمی درد اور اکڑاہٹ",
+      "صبح درد بڑھ جاتا ہے",
+      "ریڑھ کی حرکت کم ہونا",
+      "چٹخنے یا پیسنے کا احساس",
+      "بوڑھوں اور بھاری مزدوروں میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory for joints",
+          "note_ur": "جوڑوں کے لیے سوزش مخالف"
+        },
+        {
+          "name": "Glucosamine",
+          "brandName": "Glucosamine tablets",
+          "note": "Joint health supplement",
+          "note_ur": "جوڑ کی صحت کا سپلیمنٹ"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Regular pain control",
+          "note_ur": "باقاعدہ درد کنٹرول"
+        }
+      ],
+      "homeCare": [
+        "Warm mustard oil massage daily",
+        "Regular gentle exercise - swimming is ideal",
+        "Maintain good posture",
+        "Hot shower in morning for stiffness"
+      ],
+      "homeCare_ur": [
+        "روزانہ گرم سرسوں کے تیل سے مالش",
+        "باقاعدہ ہلکی ورزش — تیراکی بہترین ہے",
+        "اچھی پوزیشن برقرار رکھیں",
+        "اکڑاہٹ کے لیے صبح گرم شاور لیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic doctor. X-ray for diagnosis. Regular physiotherapy important to maintain movement",
+      "warning_ur": "آرتھوپیڈک ڈاکٹر سے ملیں۔ تشخیص کے لیے ایکس رے۔ حرکت برقرار رکھنے کے لیے باقاعدہ فزیوتھراپی اہم ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Rib Injury (Pasli ka Chot)",
+      "common_ur": "پسلی کی چوٹ",
+      "medical": "Rib Fracture / Rib Contusion",
+      "medical_ur": "پسلی کا فریکچر / چوٹ"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sharp pain on breathing deeply",
+      "Tenderness at specific rib",
+      "Pain worsens with coughing or sneezing",
+      "After direct blow or fall",
+      "Common in road accidents and sports"
+    ],
+    "symptoms_ur": [
+      "گہری سانس لینے پر تیز درد",
+      "مخصوص پسلی پر چھونے سے تکلیف",
+      "کھانسی یا چھینک سے درد بڑھ جاتا ہے",
+      "براہ راست ضرب یا گرنے کے بعد",
+      "سڑک حادثات اور کھیلوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Best painkiller for rib pain",
+          "note_ur": "پسلی کے درد کے لیے بہترین دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Combined with ibuprofen for better relief",
+          "note_ur": "بہتر آرام کے لیے ibuprofen کے ساتھ"
+        },
+        {
+          "name": "Codeine",
+          "brandName": "Codeine tablets",
+          "note": "For severe pain (prescription needed)",
+          "note_ur": "شدید درد کے لیے (نسخہ ضروری)"
+        }
+      ],
+      "homeCare": [
+        "Apply ice for first 48 hours",
+        "Hold pillow against chest when coughing",
+        "Breathe deeply every hour to prevent pneumonia",
+        "Rest but must take deep breaths regularly"
+      ],
+      "homeCare_ur": [
+        "پہلے ۴۸ گھنٹے برف لگائیں",
+        "کھانستے وقت سینے پر تکیہ دبائیں",
+        "نمونیہ سے بچنے کے لیے ہر گھنٹے گہری سانس لیں",
+        "آرام کریں لیکن باقاعدگی سے گہری سانس لیتے رہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Get X-ray to check if fractured. See doctor if breathing becomes difficult or pain is severe",
+      "warning_ur": "فریکچر چیک کرنے کے لیے ایکس رے کروائیں۔ سانس مشکل ہو یا درد شدید ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Shingles (Aag ke Chhale)",
+      "common_ur": "شنگلز (آگ کے چھالے)",
+      "medical": "Herpes Zoster",
+      "medical_ur": "ہرپیز زوسٹر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Burning pain on one side of back",
+      "Pain before rash appears",
+      "Red blisters in band pattern on one side",
+      "Extreme sensitivity to touch",
+      "Occurs in people who had chickenpox"
+    ],
+    "symptoms_ur": [
+      "پیٹھ کے ایک طرف جلنے والا درد",
+      "دانوں سے پہلے درد",
+      "ایک طرف پٹی جیسے نمونے میں سرخ چھالے",
+      "چھونے پر انتہائی حساسیت",
+      "چیچک ہو چکے لوگوں میں ہوتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Acyclovir",
+          "brandName": "Zovirax, Acivir",
+          "note": "Antiviral - start within 72 hours of rash",
+          "note_ur": "وائرس مخالف — دانے نکلنے کے ۷۲ گھنٹے کے اندر شروع کریں"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For burning nerve pain",
+          "note_ur": "جلنے والے اعصاب کے درد کے لیے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Keep rash clean and covered",
+        "Apply cool compresses",
+        "Wear loose soft clothing",
+        "Avoid contact with pregnant women and babies"
+      ],
+      "homeCare_ur": [
+        "دانوں کو صاف اور ڈھانپ کر رکھیں",
+        "ٹھنڈی سینک لگائیں",
+        "ڈھیلے نرم کپڑے پہنیں",
+        "حاملہ خواتین اور بچوں سے دور رہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor within 72 hours of rash appearing. Can cause long-term nerve pain (postherpetic neuralgia) if not treated early",
+      "warning_ur": "دانے نکلنے کے ۷۲ گھنٹے کے اندر ڈاکٹر سے ملیں۔ جلد علاج نہ ہو تو طویل مدتی اعصاب کا درد ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Herniated Disc (Reerh ki Disc ka Nikalna)",
+      "common_ur": "ہرنیٹڈ ڈسک (ریڑھ کی ڈسک کا نکلنا)",
+      "medical": "Thoracic Disc Herniation",
+      "medical_ur": "تھوریسک ڈسک ہرنیشن"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Back pain radiating around chest like a band",
+      "Numbness or tingling in chest or abdomen",
+      "Weakness in legs in severe cases",
+      "Pain worsens with coughing or sneezing",
+      "Less common than lumbar but serious"
+    ],
+    "symptoms_ur": [
+      "سینے کے گرد پٹی جیسا پیٹھ سے پھیلتا درد",
+      "سینے یا پیٹ میں سُن پن یا سنسناہٹ",
+      "شدید حالات میں ٹانگوں میں کمزوری",
+      "کھانسی یا چھینک سے درد بڑھ جاتا ہے",
+      "کمر سے کم عام لیکن سنگین"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For nerve pain and tingling",
+          "note_ur": "اعصاب کے درد اور سنسناہٹ کے لیے"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "مسل کی اینٹھن کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Rest in comfortable position",
+        "Apply heat or ice on back",
+        "Avoid heavy lifting and twisting",
+        "Gentle walking helps"
+      ],
+      "homeCare_ur": [
+        "آرام دہ پوزیشن میں آرام کریں",
+        "پیٹھ پر گرم یا ٹھنڈا لگائیں",
+        "بھاری سامان اٹھانے اور مڑنے سے بچیں",
+        "آہستہ چلنا مددگار ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT if leg weakness, loss of bladder control, or severe pain. Needs MRI for diagnosis. May need surgery",
+      "warning_ur": "ٹانگ میں کمزوری، پیشاب کنٹرول کھونا یا شدید درد ہو تو فوری ڈاکٹر سے ملیں۔ MRI ضروری ہے۔ آپریشن کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Spinal Stenosis (Reerh ki Haddi ka Tang Hona)",
+      "common_ur": "اسپائنل اسٹینوسس (ریڑھ کی ہڈی کا تنگ ہونا)",
+      "medical": "Thoracic Spinal Stenosis",
+      "medical_ur": "تھوریسک اسپائنل اسٹینوسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Upper back pain and stiffness",
+      "Numbness in legs",
+      "Difficulty walking long distances",
+      "Heaviness in legs",
+      "Symptoms improve with rest"
+    ],
+    "symptoms_ur": [
+      "اوپری پیٹھ میں درد اور اکڑاہٹ",
+      "ٹانگوں میں سُن پن",
+      "لمبا چلنے میں دشواری",
+      "ٹانگوں میں بھاری پن",
+      "آرام سے علامات بہتر ہو جاتی ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "For nerve symptoms",
+          "note_ur": "اعصابی علامات کے لیے"
+        },
+        {
+          "name": "Epidural steroid injection",
+          "brandName": "By spine specialist",
+          "note": "Reduces nerve inflammation",
+          "note_ur": "اعصاب کی سوزش کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Regular gentle walking",
+        "Swimming or cycling - less strain on spine",
+        "Avoid prolonged standing",
+        "Physiotherapy exercises"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ آہستہ چلنا",
+        "تیراکی یا سائیکلنگ — ریڑھ پر کم دباؤ",
+        "دیر تک کھڑے رہنے سے بچیں",
+        "فزیوتھراپی مشقیں کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See spine specialist. Needs MRI. Severe cases with weakness or bladder problems need urgent surgery",
+      "warning_ur": "ریڑھ کے ماہر سے ملیں۔ MRI ضروری ہے۔ کمزوری یا پیشاب کی مشکلات والے شدید حالات کو فوری آپریشن کی ضرورت ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Compression Fracture (Reerh ki Haddi Dabna)",
+      "common_ur": "کمپریشن فریکچر (ریڑھ کی ہڈی دبنا)",
+      "medical": "Vertebral Compression Fracture",
+      "medical_ur": "ورٹیبرل کمپریشن فریکچر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Sudden severe back pain after minor fall",
+      "Loss of height over time",
+      "Stooped posture",
+      "Pain worsens with standing and walking",
+      "Common in elderly women with osteoporosis"
+    ],
+    "symptoms_ur": [
+      "معمولی گرنے کے بعد اچانک شدید پیٹھ درد",
+      "وقت کے ساتھ قد کم ہونا",
+      "جھکی ہوئی پوزیشن",
+      "کھڑے ہونے اور چلنے سے درد بڑھتا ہے",
+      "آسٹیوپوروسس والی بوڑھی خواتین میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Safer pain relief for elderly",
+          "note_ur": "بزرگوں کے لیے محفوظ درد کی دوا"
+        },
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "For severe pain",
+          "note_ur": "شدید درد کے لیے"
+        },
+        {
+          "name": "Bisphosphonates",
+          "brandName": "Alendronate, Fosamax",
+          "note": "Prevents further fractures",
+          "note_ur": "مزید فریکچر سے بچاتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Calcium and Vitamin D supplements daily",
+        "Avoid bending forward",
+        "Use walking stick for support",
+        "Modify home to prevent falls"
+      ],
+      "homeCare_ur": [
+        "روزانہ کیلشیم اور وٹامن ڈی سپلیمنٹ لیں",
+        "آگے جھکنے سے بچیں",
+        "سہارے کے لیے چھڑی استعمال کریں",
+        "گرنے سے بچنے کے لیے گھر میں تبدیلیاں کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs X-ray confirmation. DEXA scan for bone density. Kyphoplasty surgery can help in some cases",
+      "warning_ur": "فوری — ایکس رے تصدیق ضروری ہے۔ ہڈیوں کی کثافت کے لیے DEXA اسکین۔ کچھ حالات میں Kyphoplasty آپریشن مددگار ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Scoliosis (Reerh ki Haddi ka Tedha Hona)",
+      "common_ur": "اسکولیوسس (ریڑھ کی ہڈی کا ٹیڑھا ہونا)",
+      "medical": "Scoliosis",
+      "medical_ur": "اسکولیوسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Uneven shoulders or hips",
+      "Visible spine curve",
+      "Back pain",
+      "Uneven waist",
+      "Usually detected in adolescence"
+    ],
+    "symptoms_ur": [
+      "غیر مساوی کندھے یا کولہے",
+      "نظر آنے والی ریڑھ کی خمیدگی",
+      "پیٹھ درد",
+      "غیر مساوی کمر",
+      "عموماً نوجوانی میں پتہ چلتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For back pain relief",
+          "note_ur": "پیٹھ درد میں آرام کے لیے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain management",
+          "note_ur": "درد کنٹرول"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Spinal fusion",
+          "note": "For severe curves (>40-50 degrees)",
+          "note_ur": "شدید خمیدگی (۴۰ سے ۵۰ ڈگری سے زیادہ) کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Scoliosis-specific exercises",
+        "Wear prescribed brace as directed",
+        "Swimming is best exercise",
+        "Regular follow-up X-rays"
+      ],
+      "homeCare_ur": [
+        "اسکولیوسس کے لیے مخصوص مشقیں کریں",
+        "تجویز کردہ بریس ہدایت کے مطابق پہنیں",
+        "تیراکی بہترین ورزش ہے",
+        "باقاعدہ فالو اپ ایکس رے کروائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic spine specialist. Mild curves monitored. Moderate curves need brace. Severe curves need surgery",
+      "warning_ur": "آرتھوپیڈک ریڑھ کے ماہر سے ملیں۔ ہلکی خمیدگی نگرانی۔ درمیانی کو بریس۔ شدید کو آپریشن کی ضرورت"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Fibromyalgia (Jism mein Dard)",
+      "common_ur": "فائبرومیالجیا (جسم میں درد)",
+      "medical": "Fibromyalgia Syndrome",
+      "medical_ur": "فائبرومیالجیا سنڈروم"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Widespread body pain including upper back",
+      "Tender points all over body",
+      "Fatigue and poor sleep",
+      "Cognitive difficulties (brain fog)",
+      "Symptoms worsen with stress"
+    ],
+    "symptoms_ur": [
+      "اوپری پیٹھ سمیت پورے جسم میں درد",
+      "پورے جسم میں دردناک نقطے",
+      "تھکاوٹ اور خراب نیند",
+      "ذہنی دشواریاں (دماغی دھند)",
+      "ذہنی تناؤ سے علامات بڑھ جاتی ہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Amitriptyline",
+          "brandName": "Tryptomer, Amitone",
+          "note": "Low dose at night - improves sleep and pain",
+          "note_ur": "رات کو کم خوراک — نیند اور درد بہتر کرتا ہے"
+        },
+        {
+          "name": "Pregabalin",
+          "brandName": "Lyrica, Pregabalin",
+          "note": "Reduces widespread nerve pain",
+          "note_ur": "پورے جسم کا اعصاب درد کم کرتا ہے"
+        },
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "For severe pain episodes",
+          "note_ur": "شدید درد کے دوروں کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Regular low-impact exercise - walking, swimming",
+        "Good sleep hygiene - regular bedtime",
+        "Stress reduction - meditation or yoga",
+        "Warm baths help with pain"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ کم دباؤ والی ورزش — چلنا، تیراکی",
+        "اچھی نیند کی عادت — باقاعدہ سونے کا وقت",
+        "ذہنی تناؤ کم کریں — مراقبہ یا یوگا",
+        "گرم غسل سے درد میں مدد ملتی ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires proper diagnosis to rule out other conditions. Rheumatologist or pain specialist evaluation needed",
+      "warning_ur": "دیگر حالات رد کرنے کے لیے مناسب تشخیص ضروری ہے۔ ریوماٹولوجسٹ یا درد کے ماہر کا معائنہ ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Muscle Knots (Paithon ki Ganth)",
+      "common_ur": "مسل کی گانٹھیں (ٹریگر پوائنٹس)",
+      "medical": "Myofascial Trigger Points",
+      "medical_ur": "مایوفیشل ٹریگر پوائنٹس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Tight knots felt in back muscles",
+      "Localized tenderness",
+      "Pain spreads when pressed",
+      "Stiffness and reduced movement",
+      "Common after prolonged sitting or stress"
+    ],
+    "symptoms_ur": [
+      "پیٹھ کی مسلوں میں سخت گانٹھیں محسوس ہونا",
+      "مقامی چھونے پر تکلیف",
+      "دبانے پر درد پھیلتا ہے",
+      "اکڑاہٹ اور حرکت کم ہونا",
+      "دیر تک بیٹھنے یا تناؤ کے بعد عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation in knots",
+          "note_ur": "گانٹھوں کی سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "Relaxes tight muscles",
+          "note_ur": "سخت مسلوں کو آرام دیتا ہے"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel",
+          "note": "Apply on painful knots",
+          "note_ur": "دردناک گانٹھوں پر لگائیں"
+        }
+      ],
+      "homeCare": [
+        "Deep massage with warm oil",
+        "Apply heat for 20 minutes",
+        "Tennis ball self-massage on wall",
+        "Stretching exercises"
+      ],
+      "homeCare_ur": [
+        "گرم تیل سے گہری مالش کریں",
+        "۲۰ منٹ گرمی لگائیں",
+        "دیوار پر ٹینس بال سے خود مالش کریں",
+        "اسٹریچنگ مشقیں کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if knots don't improve with massage or if causing severe pain. Physiotherapy or dry needling may help",
+      "warning_ur": "مالش سے بہتر نہ ہوں یا شدید درد ہو تو ڈاکٹر سے ملیں۔ فزیوتھراپی یا ڈرائی نیڈلنگ مدد کر سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Ankylosing Spondylitis (Reerh ki Haddi ka Jam Jana)",
+      "common_ur": "اینکائلوزنگ اسپونڈیلائٹس (ریڑھ کی ہڈی کا جم جانا)",
+      "medical": "Ankylosing Spondylitis",
+      "medical_ur": "اینکائلوزنگ اسپونڈیلائٹس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe morning stiffness lasting more than 1 hour",
+      "Low back pain starting before age 40",
+      "Pain improves with exercise, worsens with rest",
+      "Reduced spinal flexibility",
+      "Eye inflammation possible"
+    ],
+    "symptoms_ur": [
+      "۱ گھنٹے سے زیادہ شدید صبح کی اکڑاہٹ",
+      "۴۰ سال سے پہلے شروع ہونے والا کمر درد",
+      "ورزش سے بہتر، آرام سے بدتر ہوتا ہے",
+      "ریڑھ کی لچک کم ہونا",
+      "آنکھوں کی سوزش ممکن"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Naproxen",
+          "brandName": "Naprosyn, Xenobid",
+          "note": "Best NSAID for ankylosing spondylitis",
+          "note_ur": "اینکائلوزنگ اسپونڈیلائٹس کے لیے بہترین NSAID"
+        },
+        {
+          "name": "Methotrexate",
+          "brandName": "Methotrexate",
+          "note": "Disease modifying drug",
+          "note_ur": "بیماری تبدیل کرنے والی دوا"
+        },
+        {
+          "name": "Adalimumab",
+          "brandName": "Humira",
+          "note": "Biologic for severe cases (expensive)",
+          "note_ur": "شدید حالات کے لیے بائیولوجک (مہنگی)"
+        }
+      ],
+      "homeCare": [
+        "Daily exercise is ESSENTIAL - never stop",
+        "Swimming is best exercise",
+        "Sleep on firm mattress without pillow",
+        "Practice deep breathing exercises"
+      ],
+      "homeCare_ur": [
+        "روزانہ ورزش لازمی ہے — کبھی بند نہ کریں",
+        "تیراکی بہترین ورزش ہے",
+        "بغیر تکیے کے سخت گدے پر سوئیں",
+        "گہری سانس کی مشقیں کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires rheumatologist. HLA-B27 blood test and MRI needed. Early treatment prevents spinal fusion",
+      "warning_ur": "ریوماٹولوجسٹ ضروری ہے۔ HLA-B27 خون کا ٹیسٹ اور MRI ضروری ہے۔ جلد علاج ریڑھ جمنے سے بچاتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Kyphosis (Kubre / Jhuka Hona)",
+      "common_ur": "کائفوسس (کبڑا پن / جھکنا)",
+      "medical": "Thoracic Kyphosis",
+      "medical_ur": "تھوریسک کائفوسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Excessive forward rounding of upper back",
+      "Visible hump",
+      "Upper back pain and fatigue",
+      "Difficulty standing straight",
+      "Can be postural or structural"
+    ],
+    "symptoms_ur": [
+      "اوپری پیٹھ کا ضرورت سے زیادہ آگے جھکنا",
+      "نظر آنے والا کوہان",
+      "اوپری پیٹھ میں درد اور تھکاوٹ",
+      "سیدھے کھڑے ہونے میں دشواری",
+      "پوزیشن یا ساختی ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain relief",
+          "note_ur": "درد کم کرنے کے لیے"
+        },
+        {
+          "name": "Calcium and Vitamin D",
+          "brandName": "Caltrate, CalD",
+          "note": "For bone health",
+          "note_ur": "ہڈیوں کی صحت کے لیے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Spinal fusion",
+          "note": "For severe structural kyphosis",
+          "note_ur": "شدید ساختی کائفوسس کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Posture correction exercises daily",
+        "Back strengthening exercises",
+        "Avoid slouching and hunching",
+        "Physiotherapy essential for postural kyphosis"
+      ],
+      "homeCare_ur": [
+        "روزانہ پوزیشن درست کرنے کی مشقیں",
+        "پیٹھ مضبوط کرنے کی مشقیں کریں",
+        "جھکنے اور کمر خم کرنے سے بچیں",
+        "پوزیشنل کائفوسس کے لیے فزیوتھراپی لازمی"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic doctor. X-ray to measure curve. Young patients with growing spine need monitoring",
+      "warning_ur": "آرتھوپیڈک ڈاکٹر سے ملیں۔ خمیدگی ناپنے کے لیے ایکس رے۔ بڑھتی ریڑھ والے نوجوانوں کو نگرانی کی ضرورت"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Spinal Tumor (Reerh ki Haddi ka Rasoli)",
+      "common_ur": "ریڑھ کی ہڈی کی رسولی",
+      "medical": "Spinal Tumor",
+      "medical_ur": "اسپائنل ٹیومر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Progressive back pain not relieved by rest",
+      "Pain worse at night",
+      "Neurological symptoms - numbness, weakness",
+      "Unexplained weight loss",
+      "History of cancer elsewhere"
+    ],
+    "symptoms_ur": [
+      "آرام سے نہ آنے والا بڑھتا ہوا پیٹھ درد",
+      "رات کو درد بڑھتا ہے",
+      "اعصابی علامات — سُن پن، کمزوری",
+      "بغیر وجہ وزن میں کمی",
+      "کسی اور جگہ کینسر کی تاریخ"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Pain medications",
+          "brandName": "Morphine, Tramadol",
+          "note": "Strong pain relief",
+          "note_ur": "طاقتور درد کم کرتا ہے"
+        },
+        {
+          "name": "Dexamethasone",
+          "brandName": "Decadron, Dexona",
+          "note": "Reduces spinal cord swelling",
+          "note_ur": "ریڑھ کی ہڈی کی سوجن کم کرتا ہے"
+        },
+        {
+          "name": "Chemotherapy/Radiotherapy",
+          "brandName": "As per tumor type",
+          "note": "Based on cancer type",
+          "note_ur": "کینسر کی قسم کے مطابق"
+        }
+      ],
+      "homeCare": [
+        "Follow oncologist's advice strictly",
+        "Nutritious diet",
+        "Avoid falls and injury to spine",
+        "Emotional support essential"
+      ],
+      "homeCare_ur": [
+        "کینسر کے ماہر کی ہدایات پر سختی سے عمل کریں",
+        "غذائیت سے بھرپور خوراک",
+        "گرنے اور ریڑھ کی چوٹ سے بچیں",
+        "جذباتی سہارا ضروری ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Any persistent back pain that is worse at night needs MRI urgently. Available at SKMCH, AKU, PIMS",
+      "warning_ur": "فوری — رات کو بڑھنے والا کوئی بھی مستقل پیٹھ درد فوری MRI کا تقاضا کرتا ہے۔ SKMCH، AKU، PIMS میں دستیاب"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Tuberculosis of Spine (Reerh ki TB / Pott's Disease)",
+      "common_ur": "ریڑھ کی ہڈی کا ٹی بی (پوٹ کی بیماری)",
+      "medical": "Spinal Tuberculosis / Pott's Disease",
+      "medical_ur": "ریڑھ کا تپِ دق / پوٹ کی بیماری"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Persistent back pain",
+      "Night sweats and low-grade fever",
+      "Weight loss",
+      "Back deformity (gibbus)",
+      "Very common in Pakistan especially in spine"
+    ],
+    "symptoms_ur": [
+      "مستقل پیٹھ درد",
+      "رات کو پسینہ اور ہلکا بخار",
+      "وزن میں کمی",
+      "پیٹھ کی خرابی (گبس)",
+      "پاکستان میں خاص طور پر ریڑھ میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Rifampicin",
+          "brandName": "Rifadin, Rimactane",
+          "note": "First-line TB drug",
+          "note_ur": "ٹی بی کی پہلی دوا"
+        },
+        {
+          "name": "Isoniazid",
+          "brandName": "INH, Isonicid",
+          "note": "Key TB medication",
+          "note_ur": "اہم ٹی بی دوا"
+        },
+        {
+          "name": "Pyrazinamide + Ethambutol",
+          "brandName": "PZA, Myambutol",
+          "note": "Combined TB treatment",
+          "note_ur": "مجموعی ٹی بی علاج"
+        }
+      ],
+      "homeCare": [
+        "Complete 9-12 months treatment - NEVER miss",
+        "Nutritious high-protein diet",
+        "Avoid heavy lifting and bending",
+        "Regular follow-up X-rays"
+      ],
+      "homeCare_ur": [
+        "۹ سے ۱۲ ماہ کا علاج مکمل کریں — کبھی ناغہ نہ کریں",
+        "غذائیت سے بھرپور پروٹین والی خوراک",
+        "بھاری سامان اٹھانے اور جھکنے سے بچیں",
+        "باقاعدہ فالو اپ ایکس رے کروائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - FREE treatment at government TB centers. Can cause permanent paralysis if untreated. Surgery needed if cord compression",
+      "warning_ur": "فوری — سرکاری ٹی بی مراکز میں مفت علاج۔ علاج نہ ہو تو مستقل فالج ہو سکتا ہے۔ ریڑھ کی ہڈی دب جائے تو آپریشن ضروری"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Rheumatoid Arthritis (Gathiya / Jor ka Soojan)",
+      "common_ur": "ریوماٹائیڈ آرتھرائٹس (گٹھیا)",
+      "medical": "Rheumatoid Arthritis of Thoracic Spine",
+      "medical_ur": "تھوریسک ریڑھ کا ریوماٹائیڈ آرتھرائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Back pain and stiffness",
+      "Morning stiffness lasting hours",
+      "Other joints also affected",
+      "Fatigue and low-grade fever",
+      "Symmetrical joint involvement"
+    ],
+    "symptoms_ur": [
+      "پیٹھ درد اور اکڑاہٹ",
+      "گھنٹوں تک صبح کی اکڑاہٹ",
+      "دیگر جوڑ بھی متاثر",
+      "تھکاوٹ اور ہلکا بخار",
+      "دونوں طرف یکساں جوڑوں کی شمولیت"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Methotrexate",
+          "brandName": "Rheumatrex",
+          "note": "Disease modifying drug - weekly",
+          "note_ur": "بیماری تبدیل کرنے والی دوا — ہفتہ وار"
+        },
+        {
+          "name": "Hydroxychloroquine",
+          "brandName": "Plaquenil",
+          "note": "Anti-rheumatic medication",
+          "note_ur": "گٹھیا مخالف دوا"
+        },
+        {
+          "name": "Prednisolone",
+          "brandName": "Deltacortril, Wysolone",
+          "note": "For flare-ups",
+          "note_ur": "شدید دوروں کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Regular gentle exercise",
+        "Hot water therapy",
+        "Rest during flares",
+        "Protect joints from strain"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ ہلکی ورزش کریں",
+        "گرم پانی سے تھراپی",
+        "شدید دوروں میں آرام کریں",
+        "جوڑوں کو تناؤ سے بچائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires rheumatologist. Regular blood tests needed. Early treatment prevents joint damage",
+      "warning_ur": "ریوماٹولوجسٹ ضروری ہے۔ باقاعدہ خون کے ٹیسٹ ضروری ہیں۔ جلد علاج جوڑوں کے نقصان سے بچاتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Costochondritis (Seene ki Haddi ka Dard)",
+      "common_ur": "کوسٹوکونڈرائٹس (سینے کی ہڈی کا درد)",
+      "medical": "Costochondritis",
+      "medical_ur": "کوسٹوکونڈرائٹس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain where ribs meet breastbone",
+      "Sharp pain on pressing the area",
+      "Pain worsens with deep breath or coughing",
+      "Can radiate to back",
+      "Often mistaken for heart attack"
+    ],
+    "symptoms_ur": [
+      "پسلیاں اور سینے کی ہڈی ملنے کی جگہ درد",
+      "جگہ دبانے پر تیز درد",
+      "گہری سانس یا کھانسی سے بڑھتا ہے",
+      "پیٹھ تک پھیل سکتا ہے",
+      "اکثر دل کا دورہ سمجھا جاتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces cartilage inflammation",
+          "note_ur": "کارٹیلیج کی سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Steroid injection",
+          "brandName": "Kenacort injection",
+          "note": "For severe persistent cases",
+          "note_ur": "شدید مستقل حالات کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Apply warm compress",
+        "Rest from strenuous activities",
+        "Avoid heavy lifting",
+        "Usually resolves in weeks to months"
+      ],
+      "homeCare_ur": [
+        "گرم سینک لگائیں",
+        "سخت سرگرمیوں سے آرام کریں",
+        "بھاری سامان اٹھانے سے بچیں",
+        "عموماً ہفتوں سے مہینوں میں خود ٹھیک ہو جاتا ہے"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor to rule out heart problem, especially if first episode. ECG and examination needed",
+      "warning_ur": "خاص طور پر پہلی بار ہو تو دل کی بیماری رد کرنے کے لیے ڈاکٹر سے ملیں۔ ECG اور معائنہ ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Osteoporosis (Haddiyon ka Kamzor Hona)",
+      "common_ur": "آسٹیوپوروسس (ہڈیوں کا کمزور ہونا)",
+      "medical": "Osteoporosis",
+      "medical_ur": "آسٹیوپوروسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Back pain from vertebral fractures",
+      "Loss of height",
+      "Stooped posture",
+      "Fracture from minor trauma",
+      "Very common in post-menopausal women"
+    ],
+    "symptoms_ur": [
+      "ریڑھ کے فریکچر سے پیٹھ درد",
+      "قد کم ہونا",
+      "جھکی ہوئی پوزیشن",
+      "معمولی چوٹ سے فریکچر",
+      "حیض بند ہونے کے بعد خواتین میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Alendronate",
+          "brandName": "Fosamax, Alendross",
+          "note": "Prevents bone loss - weekly dose",
+          "note_ur": "ہڈی کا نقصان روکتا ہے — ہفتہ وار خوراک"
+        },
+        {
+          "name": "Calcium 1000mg + Vitamin D3",
+          "brandName": "Caltrate Plus, Osteocare",
+          "note": "Daily supplement essential",
+          "note_ur": "روزانہ سپلیمنٹ لازمی"
+        },
+        {
+          "name": "Strontium ranelate",
+          "brandName": "Protelos",
+          "note": "Builds new bone tissue",
+          "note_ur": "نئے ہڈی کے ٹشو بناتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Weight-bearing exercise daily (walking)",
+        "Eat dairy products - milk, yogurt, cheese",
+        "Prevent falls at home - remove rugs",
+        "Get sunlight for natural Vitamin D"
+      ],
+      "homeCare_ur": [
+        "روزانہ وزن اٹھانے والی ورزش (چلنا)",
+        "دودھ کی مصنوعات کھائیں — دودھ، دہی، پنیر",
+        "گھر میں گرنے سے بچیں — قالین ہٹائیں",
+        "قدرتی وٹامن ڈی کے لیے دھوپ لیں"
+      ],
+      "seeDoctor": true,
+      "warning": "DEXA scan for bone density. All women over 65 and post-menopausal women should be screened",
+      "warning_ur": "ہڈیوں کی کثافت کے لیے DEXA اسکین۔ ۶۵ سال سے زیادہ تمام خواتین اور حیض بند ہونے کے بعد اسکریننگ کروائیں"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Whiplash (Gardan aur Peeth ka Jhatka)",
+      "common_ur": "وِہپ لیش (گردن اور پیٹھ کا جھٹکا)",
+      "medical": "Whiplash Associated Disorder",
+      "medical_ur": "وِہپ لیش اسوسی ایٹڈ ڈس آرڈر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Neck and upper back pain after accident",
+      "Stiffness and reduced movement",
+      "Headache",
+      "Dizziness",
+      "Common after rear-end car or motorcycle accidents"
+    ],
+    "symptoms_ur": [
+      "حادثے کے بعد گردن اور اوپری پیٹھ میں درد",
+      "اکڑاہٹ اور حرکت کم ہونا",
+      "سردرد",
+      "چکر",
+      "پیچھے سے ٹکر والے کار یا موٹرسائیکل حادثوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "مسل کی اینٹھن کے لیے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Apply ice first 48 hours then heat",
+        "Gentle neck and back exercises from day 1",
+        "Avoid prolonged rest - stay active",
+        "Soft collar only short term if needed"
+      ],
+      "homeCare_ur": [
+        "پہلے ۴۸ گھنٹے برف پھر گرمی لگائیں",
+        "پہلے دن سے آہستہ گردن اور پیٹھ کی مشقیں",
+        "مسلسل آرام سے بچیں — فعال رہیں",
+        "نرم کالر صرف ضرورت پر مختصر مدت کے لیے"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor after any accident. X-ray to rule out fracture. Physiotherapy important for recovery",
+      "warning_ur": "کسی بھی حادثے کے بعد ڈاکٹر سے ملیں۔ فریکچر رد کرنے کے لیے ایکس رے۔ صحتیابی کے لیے فزیوتھراپی اہم"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Scheuermann's Disease (Naujawanon ka Kubre)",
+      "common_ur": "شوئرمین کی بیماری (نوجوانوں کا کبڑا پن)",
+      "medical": "Scheuermann's Kyphosis",
+      "medical_ur": "شوئرمین کائفوسس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Excessive rounding of upper back in teenagers",
+      "Back pain and fatigue",
+      "Cannot fully straighten back",
+      "Visible hump in upper back",
+      "Diagnosed between ages 12-17"
+    ],
+    "symptoms_ur": [
+      "نوجوانوں میں اوپری پیٹھ کا ضرورت سے زیادہ گول ہونا",
+      "پیٹھ درد اور تھکاوٹ",
+      "پیٹھ مکمل سیدھی نہیں کر سکتے",
+      "اوپری پیٹھ میں نظر آنے والا کوہان",
+      "۱۲ سے ۱۷ سال کی عمر میں تشخیص"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For back pain",
+          "note_ur": "پیٹھ درد کے لیے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Spinal fusion",
+          "note": "For severe curves (>75 degrees)",
+          "note_ur": "شدید خمیدگی (۷۵ ڈگری سے زیادہ) کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Back extension exercises daily",
+        "Swimming - excellent for back",
+        "Avoid heavy schoolbags",
+        "Wear brace as prescribed"
+      ],
+      "homeCare_ur": [
+        "روزانہ پیٹھ پھیلانے کی مشقیں کریں",
+        "تیراکی — پیٹھ کے لیے بہترین",
+        "بھاری اسکول بیگ سے بچیں",
+        "تجویز کردہ بریس پہنیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic doctor. X-ray for diagnosis. Bracing effective if still growing. Surgery for severe cases",
+      "warning_ur": "آرتھوپیڈک ڈاکٹر سے ملیں۔ تشخیص کے لیے ایکس رے۔ ابھی بڑھ رہے ہوں تو بریس مؤثر۔ شدید کو آپریشن"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Pinched Nerve (Nas Dabna)",
+      "common_ur": "پنچڈ نرو (نس دبنا)",
+      "medical": "Thoracic Nerve Compression",
+      "medical_ur": "تھوریسک اعصاب کا دبنا"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sharp shooting pain from back around chest",
+      "Numbness or tingling following rib line",
+      "Pain worsens with movement",
+      "Burning sensation",
+      "Can be confused with heart or lung problems"
+    ],
+    "symptoms_ur": [
+      "پیٹھ سے سینے کے گرد تیز چبھنے والا درد",
+      "پسلی کی لکیر کے ساتھ سُن پن یا سنسناہٹ",
+      "حرکت سے درد بڑھتا ہے",
+      "جلن کا احساس",
+      "دل یا پھیپھڑوں کی بیماری سمجھا جا سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Nerve pain medication",
+          "note_ur": "اعصاب کے درد کی دوا"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Vitamin B complex",
+          "brandName": "Neurobion, Becosules",
+          "note": "Nerve health support",
+          "note_ur": "اعصاب کی صحت کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Rest and avoid twisting movements",
+        "Apply heat or ice",
+        "Gentle stretching",
+        "Improve posture"
+      ],
+      "homeCare_ur": [
+        "آرام کریں اور مڑنے والی حرکات سے بچیں",
+        "گرم یا ٹھنڈا لگائیں",
+        "آہستہ اسٹریچنگ کریں",
+        "پوزیشن بہتر کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for proper diagnosis to rule out heart or lung problems. May need MRI",
+      "warning_ur": "دل یا پھیپھڑوں کی بیماری رد کرنے کے لیے مناسب تشخیص ضروری ہے۔ MRI کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Lung Problems Causing Back Pain (Phephre ki Bemari)",
+      "common_ur": "پھیپھڑوں کی بیماری سے پیٹھ درد",
+      "medical": "Pleuritis / Pulmonary Embolism",
+      "medical_ur": "پلوریٹس / پھیپھڑوں کی نس میں لوتھڑا"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Back pain worsens with breathing",
+      "Shortness of breath",
+      "Cough with or without blood",
+      "Fever",
+      "Rapid heart rate"
+    ],
+    "symptoms_ur": [
+      "سانس لینے سے پیٹھ درد بڑھتا ہے",
+      "سانس پھولنا",
+      "خون کے ساتھ یا بغیر کھانسی",
+      "بخار",
+      "تیز دل کی دھڑکن"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Antibiotics",
+          "brandName": "Azithromycin, Amoxicillin",
+          "note": "For pleurisy or pneumonia",
+          "note_ur": "پلوریسی یا نمونیہ کے لیے"
+        },
+        {
+          "name": "Heparin",
+          "brandName": "Clexane, Lovenox",
+          "note": "For pulmonary embolism",
+          "note_ur": "پھیپھڑوں کی نس میں لوتھڑے کے لیے"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen",
+          "note": "For pleurisy pain",
+          "note_ur": "پلوریسی کے درد کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Go to hospital immediately",
+        "Complete antibiotic course",
+        "Rest and avoid strenuous activity",
+        "Monitor breathing carefully"
+      ],
+      "homeCare_ur": [
+        "فوری ہسپتال جائیں",
+        "اینٹی بائیوٹک کا پورا کورس مکمل کریں",
+        "آرام کریں اور سخت سرگرمی سے بچیں",
+        "سانس کو غور سے دیکھتے رہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Back pain with breathing difficulty needs immediate evaluation. Can be life-threatening",
+      "warning_ur": "فوری — سانس کی دشواری کے ساتھ پیٹھ درد کا فوری معائنہ ضروری ہے۔ جان لیوا ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Stress and Tension (Zidd aur Tension)",
+      "common_ur": "ذہنی تناؤ اور ٹینشن کا درد",
+      "medical": "Psychosomatic Back Pain",
+      "medical_ur": "نفسیاتی پیٹھ درد"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Back and neck tension with stress",
+      "Worse during exams, family problems",
+      "Associated with anxiety or depression",
+      "No physical cause found",
+      "Very common especially in students and housewives"
+    ],
+    "symptoms_ur": [
+      "تناؤ کے ساتھ پیٹھ اور گردن کا تناؤ",
+      "امتحانات اور گھریلو مسائل میں بدتر",
+      "اضطراب یا ذہنی دباؤ سے جڑا",
+      "کوئی جسمانی وجہ نہیں ملتی",
+      "طلباء اور گھریلو خواتین میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "For pain when needed",
+          "note_ur": "ضرورت پر درد کے لیے"
+        },
+        {
+          "name": "Sertraline",
+          "brandName": "Zoloft, Serlift",
+          "note": "If underlying anxiety/depression",
+          "note_ur": "اگر اندرونی اضطراب یا ذہنی دباؤ ہو"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril",
+          "note": "For short-term muscle tension",
+          "note_ur": "مختصر مدت مسل کے تناؤ کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Regular exercise - releases stress hormones",
+        "Deep breathing and meditation",
+        "Talk to someone about problems",
+        "Warm bath before bed"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ ورزش — تناؤ کے ہارمون چھوڑتی ہے",
+        "گہری سانس اور مراقبہ کریں",
+        "اپنے مسائل کسی سے بیان کریں",
+        "سونے سے پہلے گرم غسل لیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain is severe, persistent, or if depression/anxiety is significant",
+      "warning_ur": "درد شدید، مستقل ہو یا ذہنی دباؤ یا اضطراب اہم ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Polymyalgia Rheumatica (Buzurgon ka Muscle Dard)",
+      "common_ur": "پولیمیالجیا ریوماٹیکا (بزرگوں کا مسل درد)",
+      "medical": "Polymyalgia Rheumatica",
+      "medical_ur": "پولیمیالجیا ریوماٹیکا"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Severe pain and stiffness in shoulders and upper back",
+      "Morning stiffness lasting more than 45 minutes",
+      "Both sides affected equally",
+      "Fatigue and weight loss",
+      "Affects people over 50"
+    ],
+    "symptoms_ur": [
+      "کندھوں اور اوپری پیٹھ میں شدید درد اور اکڑاہٹ",
+      "۴۵ منٹ سے زیادہ صبح کی اکڑاہٹ",
+      "دونوں طرف یکساں متاثر",
+      "تھکاوٹ اور وزن میں کمی",
+      "۵۰ سال سے زیادہ عمر کو متاثر کرتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Prednisolone",
+          "brandName": "Deltacortril, Wysolone",
+          "note": "Dramatic relief with low-dose steroid",
+          "note_ur": "کم خوراک سٹیرائیڈ سے نمایاں آرام"
+        },
+        {
+          "name": "Calcium + Vitamin D",
+          "brandName": "Caltrate, CalD",
+          "note": "Protects bones while on steroids",
+          "note_ur": "سٹیرائیڈ کے دوران ہڈیاں محفوظ رکھتا ہے"
+        },
+        {
+          "name": "Omeprazole",
+          "brandName": "Omez, Risek",
+          "note": "Protects stomach from steroid",
+          "note_ur": "سٹیرائیڈ سے معدہ محفوظ رکھتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Hot shower in morning",
+        "Gentle exercise as tolerated",
+        "Never stop steroids suddenly",
+        "Regular blood tests for monitoring"
+      ],
+      "homeCare_ur": [
+        "صبح گرم شاور لیں",
+        "برداشت کے مطابق ہلکی ورزش",
+        "سٹیرائیڈ کبھی اچانک بند نہ کریں",
+        "نگرانی کے لیے باقاعدہ خون کے ٹیسٹ"
+      ],
+      "seeDoctor": true,
+      "warning": "Requires rheumatologist. Responds dramatically to steroids - if not, reconsider diagnosis. Watch for giant cell arteritis",
+      "warning_ur": "ریوماٹولوجسٹ ضروری ہے۔ سٹیرائیڈ سے نمایاں بہتری — نہ ہو تو تشخیص پر غور کریں۔ جائنٹ سیل آرٹیرائٹس کے لیے نظر رکھیں"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Acne on Back (Peeth par Muhase)",
+      "common_ur": "پیٹھ پر مہاسے",
+      "medical": "Acne Vulgaris (Back)",
+      "medical_ur": "ایکنی ولگیرس (پیٹھ)"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pimples and blackheads on back",
+      "Painful cysts or nodules",
+      "Oily skin",
+      "Worsens with sweat and heat",
+      "Common in teenagers and young adults"
+    ],
+    "symptoms_ur": [
+      "پیٹھ پر مہاسے اور بلیک ہیڈز",
+      "دردناک سسٹ یا گانٹھیں",
+      "چکنی جلد",
+      "پسینے اور گرمی سے بڑھتا ہے",
+      "نوجوانوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Benzoyl peroxide wash",
+          "brandName": "Oxy wash, Benzac",
+          "note": "Kills acne bacteria",
+          "note_ur": "مہاسوں کے بیکٹیریا مارتا ہے"
+        },
+        {
+          "name": "Clindamycin lotion",
+          "brandName": "Dalacin T, Clindac",
+          "note": "Antibiotic for back acne",
+          "note_ur": "پیٹھ کے مہاسوں کے لیے اینٹی بائیوٹک"
+        },
+        {
+          "name": "Doxycycline",
+          "brandName": "Vibramycin, Doxy",
+          "note": "Oral antibiotic for severe cases",
+          "note_ur": "شدید حالات کے لیے زبانی اینٹی بائیوٹک"
+        }
+      ],
+      "homeCare": [
+        "Shower after sweating",
+        "Wear loose breathable cotton clothes",
+        "Don't pop pimples",
+        "Change bedsheets weekly"
+      ],
+      "homeCare_ur": [
+        "پسینے کے بعد غسل کریں",
+        "ڈھیلے سانس لینے والے سوتی کپڑے پہنیں",
+        "مہاسے نہ پھوڑیں",
+        "ہفتہ وار چادریں بدلیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See dermatologist if severe, leaving scars, or not improving. May need isotretinoin for severe cases",
+      "warning_ur": "شدید ہو، نشان چھوڑے یا بہتر نہ ہو تو جلد کے ڈاکٹر سے ملیں۔ شدید حالات میں Isotretinoin کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Lipoma (Charbi ki Gilthi)",
+      "common_ur": "لیپوما (چربی کی گلٹی)",
+      "medical": "Lipoma",
+      "medical_ur": "لیپوما"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Soft movable painless lump under skin",
+      "Slow growing",
+      "Usually on upper back or neck",
+      "No other symptoms",
+      "Benign - not cancer"
+    ],
+    "symptoms_ur": [
+      "جلد کے نیچے نرم ہلنے والی بے درد گلٹی",
+      "آہستہ آہستہ بڑھتی ہے",
+      "عموماً اوپری پیٹھ یا گردن پر",
+      "کوئی اور علامت نہیں",
+      "بے ضرر — کینسر نہیں"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "No medication needed",
+          "brandName": "Observation only",
+          "note": "Benign condition - not cancer",
+          "note_ur": "بے ضرر حالت — کینسر نہیں"
+        },
+        {
+          "name": "Surgical removal",
+          "brandName": "Excision",
+          "note": "If painful or cosmetically bothersome",
+          "note_ur": "دردناک ہو یا ظاہری طور پر پریشان کرے"
+        },
+        {
+          "name": "Liposuction",
+          "brandName": "Minimally invasive removal",
+          "note": "Alternative removal method",
+          "note_ur": "نکالنے کا متبادل طریقہ"
+        }
+      ],
+      "homeCare": [
+        "No treatment needed if not bothering",
+        "Monitor for size changes",
+        "Usually harmless",
+        "Can be removed for cosmetic reasons"
+      ],
+      "homeCare_ur": [
+        "تکلیف نہ دے تو علاج کی ضرورت نہیں",
+        "سائز میں تبدیلی دیکھیں",
+        "زیادہ تر بے ضرر ہوتی ہے",
+        "ظاہری وجوہات کے لیے نکلوائی جا سکتی ہے"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if rapidly growing, painful, or to confirm it is not something serious",
+      "warning_ur": "تیزی سے بڑھے، دردناک ہو یا کچھ سنگین نہ ہونے کی تصدیق کے لیے ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Burn Injury (Jalna)",
+      "common_ur": "جلنا (جھلسنا)",
+      "medical": "Thermal / Chemical Burn",
+      "medical_ur": "تھرمل / کیمیکل جلنا"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Red painful skin (1st degree)",
+      "Blisters (2nd degree)",
+      "White or charred skin (3rd degree)",
+      "Swelling and pain",
+      "Common from hot water or cooking accidents"
+    ],
+    "symptoms_ur": [
+      "سرخ دردناک جلد (پہلا درجہ)",
+      "چھالے (دوسرا درجہ)",
+      "سفید یا جلی کالی جلد (تیسرا درجہ)",
+      "سوجن اور درد",
+      "گرم پانی یا کھانا پکانے کے حادثات سے عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Silver Sulfadiazine",
+          "brandName": "Silvex, Flamazine",
+          "note": "Antibiotic cream for burns",
+          "note_ur": "جلنے کے لیے اینٹی بائیوٹک کریم"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen",
+          "note": "Pain and inflammation",
+          "note_ur": "درد اور سوزش"
+        },
+        {
+          "name": "Tetanus toxoid",
+          "brandName": "TT injection",
+          "note": "If not vaccinated recently",
+          "note_ur": "حال ہی میں ویکسین نہ لگی ہو تو"
+        }
+      ],
+      "homeCare": [
+        "Cool burn with cool water for 10-15 minutes",
+        "Do NOT apply ghee, toothpaste or ice",
+        "Cover with clean cloth",
+        "Do NOT break blisters"
+      ],
+      "homeCare_ur": [
+        "۱۰ سے ۱۵ منٹ ٹھنڈے پانی سے ٹھنڈا کریں",
+        "گھی، ٹوتھ پیسٹ یا برف بالکل نہ لگائیں",
+        "صاف کپڑے سے ڈھانپیں",
+        "چھالے بالکل نہ پھوڑیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Go to emergency if large area burned, 3rd degree, face involved, or if child or elderly person",
+      "warning_ur": "بڑا حصہ جلے، تیسرے درجے کا جلنا، چہرہ متاثر ہو یا بچہ یا بزرگ ہو تو ایمرجنسی جائیں"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Sunburn (Dhoop se Jalna)",
+      "common_ur": "دھوپ سے جلنا (سن برن)",
+      "medical": "Sunburn",
+      "medical_ur": "سن برن"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Red painful skin on back after sun exposure",
+      "Warm to touch",
+      "Peeling after 2-3 days",
+      "Blisters in severe cases",
+      "Common in summer especially May-June in Pakistan"
+    ],
+    "symptoms_ur": [
+      "دھوپ میں رہنے کے بعد پیٹھ پر سرخ دردناک جلد",
+      "چھونے پر گرم",
+      "۲ سے ۳ دن بعد چھلکے اترنا",
+      "شدید حالات میں چھالے",
+      "پاکستان میں خاص طور پر مئی سے جون گرمی میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Aloe vera gel",
+          "brandName": "Pure aloe gel",
+          "note": "Soothes sunburned skin",
+          "note_ur": "جلی ہوئی جلد کو آرام دیتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "For pain relief",
+          "note_ur": "درد کم کرنے کے لیے"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Apply cool wet cloth on affected area",
+        "Use aloe vera or moisturizing lotion",
+        "Drink plenty of water",
+        "Stay out of sun until healed"
+      ],
+      "homeCare_ur": [
+        "متاثرہ جگہ پر ٹھنڈا گیلا کپڑا لگائیں",
+        "ایلوویرا یا موئسچرائزنگ لوشن لگائیں",
+        "خوب پانی پیئیں",
+        "ٹھیک ہونے تک دھوپ سے دور رہیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if severe blistering, fever, or covering large body area. Prevention: wear sunscreen SPF 30+ and cover skin",
+      "warning_ur": "شدید چھالے، بخار ہو یا بڑا حصہ متاثر ہو تو ڈاکٹر سے ملیں۔ بچاؤ: SPF 30+ سن اسکرین لگائیں اور جلد ڈھانپیں"
+    }
+  },
+  {
+    "bodyPart": "Upper Back",
+    "disease": {
+      "common": "Work-Related Pain (Kaam se Dard)",
+      "common_ur": "کام سے پیٹھ کا درد (پیشہ ورانہ درد)",
+      "medical": "Occupational Back Pain",
+      "medical_ur": "پیشہ ورانہ پیٹھ درد"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Back pain related to work activities",
+      "Worse at end of work day",
+      "Stiffness after sitting or standing",
+      "Affects ability to work",
+      "Common in drivers, construction workers, tailors"
+    ],
+    "symptoms_ur": [
+      "کام کی سرگرمیوں سے پیٹھ درد",
+      "کام کے دن کے آخر میں بدتر",
+      "بیٹھنے یا کھڑے ہونے کے بعد اکڑاہٹ",
+      "کام کرنے کی صلاحیت متاثر",
+      "ڈرائیوروں، تعمیراتی مزدوروں اور درزیوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد کم کرتا ہے"
+        },
+        {
+          "name": "Muscle Relaxants",
+          "brandName": "Myoril, Norflex",
+          "note": "For muscle spasm",
+          "note_ur": "مسل کی اینٹھن کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Take regular breaks from work",
+        "Improve workstation ergonomics",
+        "Strengthening exercises for back",
+        "Warm oil massage at night"
+      ],
+      "homeCare_ur": [
+        "کام سے باقاعدہ وقفہ لیں",
+        "کام کی جگہ کو ergonomic بنائیں",
+        "پیٹھ مضبوط کرنے کی مشقیں کریں",
+        "رات کو گرم تیل سے مالش کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if not improving. May need physiotherapy or workplace modification. Document for compensation claim",
+      "warning_ur": "بہتر نہ ہو تو ڈاکٹر سے ملیں۔ فزیوتھراپی یا کام کی جگہ تبدیلی کی ضرورت ہو سکتی ہے۔ معاوضے کے دعوے کے لیے ریکارڈ رکھیں"
+    }
+  }
+]

@@ -1,0 +1,1924 @@
+[
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Muscle Cramp (Taang mein Maror)",
+      "common_ur": "پٹھوں کی اینٹھن (ٹانگ میں مروڑ)",
+      "medical": "Muscle Cramp / Charley Horse",
+      "medical_ur": "مسل کرامپ / چارلی ہارس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Sudden painful muscle contraction",
+      "Hard lump of muscle tissue",
+      "Usually in calf muscle",
+      "Often occurs at night",
+      "Common in hot weather due to dehydration and electrolyte loss"
+    ],
+    "symptoms_ur": [
+      "اچانک درد ناک پٹھوں کا سکڑنا",
+      "پٹھوں کے ٹشو کی سخت گانٹھ",
+      "عموماً پنڈلی کے پٹھے میں",
+      "اکثر رات کو ہوتا ہے",
+      "گرم موسم میں پانی کی کمی اور الیکٹرولائٹ نقصان سے عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Calcium supplements",
+          "brandName": "Caltrate, CalD",
+          "note": "Prevents muscle cramps",
+          "note_ur": "پٹھوں کی اینٹھن سے بچاتا ہے"
+        },
+        {
+          "name": "Magnesium",
+          "brandName": "Magnesium tablets",
+          "note": "Helps with muscle relaxation",
+          "note_ur": "پٹھوں کو ڈھیلا کرنے میں مدد"
+        },
+        {
+          "name": "Potassium supplements",
+          "brandName": "K-Tab, Potassium",
+          "note": "For electrolyte balance",
+          "note_ur": "الیکٹرولائٹ توازن کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Stretch and massage cramping muscle",
+        "Apply heat to tight muscle",
+        "Drink plenty of water especially in summer",
+        "Eat bananas, dates for potassium"
+      ],
+      "homeCare_ur": [
+        "اینٹھے ہوئے پٹھے کو کھینچیں اور مالش کریں",
+        "کڑے پٹھے پر گرمائش لگائیں",
+        "خاص طور پر گرمیوں میں خوب پانی پیئں",
+        "پوٹاشیم کے لیے کیلے اور کھجور کھائیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if cramps are very frequent, severe, or interfere with sleep regularly",
+      "warning_ur": "اینٹھن بہت بار بار آئے، شدید ہو یا باقاعدگی سے نیند خراب کرے تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Varicose Veins (Nasein Phoolna)",
+      "common_ur": "ویریکوز وینز (نسیں پھولنا)",
+      "medical": "Varicose Veins",
+      "medical_ur": "ویریکوز وینز"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Enlarged twisted veins visible under skin",
+      "Aching pain in legs",
+      "Heavy feeling in legs",
+      "Swelling in ankles",
+      "Common in teachers, security guards, shopkeepers"
+    ],
+    "symptoms_ur": [
+      "جلد کے نیچے بڑی اور ٹیڑھی نسیں نظر آتی ہیں",
+      "ٹانگوں میں درد",
+      "ٹانگوں میں بھاری پن",
+      "ٹخنوں میں سوجن",
+      "اساتذہ، سیکیورٹی گارڈز اور دکانداروں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Diosmin",
+          "brandName": "Daflon, Venosmin",
+          "note": "Improves vein strength and circulation",
+          "note_ur": "نسوں کی مضبوطی اور گردش بہتر کرتا ہے"
+        },
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin",
+          "note": "Low dose to prevent clots",
+          "note_ur": "لوتھڑے روکنے کے لیے کم مقدار"
+        },
+        {
+          "name": "Compression stockings",
+          "brandName": "Medical grade stockings",
+          "note": "Most important treatment",
+          "note_ur": "سب سے اہم علاج"
+        }
+      ],
+      "homeCare": [
+        "Wear compression stockings daily",
+        "Elevate legs when resting",
+        "Regular walking and exercise",
+        "Avoid standing for long periods"
+      ],
+      "homeCare_ur": [
+        "روزانہ کمپریشن موزے پہنیں",
+        "آرام کے وقت ٹانگیں اوپر رکھیں",
+        "باقاعدہ چلنا اور ورزش",
+        "لمبے عرصے کھڑے رہنے سے پرہیز"
+      ],
+      "seeDoctor": true,
+      "warning": "See vascular surgeon if painful, ulcers develop, or for cosmetic treatment. Severe cases may need surgery or laser",
+      "warning_ur": "درد ہو، زخم بن جائے یا خوبصورتی کے علاج کے لیے ویسکولر سرجن سے ملیں۔ شدید حالات میں آپریشن یا لیزر کی ضرورت"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Fracture (Haddi Tootna)",
+      "common_ur": "فریکچر (ہڈی ٹوٹنا)",
+      "medical": "Bone Fracture",
+      "medical_ur": "ہڈی کا فریکچر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe pain at injury site",
+      "Unable to bear weight on leg",
+      "Visible deformity or swelling",
+      "Bruising",
+      "Very common in motorcycle accidents on roads"
+    ],
+    "symptoms_ur": [
+      "چوٹ کی جگہ شدید درد",
+      "ٹانگ پر وزن ڈالنے سے قاصر",
+      "واضح بگاڑ یا سوجن",
+      "نیل",
+      "سڑکوں پر موٹر سائیکل حادثات میں بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Tramadol",
+          "brandName": "Tramal, Contramal",
+          "note": "Strong pain relief",
+          "note_ur": "طاقتور درد کشا"
+        },
+        {
+          "name": "Diclofenac",
+          "brandName": "Voltaren injection",
+          "note": "Pain and inflammation",
+          "note_ur": "درد اور سوزش کے لیے"
+        },
+        {
+          "name": "Calcium and Vitamin D",
+          "brandName": "Caltrate, CalD",
+          "note": "Aids bone healing",
+          "note_ur": "ہڈی کی شفایابی میں مدد"
+        }
+      ],
+      "homeCare": [
+        "Immobilize leg immediately",
+        "Do not try to walk on it",
+        "Apply ice if no open wound",
+        "Go to emergency for X-ray and casting"
+      ],
+      "homeCare_ur": [
+        "فوری طور پر ٹانگ کو ساکت کریں",
+        "اس پر چلنے کی کوشش نہ کریں",
+        "کھلا زخم نہ ہو تو برف لگائیں",
+        "ایکس ریز اور پلستر کے لیے ایمرجنسی جائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Go to emergency immediately. Do not move broken leg. If bone pierces skin, cover with clean cloth",
+      "warning_ur": "فوری ضروری — فوری ایمرجنسی جائیں۔ ٹوٹی ٹانگ کو نہ ہلائیں۔ ہڈی جلد سے باہر نکلے تو صاف کپڑے سے ڈھانپیں"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Deep Vein Thrombosis (Nas mein Khoon ka Thakka)",
+      "common_ur": "ڈیپ وین تھرومبوسس (نس میں خون کا لوتھڑا)",
+      "medical": "Deep Vein Thrombosis (DVT)",
+      "medical_ur": "ڈیپ وین تھرومبوسس (ڈی وی ٹی)"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Swelling in one leg",
+      "Pain or tenderness in calf",
+      "Warmth and redness",
+      "Leg feels heavy",
+      "Risk after long bus journeys, Hajj/Umrah flights"
+    ],
+    "symptoms_ur": [
+      "ایک ٹانگ میں سوجن",
+      "پنڈلی میں درد یا چھونے سے تکلیف",
+      "گرمائش اور سرخی",
+      "ٹانگ بھاری محسوس ہوتی ہے",
+      "لمبے بس سفر اور حج/عمرہ پروازوں کے بعد خطرہ"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Heparin",
+          "brandName": "Clexane, Lovenox",
+          "note": "Injectable blood thinner - hospital use",
+          "note_ur": "انجیکشن والا خون پتلا کرنے والا — ہسپتال میں استعمال"
+        },
+        {
+          "name": "Warfarin",
+          "brandName": "Coumadin, Warf",
+          "note": "Oral blood thinner for long-term",
+          "note_ur": "طویل مدتی زبانی خون پتلا کرنے والا"
+        },
+        {
+          "name": "Rivaroxaban",
+          "brandName": "Xarelto",
+          "note": "Newer oral anticoagulant",
+          "note_ur": "نیا زبانی اینٹی کوایگولنٹ"
+        }
+      ],
+      "homeCare": [
+        "Keep leg elevated",
+        "Do not massage the leg",
+        "Wear compression stockings as advised",
+        "Gentle walking as directed by doctor"
+      ],
+      "homeCare_ur": [
+        "ٹانگ اوپر رکھیں",
+        "ٹانگ کی مالش نہ کریں",
+        "ہدایت کے مطابق کمپریشن موزے پہنیں",
+        "ڈاکٹر کی ہدایت پر نرم چلنا"
+      ],
+      "seeDoctor": true,
+      "warning": "LIFE-THREATENING - Can cause pulmonary embolism if clot breaks off. Go to emergency immediately",
+      "warning_ur": "جان لیوا — لوتھڑا ٹوٹے تو پھیپھڑوں کی نالی بند ہو سکتی ہے۔ فوری ایمرجنسی جائیں"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Cellulitis (Chamri ki Gehri Soojan)",
+      "common_ur": "سیلولائٹس (جلد کی گہری سوزش)",
+      "medical": "Cellulitis",
+      "medical_ur": "سیلولائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Red, swollen, warm area on leg",
+      "Pain and tenderness",
+      "Fever and chills",
+      "Red streaks spreading upward",
+      "Common after cuts, mosquito bites in summer"
+    ],
+    "symptoms_ur": [
+      "ٹانگ پر سرخ، سوجا اور گرم حصہ",
+      "درد اور چھونے سے تکلیف",
+      "بخار اور کپکپی",
+      "اوپر کی طرف پھیلتی سرخ لکیریں",
+      "گرمیوں میں کٹ یا مچھر کے کاٹنے کے بعد عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Cephalexin",
+          "brandName": "Keflex, Ceporex",
+          "note": "First-line oral antibiotic",
+          "note_ur": "پہلی لائن زبانی اینٹی بائیوٹک"
+        },
+        {
+          "name": "Cloxacillin",
+          "brandName": "Cloxacillin",
+          "note": "Alternative antibiotic",
+          "note_ur": "متبادل اینٹی بائیوٹک"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "For fever and pain",
+          "note_ur": "بخار اور درد کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Keep leg elevated",
+        "Mark edges of redness to monitor spread",
+        "Complete full antibiotic course",
+        "Keep area clean and dry"
+      ],
+      "homeCare_ur": [
+        "ٹانگ اوپر رکھیں",
+        "پھیلاؤ دیکھنے کے لیے سرخی کی حدود نشان لگائیں",
+        "اینٹی بائیوٹک کا پورا کورس مکمل کریں",
+        "جگہ صاف اور خشک رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor immediately if spreading rapidly, high fever, or red streaks. Severe cases need IV antibiotics",
+      "warning_ur": "تیزی سے پھیلے، تیز بخار ہو یا سرخ لکیریں ہوں تو فوری ڈاکٹر سے ملیں۔ شدید حالات میں نس کے ذریعے اینٹی بائیوٹک"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Diabetic Foot (Sugar ke Mareez ka Paon)",
+      "common_ur": "ذیابیطس کا پاؤں (شوگر کے مریض کا پاؤں)",
+      "medical": "Diabetic Foot Ulcer",
+      "medical_ur": "ڈائیبیٹک فٹ السر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Slow-healing wounds on foot",
+      "Numbness or tingling",
+      "Loss of sensation in feet",
+      "Changes in skin color",
+      "Major cause of amputations in Pakistan"
+    ],
+    "symptoms_ur": [
+      "پاؤں پر آہستہ بھرنے والے زخم",
+      "سن پن یا جھنجھناہٹ",
+      "پاؤں میں احساس کا ختم ہونا",
+      "جلد کے رنگ میں تبدیلی",
+      "پاکستان میں اعضا کاٹنے کی بڑی وجہ"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Antibiotics",
+          "brandName": "Augmentin, Ciprofloxacin",
+          "note": "For infected wounds",
+          "note_ur": "متاثرہ زخموں کے لیے"
+        },
+        {
+          "name": "Insulin/Diabetes control",
+          "brandName": "Various",
+          "note": "Strict blood sugar control essential",
+          "note_ur": "خون میں شکر کا سخت کنٹرول ضروری"
+        },
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin",
+          "note": "Improves blood circulation",
+          "note_ur": "خون کی گردش بہتر کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Check feet daily for cuts or wounds",
+        "Keep feet clean and dry",
+        "Never walk barefoot - even at home",
+        "Wear proper fitting shoes with socks always"
+      ],
+      "homeCare_ur": [
+        "روزانہ پاؤں کٹ یا زخم کے لیے چیک کریں",
+        "پاؤں صاف اور خشک رکھیں",
+        "کبھی ننگے پاؤں نہ چلیں — گھر میں بھی نہیں",
+        "ہمیشہ موزوں کے ساتھ صحیح فٹ جوتے پہنیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Any foot wound in diabetic needs immediate care. Can lead to gangrene and amputation. See diabetic foot clinic immediately",
+      "warning_ur": "فوری ضروری — ذیابیطس کے مریض کے پاؤں کا کوئی بھی زخم فوری توجہ چاہتا ہے۔ گینگرین اور اعضا کٹنا ہو سکتا ہے۔ فوری ذیابیطس فٹ کلینک جائیں"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Sciatica (Kamar se Taang mein Dard)",
+      "common_ur": "سائیٹیکا (کمر سے ٹانگ میں درد)",
+      "medical": "Sciatica / Sciatic Nerve Pain",
+      "medical_ur": "سائیٹیکا / سائیٹک اعصابی درد"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain radiating from lower back to leg",
+      "Sharp shooting pain down leg",
+      "Numbness or tingling in leg",
+      "Weakness in leg",
+      "Common in drivers, people sitting long hours"
+    ],
+    "symptoms_ur": [
+      "کمر سے ٹانگ تک اترتا درد",
+      "ٹانگ میں تیز چھبن کا درد",
+      "ٹانگ میں سن پن یا جھنجھناہٹ",
+      "ٹانگ میں کمزوری",
+      "ڈرائیوروں اور لمبے وقت بیٹھنے والوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Nerve pain medication",
+          "note_ur": "اعصابی درد کی دوا"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Pregabalin",
+          "brandName": "Lyrica, Pregabalin",
+          "note": "Alternative nerve pain treatment",
+          "note_ur": "اعصابی درد کا متبادل علاج"
+        }
+      ],
+      "homeCare": [
+        "Apply heat or ice to lower back",
+        "Gentle stretching exercises",
+        "Avoid prolonged sitting",
+        "Sleep on side with pillow between knees"
+      ],
+      "homeCare_ur": [
+        "کمر کے نچلے حصے پر گرمائش یا برف",
+        "نرم کھنچاؤ کی مشقیں",
+        "لمبے عرصے بیٹھنے سے پرہیز",
+        "گھٹنوں کے درمیان تکیہ رکھ کر پہلو پر سوئیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if severe pain, loss of bladder control, or progressive weakness. May need MRI and physiotherapy",
+      "warning_ur": "شدید درد، پیشاب پر قابو نہ رہے یا کمزوری بڑھے تو ڈاکٹر سے ملیں۔ ایم آر آئی اور فزیوتھیراپی کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Arthritis (Jor ka Dard)",
+      "common_ur": "گٹھیا (جوڑ کا درد)",
+      "medical": "Knee Osteoarthritis",
+      "medical_ur": "گھٹنے کا آسٹیو آرتھرائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Knee pain and stiffness",
+      "Swelling in knee",
+      "Pain worsens with walking or stairs",
+      "Grinding sensation in knee",
+      "Common in overweight, elderly, laborers"
+    ],
+    "symptoms_ur": [
+      "گھٹنے میں درد اور اکڑاہٹ",
+      "گھٹنے میں سوجن",
+      "چلنے یا سیڑھیوں سے درد بڑھتا ہے",
+      "گھٹنے میں رگڑنے کا احساس",
+      "موٹے، بزرگ اور مزدوروں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Pain and inflammation relief",
+          "note_ur": "درد اور سوزش سے آرام"
+        },
+        {
+          "name": "Glucosamine",
+          "brandName": "Glucosamine tablets",
+          "note": "Joint health supplement",
+          "note_ur": "جوڑوں کی صحت کا سپلیمنٹ"
+        },
+        {
+          "name": "Intra-articular injection",
+          "brandName": "Hyaluronic acid, Steroids",
+          "note": "Injected into knee joint by doctor",
+          "note_ur": "ڈاکٹر کے ذریعے گھٹنے کے جوڑ میں انجیکشن"
+        }
+      ],
+      "homeCare": [
+        "Lose weight if overweight",
+        "Regular low-impact exercise (swimming, cycling)",
+        "Use walking stick if needed",
+        "Apply heat or cold as needed"
+      ],
+      "homeCare_ur": [
+        "زیادہ وزن ہو تو کم کریں",
+        "باقاعدگی سے کم اثر والی ورزش (تیراکی، سائیکل)",
+        "ضرورت ہو تو چھڑی استعمال کریں",
+        "ضرورت کے مطابق گرمائش یا سرد لگائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic doctor. Severe cases may need knee replacement surgery",
+      "warning_ur": "آرتھوپیڈک ڈاکٹر سے ملیں۔ شدید حالات میں گھٹنے کی تبدیلی کا آپریشن ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Athlete's Foot (Paon ki Fungus)",
+      "common_ur": "پاؤں کی پھپھوندی (ایتھلیٹس فٹ)",
+      "medical": "Tinea Pedis",
+      "medical_ur": "ٹینیا پیڈس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Itching between toes",
+      "Burning sensation",
+      "Cracked peeling skin",
+      "Bad odor",
+      "Very common in monsoon season with closed shoes"
+    ],
+    "symptoms_ur": [
+      "انگلیوں کے درمیان خارش",
+      "جلن کا احساس",
+      "پھٹی اور اترتی جلد",
+      "بد بو",
+      "مون سون میں بند جوتوں کے ساتھ بہت عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Clotrimazole cream",
+          "brandName": "Candid, Canesten",
+          "note": "Antifungal cream - apply twice daily",
+          "note_ur": "پھپھوندی مخالف کریم — دن میں دو بار لگائیں"
+        },
+        {
+          "name": "Terbinafine cream",
+          "brandName": "Lamisil, Terbinex",
+          "note": "Alternative antifungal",
+          "note_ur": "متبادل پھپھوندی مخالف"
+        },
+        {
+          "name": "Miconazole powder",
+          "brandName": "Daktarin powder",
+          "note": "Keep feet dry",
+          "note_ur": "پاؤں خشک رکھتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Keep feet clean and dry",
+        "Change socks daily",
+        "Wear open sandals when possible",
+        "Don't share towels or shoes"
+      ],
+      "homeCare_ur": [
+        "پاؤں صاف اور خشک رکھیں",
+        "روزانہ موزے بدلیں",
+        "ممکن ہو تو کھلے چپل پہنیں",
+        "تولیہ یا جوتے شیئر نہ کریں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if not improving in 2 weeks, spreading, or if diabetic",
+      "warning_ur": "دو ہفتوں میں بہتری نہ ہو، پھیلے یا ذیابیطس ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Plantar Fasciitis (Eri ki Haddi ka Dard)",
+      "common_ur": "پلانٹر فاشائٹس (ایڑی کا درد)",
+      "medical": "Plantar Fasciitis",
+      "medical_ur": "پلانٹر فاشائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sharp heel pain especially first steps in morning",
+      "Pain after standing long time",
+      "Pain worsens after exercise",
+      "Tenderness at bottom of heel",
+      "Common in security guards, teachers, shopkeepers"
+    ],
+    "symptoms_ur": [
+      "خاص طور پر صبح پہلے قدموں میں تیز ایڑی کا درد",
+      "لمبے عرصے کھڑا رہنے کے بعد درد",
+      "ورزش کے بعد درد بڑھتا ہے",
+      "ایڑی کے نیچے چھونے سے تکلیف",
+      "سیکیورٹی گارڈز، اساتذہ اور دکانداروں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation and pain",
+          "note_ur": "سوزش اور درد کم کرتا ہے"
+        },
+        {
+          "name": "Steroid injection",
+          "brandName": "Kenacort injection",
+          "note": "For severe cases by doctor",
+          "note_ur": "شدید حالات میں ڈاکٹر کے ذریعے"
+        },
+        {
+          "name": "Shoe inserts",
+          "brandName": "Heel cups, arch supports",
+          "note": "Most important treatment",
+          "note_ur": "سب سے اہم علاج"
+        }
+      ],
+      "homeCare": [
+        "Stretch calf muscles regularly",
+        "Ice bottle roll under foot",
+        "Wear supportive shoes with cushioning",
+        "Avoid walking barefoot on hard floors"
+      ],
+      "homeCare_ur": [
+        "باقاعدگی سے پنڈلی کے پٹھوں کو کھینچیں",
+        "برف کی بوتل پاؤں کے نیچے رولنگ کریں",
+        "گدیدار سہارے والے جوتے پہنیں",
+        "سخت فرش پر ننگے پاؤں چلنے سے پرہیز"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if pain persists more than 6 weeks. May need physiotherapy or special orthotics",
+      "warning_ur": "چھ ہفتوں سے زیادہ درد رہے تو ڈاکٹر سے ملیں۔ فزیوتھیراپی یا خاص آرتھوٹکس کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Gout (Jor mein Uric Acid)",
+      "common_ur": "گاؤٹ (جوڑ میں یورک ایسڈ)",
+      "medical": "Gout Arthritis",
+      "medical_ur": "گاؤٹ آرتھرائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Sudden severe pain in big toe",
+      "Joint red, swollen, hot",
+      "Cannot touch or move toe",
+      "Attacks often at night",
+      "Common in men who eat meat, kebabs, nihari"
+    ],
+    "symptoms_ur": [
+      "انگوٹھے میں اچانک شدید درد",
+      "جوڑ سرخ، سوجا اور گرم",
+      "انگوٹھا چھو یا ہلا نہیں سکتے",
+      "اکثر رات کو حملہ",
+      "گوشت، کباب اور نہاری کھانے والے مردوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Indomethacin",
+          "brandName": "Indocap, Indocin",
+          "note": "Fast relief for acute gout attack",
+          "note_ur": "شدید گاؤٹ حملے میں جلدی آرام"
+        },
+        {
+          "name": "Colchicine",
+          "brandName": "Colchicine",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Allopurinol",
+          "brandName": "Zyloric, Allopurinol",
+          "note": "Prevents future attacks - long-term",
+          "note_ur": "آئندہ حملوں سے بچاتا ہے — طویل مدتی"
+        }
+      ],
+      "homeCare": [
+        "Avoid red meat, organ meats (kaleji, gurda)",
+        "Drink 8-10 glasses water daily",
+        "Avoid alcohol especially beer",
+        "Lose weight gradually"
+      ],
+      "homeCare_ur": [
+        "سرخ گوشت اور آنتوں (کلیجی، گردہ) سے پرہیز",
+        "روزانہ آٹھ سے دس گلاس پانی پیئں",
+        "شراب خاص طور پر بیئر سے پرہیز",
+        "آہستہ آہستہ وزن کم کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for blood test (uric acid). Untreated gout causes permanent joint damage",
+      "warning_ur": "یورک ایسڈ خون ٹیسٹ کے لیے ڈاکٹر سے ملیں۔ علاج نہ ہو تو گاؤٹ جوڑوں کو مستقل نقصان پہنچاتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Sprain (Moch)",
+      "common_ur": "موچ",
+      "medical": "Ankle Sprain",
+      "medical_ur": "ٹخنے کی موچ"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain and swelling in ankle",
+      "Bruising",
+      "Difficulty walking",
+      "Ankle feels unstable",
+      "Common from potholes, uneven roads"
+    ],
+    "symptoms_ur": [
+      "ٹخنے میں درد اور سوجن",
+      "نیل",
+      "چلنے میں دشواری",
+      "ٹخنہ کمزور محسوس ہوتا ہے",
+      "گڑھوں اور ناہموار سڑکوں سے عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and swelling",
+          "note_ur": "درد اور سوجن کم کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "For pain relief",
+          "note_ur": "درد سے آرام"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel",
+          "note": "Apply on ankle",
+          "note_ur": "ٹخنے پر لگائیں"
+        }
+      ],
+      "homeCare": [
+        "RICE: Rest, Ice, Compression, Elevation",
+        "Ice for 20 minutes every 2-3 hours first 48 hours",
+        "Use elastic bandage for compression",
+        "Elevate leg above heart level"
+      ],
+      "homeCare_ur": [
+        "آرائس: آرام، برف، دباؤ، اونچا رکھنا",
+        "پہلے اڑتالیس گھنٹے ہر دو تین گھنٹے بیس منٹ برف",
+        "دباؤ کے لیے لچکدار پٹی استعمال کریں",
+        "ٹانگ دل کی سطح سے اوپر رکھیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if unable to walk, severe swelling, or no improvement in 3 days. May need X-ray to rule out fracture",
+      "warning_ur": "چل نہ سکیں، شدید سوجن ہو یا تین دن میں بہتری نہ ہو تو ڈاکٹر سے ملیں۔ فریکچر رد کرنے کے لیے ایکس ریز ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Peripheral Artery Disease (Nas ki Tangi)",
+      "common_ur": "پیریفیرل آرٹری ڈیزیز (نس کی تنگی)",
+      "medical": "Peripheral Arterial Disease (PAD)",
+      "medical_ur": "پیریفیرل آرٹیریل ڈیزیز (پی اے ڈی)"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Leg pain when walking (claudication)",
+      "Pain relieved by rest",
+      "Leg feels cold",
+      "Weak pulse in foot",
+      "Epidemic in Pakistani diabetics and smokers"
+    ],
+    "symptoms_ur": [
+      "چلنے پر ٹانگ میں درد (کلاڈیکیشن)",
+      "آرام سے درد ٹھیک ہوتا ہے",
+      "ٹانگ ٹھنڈی محسوس ہوتی ہے",
+      "پاؤں میں کمزور نبض",
+      "پاکستانی ذیابیطس اور تمباکو نوش افراد میں وباء کی طرح"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Aspirin",
+          "brandName": "Disprin",
+          "note": "Blood thinner to prevent clots",
+          "note_ur": "لوتھڑے روکنے کے لیے خون پتلا کرنے والا"
+        },
+        {
+          "name": "Clopidogrel",
+          "brandName": "Plavix, Clopilet",
+          "note": "Additional blood thinner",
+          "note_ur": "اضافی خون پتلا کرنے والا"
+        },
+        {
+          "name": "Atorvastatin",
+          "brandName": "Lipitor, Atorva",
+          "note": "Cholesterol control",
+          "note_ur": "کولیسٹرول کنٹرول"
+        }
+      ],
+      "homeCare": [
+        "Quit smoking immediately - most important",
+        "Walk regularly despite pain",
+        "Control diabetes and blood pressure strictly",
+        "Keep feet warm and protected"
+      ],
+      "homeCare_ur": [
+        "فوری سگریٹ نوشی چھوڑیں — سب سے اہم",
+        "درد کے باوجود باقاعدگی سے چلیں",
+        "ذیابیطس اور بلڈ پریشر سختی سے کنٹرول کریں",
+        "پاؤں گرم اور محفوظ رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "SERIOUS - Requires vascular surgeon. May need angioplasty or bypass surgery. Can lead to gangrene and amputation",
+      "warning_ur": "سنگین — ویسکولر سرجن کی ضرورت۔ اینجیوپلاسٹی یا بائی پاس آپریشن ہو سکتا ہے۔ گینگرین اور اعضا کٹنا ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Restless Leg Syndrome (Taangon mein Bechaini)",
+      "common_ur": "ریسٹ لیس لیگ سنڈروم (ٹانگوں میں بے چینی)",
+      "medical": "Restless Leg Syndrome (RLS)",
+      "medical_ur": "ریسٹ لیس لیگ سنڈروم (آر ایل ایس)"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Unpleasant sensations in legs",
+      "Urge to move legs",
+      "Symptoms worse at rest and night",
+      "Movement temporarily relieves discomfort",
+      "Severely affects sleep quality"
+    ],
+    "symptoms_ur": [
+      "ٹانگوں میں ناخوشگوار احساسات",
+      "ٹانگیں ہلانے کی خواہش",
+      "آرام اور رات کو علامات بڑھتی ہیں",
+      "حرکت سے عارضی آرام",
+      "نیند کو بری طرح متاثر کرتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Pramipexole",
+          "brandName": "Mirapex",
+          "note": "Dopamine agonist for RLS",
+          "note_ur": "آر ایل ایس کے لیے ڈوپامین ایگونسٹ"
+        },
+        {
+          "name": "Gabapentin",
+          "brandName": "Neurontin, Gabica",
+          "note": "Nerve medication that helps RLS",
+          "note_ur": "اعصابی دوا جو آر ایل ایس میں مدد کرتی ہے"
+        },
+        {
+          "name": "Iron supplements",
+          "brandName": "Ferrous sulfate, Ferobin",
+          "note": "If iron deficiency present",
+          "note_ur": "آئرن کی کمی ہو تو"
+        }
+      ],
+      "homeCare": [
+        "Regular exercise but not before bed",
+        "Leg massage and stretching",
+        "Avoid caffeine and tea",
+        "Maintain regular sleep schedule"
+      ],
+      "homeCare_ur": [
+        "باقاعدہ ورزش لیکن سونے سے پہلے نہیں",
+        "ٹانگوں کی مالش اور کھنچاؤ",
+        "کیفین اور چائے سے پرہیز",
+        "باقاعدہ نیند کا شیڈول برقرار رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor for iron level check and proper diagnosis. Can significantly affect quality of life",
+      "warning_ur": "آئرن کی سطح جانچنے اور درست تشخیص کے لیے ڈاکٹر سے ملیں۔ معیار زندگی پر بڑا اثر ڈال سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Shin Splints (Pindli ka Dard)",
+      "common_ur": "شن اسپلنٹس (پنڈلی کا درد)",
+      "medical": "Medial Tibial Stress Syndrome",
+      "medical_ur": "میڈیل ٹیبیل اسٹریس سنڈروم"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain along shin bone",
+      "Tenderness when touching shin",
+      "Mild swelling",
+      "Pain during and after exercise",
+      "Common in army recruits, athletes, runners"
+    ],
+    "symptoms_ur": [
+      "پنڈلی کی ہڈی کے ساتھ درد",
+      "پنڈلی چھونے سے تکلیف",
+      "ہلکی سوجن",
+      "ورزش کے دوران اور بعد میں درد",
+      "فوجی بھرتیوں، کھلاڑیوں اور دوڑنے والوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and inflammation",
+          "note_ur": "درد اور سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد سے آرام"
+        },
+        {
+          "name": "Ice therapy",
+          "brandName": "Cold compress",
+          "note": "Most effective treatment",
+          "note_ur": "سب سے مؤثر علاج"
+        }
+      ],
+      "homeCare": [
+        "Rest from running and high-impact activities",
+        "Ice shin for 15-20 minutes after activity",
+        "Wear proper running shoes",
+        "Gradually increase activity level"
+      ],
+      "homeCare_ur": [
+        "دوڑنے اور زیادہ اثر والی سرگرمیوں سے آرام",
+        "سرگرمی کے بعد پندرہ سے بیس منٹ پنڈلی پر برف",
+        "صحیح دوڑنے کے جوتے پہنیں",
+        "سرگرمی کی سطح آہستہ آہستہ بڑھائیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if pain is severe or persists more than 2 weeks. May need X-ray to rule out stress fracture",
+      "warning_ur": "شدید درد ہو یا دو ہفتوں سے زیادہ رہے تو ڈاکٹر سے ملیں۔ اسٹریس فریکچر رد کرنے کے لیے ایکس ریز ہو سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Achilles Tendonitis (Eri ki Naas ki Soojan)",
+      "common_ur": "اکیلیز ٹینڈونائٹس (ایڑی کی نس کی سوزش)",
+      "medical": "Achilles Tendonitis",
+      "medical_ur": "اکیلیز ٹینڈونائٹس"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Pain in back of heel and lower calf",
+      "Pain worsens with activity",
+      "Stiffness in morning",
+      "Swelling along tendon",
+      "Common in cricket fast bowlers, runners"
+    ],
+    "symptoms_ur": [
+      "ایڑی کے پیچھے اور پنڈلی کے نچلے حصے میں درد",
+      "سرگرمی سے درد بڑھتا ہے",
+      "صبح اکڑاہٹ",
+      "نس کے ساتھ سوجن",
+      "کرکٹ فاسٹ باؤلرز اور دوڑنے والوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Anti-inflammatory",
+          "note_ur": "سوزش مخالف دوا"
+        },
+        {
+          "name": "Diclofenac Gel",
+          "brandName": "Voltaren Gel",
+          "note": "Apply on affected area",
+          "note_ur": "متاثرہ جگہ لگائیں"
+        },
+        {
+          "name": "Heel lifts",
+          "brandName": "Shoe inserts",
+          "note": "Reduces tendon stress",
+          "note_ur": "نس کا دباؤ کم کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Rest and avoid running",
+        "Ice after activity",
+        "Calf stretching exercises",
+        "Wear shoes with good heel support"
+      ],
+      "homeCare_ur": [
+        "آرام کریں اور دوڑنے سے پرہیز",
+        "سرگرمی کے بعد برف",
+        "پنڈلی کھنچاؤ کی مشقیں",
+        "اچھی ایڑی سہارے والے جوتے پہنیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if pain persists. Can lead to tendon rupture if ignored. May need physiotherapy",
+      "warning_ur": "درد رہے تو ڈاکٹر سے ملیں۔ نظر انداز کریں تو نس پھٹ سکتی ہے۔ فزیوتھیراپی کی ضرورت ہو سکتی ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Compartment Syndrome (Taang ki Muscle ka Dabaao)",
+      "common_ur": "کمپارٹمنٹ سنڈروم (ٹانگ کے پٹھے کا دباؤ)",
+      "medical": "Acute Compartment Syndrome",
+      "medical_ur": "ایکیوٹ کمپارٹمنٹ سنڈروم"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe leg pain that worsens",
+      "Tight swollen leg",
+      "Numbness or tingling",
+      "Weakness or paralysis",
+      "Emergency after crush injuries, fractures"
+    ],
+    "symptoms_ur": [
+      "ٹانگ میں شدید درد جو بڑھتا جائے",
+      "ٹانگ کھنچی اور سوجی ہوئی",
+      "سن پن یا جھنجھناہٹ",
+      "کمزوری یا فالج",
+      "کچلنے کی چوٹ یا فریکچر کے بعد ایمرجنسی"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Emergency surgery",
+          "brandName": "Fasciotomy",
+          "note": "URGENT surgical release of pressure",
+          "note_ur": "فوری سرجیکل دباؤ کا اخراج"
+        },
+        {
+          "name": "Pain medications",
+          "brandName": "Morphine, Pethidine",
+          "note": "Strong IV pain relief in hospital",
+          "note_ur": "ہسپتال میں طاقتور نس کے ذریعے درد کشا"
+        },
+        {
+          "name": "Antibiotics",
+          "brandName": "IV antibiotics",
+          "note": "Prevents infection after surgery",
+          "note_ur": "آپریشن کے بعد انفیکشن روکتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Call 1122 immediately",
+        "Remove any tight bandages or casts",
+        "Keep leg at heart level",
+        "Do not elevate leg"
+      ],
+      "homeCare_ur": [
+        "فوری طور پر ایک ایک دو دو کو کال کریں",
+        "تنگ پٹیاں یا پلستر ہٹائیں",
+        "ٹانگ دل کی سطح پر رکھیں",
+        "ٹانگ اوپر نہ اٹھائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "SURGICAL EMERGENCY - Can cause permanent nerve and muscle damage within hours. Needs immediate surgery",
+      "warning_ur": "سرجیکل ایمرجنسی — گھنٹوں میں اعصاب اور پٹھوں کو مستقل نقصان ہو سکتا ہے۔ فوری آپریشن ضروری"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Bone Cancer (Haddi ka Cancer)",
+      "common_ur": "ہڈی کا کینسر",
+      "medical": "Osteosarcoma",
+      "medical_ur": "آسٹیوسارکوما"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Persistent bone pain",
+      "Swelling or lump on leg",
+      "Fracture from minor injury",
+      "Limping",
+      "More common in teenagers and young adults"
+    ],
+    "symptoms_ur": [
+      "مستقل ہڈی کا درد",
+      "ٹانگ پر سوجن یا گانٹھ",
+      "معمولی چوٹ سے فریکچر",
+      "لنگڑانا",
+      "نوعمروں اور نوجوانوں میں زیادہ عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Chemotherapy",
+          "brandName": "Various combinations",
+          "note": "Before and after surgery",
+          "note_ur": "آپریشن سے پہلے اور بعد"
+        },
+        {
+          "name": "Pain medications",
+          "brandName": "Morphine, strong painkillers",
+          "note": "For pain management",
+          "note_ur": "درد کے انتظام کے لیے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Limb salvage or amputation",
+          "note": "Main treatment for bone cancer",
+          "note_ur": "ہڈی کے کینسر کا بنیادی علاج"
+        }
+      ],
+      "homeCare": [
+        "Complete rest as advised",
+        "Nutritious high-protein diet",
+        "Emotional support essential",
+        "Physical therapy after surgery"
+      ],
+      "homeCare_ur": [
+        "ہدایت کے مطابق مکمل آرام",
+        "پروٹین سے بھرپور غذائیت بخش خوراک",
+        "جذباتی سہارا ضروری",
+        "آپریشن کے بعد فزیکل تھیراپی"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - Needs immediate oncologist consultation. Get X-ray, MRI, biopsy. Free treatment at SKMCH, available at AKU",
+      "warning_ur": "فوری ضروری — آنکولوجسٹ سے فوری مشورہ۔ ایکس ریز، ایم آر آئی، بائیوپسی کروائیں۔ ایس کے ایم سی ایچ پر مفت علاج، آغا خان میں بھی دستیاب"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Psoriasis (Chamri par Chhilke)",
+      "common_ur": "سوریاسس (جلد پر چھلکے)",
+      "medical": "Plaque Psoriasis",
+      "medical_ur": "پلاک سوریاسس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Red patches with silvery scales",
+      "Dry itchy skin",
+      "Cracked skin that may bleed",
+      "Commonly affects knees",
+      "Worsens in winter dry weather"
+    ],
+    "symptoms_ur": [
+      "چاندی جیسے چھلکوں کے ساتھ سرخ دھبے",
+      "خشک خارش والی جلد",
+      "پھٹی جلد جو خون بہا سکتی ہے",
+      "عموماً گھٹنوں کو متاثر کرتا ہے",
+      "سردیوں کے خشک موسم میں بڑھتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Betamethasone cream",
+          "brandName": "Betnovate, Diprosone",
+          "note": "Steroid cream for patches",
+          "note_ur": "دھبوں کے لیے اسٹیرائڈ کریم"
+        },
+        {
+          "name": "Calcipotriol",
+          "brandName": "Daivonex",
+          "note": "Vitamin D cream",
+          "note_ur": "وٹامن ڈی کریم"
+        },
+        {
+          "name": "Methotrexate",
+          "brandName": "Methotrexate tablets",
+          "note": "For severe widespread cases",
+          "note_ur": "شدید پھیلے ہوئے حالات کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Moisturize frequently",
+        "Get morning sunlight exposure",
+        "Avoid skin injury and scratching",
+        "Manage stress levels"
+      ],
+      "homeCare_ur": [
+        "بار بار نمی لگائیں",
+        "صبح کی دھوپ لیں",
+        "جلد کی چوٹ اور کھجانے سے بچیں",
+        "ذہنی تناؤ کو کنٹرول کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "See dermatologist. Chronic condition requiring long-term management",
+      "warning_ur": "ماہر جلد سے ملیں۔ دائمی حالت جس کے لیے طویل مدتی انتظام ضروری ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Leg Ulcer (Taang par Zakham)",
+      "common_ur": "ٹانگ کا زخم (وینس لیگ السر)",
+      "medical": "Venous Leg Ulcer",
+      "medical_ur": "وینس لیگ السر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Open sore on lower leg",
+      "Slow to heal",
+      "Swollen ankles",
+      "Itchy discolored skin around ulcer",
+      "Common in diabetics and elderly"
+    ],
+    "symptoms_ur": [
+      "ٹانگ کے نچلے حصے پر کھلا زخم",
+      "آہستہ بھرتا ہے",
+      "سوجے ہوئے ٹخنے",
+      "زخم کے گرد خارش والی بے رنگ جلد",
+      "ذیابیطس والوں اور بزرگوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Antibiotics",
+          "brandName": "Augmentin, Cephalexin",
+          "note": "If infected",
+          "note_ur": "انفیکشن ہو تو"
+        },
+        {
+          "name": "Compression bandages",
+          "brandName": "Four-layer bandaging",
+          "note": "Most important treatment",
+          "note_ur": "سب سے اہم علاج"
+        },
+        {
+          "name": "Pentoxifylline",
+          "brandName": "Trental",
+          "note": "Improves blood circulation",
+          "note_ur": "خون کی گردش بہتر کرتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Keep leg elevated when sitting",
+        "Regular walking",
+        "Keep wound clean and dressed",
+        "Wear compression stockings"
+      ],
+      "homeCare_ur": [
+        "بیٹھتے وقت ٹانگ اوپر رکھیں",
+        "باقاعدہ چلنا",
+        "زخم صاف اور پٹی باندھ کر رکھیں",
+        "کمپریشن موزے پہنیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs wound care specialist or vascular surgeon. Can take months to heal. Must check for diabetes",
+      "warning_ur": "زخم کی دیکھ بھال کے ماہر یا ویسکولر سرجن کی ضرورت۔ بھرنے میں مہینے لگ سکتے ہیں۔ ذیابیطس لازمی چیک کریں"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Baker's Cyst (Ghutne ke Peechay Pani)",
+      "common_ur": "بیکرز سسٹ (گھٹنے کے پیچھے پانی)",
+      "medical": "Popliteal Cyst",
+      "medical_ur": "پوپلیٹیل سسٹ"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Swelling behind knee",
+      "Knee stiffness",
+      "Pain behind knee",
+      "Discomfort when fully bending or extending",
+      "May feel like water-filled balloon"
+    ],
+    "symptoms_ur": [
+      "گھٹنے کے پیچھے سوجن",
+      "گھٹنے کی اکڑاہٹ",
+      "گھٹنے کے پیچھے درد",
+      "پوری طرح موڑنے یا سیدھا کرنے میں تکلیف",
+      "پانی بھرے غبارے جیسا محسوس ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces inflammation",
+          "note_ur": "سوزش کم کرتا ہے"
+        },
+        {
+          "name": "Steroid injection",
+          "brandName": "Kenacort",
+          "note": "Into knee joint by doctor",
+          "note_ur": "ڈاکٹر کے ذریعے گھٹنے کے جوڑ میں"
+        },
+        {
+          "name": "Aspiration",
+          "brandName": "Fluid drainage",
+          "note": "If cyst is large",
+          "note_ur": "سسٹ بڑا ہو تو سیال نکالنا"
+        }
+      ],
+      "homeCare": [
+        "Rest and elevate leg",
+        "Apply ice to reduce swelling",
+        "Wear compression bandage",
+        "Gentle knee exercises"
+      ],
+      "homeCare_ur": [
+        "آرام کریں اور ٹانگ اوپر رکھیں",
+        "سوجن کم کرنے کے لیے برف لگائیں",
+        "کمپریشن پٹی پہنیں",
+        "نرم گھٹنے کی مشقیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if painful or growing. Usually related to underlying knee problem like arthritis",
+      "warning_ur": "درد ہو یا بڑھے تو ڈاکٹر سے ملیں۔ عموماً گٹھیا جیسے گھٹنے کے بنیادی مسئلے سے متعلق"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Eczema (Kharish wali Chamri)",
+      "common_ur": "ایگزیما (خارش والی جلد)",
+      "medical": "Atopic Dermatitis",
+      "medical_ur": "ایٹوپک ڈرمیٹائٹس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Itchy inflamed skin on legs",
+      "Red or brownish patches",
+      "Dry scaly skin",
+      "Small raised bumps",
+      "Worsens in dry winter and with dust"
+    ],
+    "symptoms_ur": [
+      "ٹانگوں پر خارش والی سوجی جلد",
+      "سرخ یا بھورے دھبے",
+      "خشک چھلکے دار جلد",
+      "چھوٹے ابھرے ہوئے دانے",
+      "خشک سردیوں اور دھول سے بڑھتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Hydrocortisone cream",
+          "brandName": "Hydrocortisone 1%",
+          "note": "Mild steroid for itching",
+          "note_ur": "خارش کے لیے ہلکا اسٹیرائڈ"
+        },
+        {
+          "name": "Cetirizine",
+          "brandName": "Zyrtec, Alerid",
+          "note": "Antihistamine for itching",
+          "note_ur": "خارش کے لیے اینٹی ہسٹامین"
+        },
+        {
+          "name": "Moisturizer",
+          "brandName": "Cetaphil, Aquaphor",
+          "note": "Apply frequently - most important",
+          "note_ur": "بار بار لگائیں — سب سے اہم"
+        }
+      ],
+      "homeCare": [
+        "Moisturize after bathing",
+        "Use lukewarm water - not hot",
+        "Avoid harsh soaps",
+        "Wear loose cotton clothing"
+      ],
+      "homeCare_ur": [
+        "نہانے کے بعد نمی لگائیں",
+        "نیم گرم پانی استعمال کریں — گرم نہیں",
+        "تیز صابن سے پرہیز",
+        "ڈھیلے سوتی کپڑے پہنیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if infected (oozing, crusting), very severe, or not responding to treatment",
+      "warning_ur": "انفیکشن ہو (رسنا، کھرنڈ)، بہت شدید ہو یا علاج سے بہتری نہ ہو تو ڈاکٹر سے ملیں"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Ingrown Toenail (Nakhun Chamri mein Ghusna)",
+      "common_ur": "ناخن کا جلد میں گھسنا",
+      "medical": "Onychocryptosis",
+      "medical_ur": "اونیکوکرپٹوسس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Pain and tenderness at nail edge",
+      "Redness and swelling",
+      "Infection possible (pus)",
+      "Pain when wearing shoes",
+      "Usually affects big toe"
+    ],
+    "symptoms_ur": [
+      "ناخن کے کنارے درد اور چھونے سے تکلیف",
+      "سرخی اور سوجن",
+      "انفیکشن ممکن (پیپ)",
+      "جوتے پہننے پر درد",
+      "عموماً انگوٹھے کو متاثر کرتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Antibiotics",
+          "brandName": "Cephalexin, Augmentin",
+          "note": "If infected",
+          "note_ur": "انفیکشن ہو تو"
+        },
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain and swelling",
+          "note_ur": "درد اور سوجن کے لیے"
+        },
+        {
+          "name": "Minor surgery",
+          "brandName": "Nail avulsion",
+          "note": "Removes part of nail",
+          "note_ur": "ناخن کا حصہ نکالنا"
+        }
+      ],
+      "homeCare": [
+        "Soak foot in warm salty water",
+        "Wear open-toe sandals",
+        "Cut nails straight across, not curved",
+        "Avoid tight shoes"
+      ],
+      "homeCare_ur": [
+        "پاؤں کو گرم نمکین پانی میں بھگوئیں",
+        "کھلے انگوٹھے والے چپل پہنیں",
+        "ناخن سیدھا کاٹیں، مڑا نہیں",
+        "تنگ جوتوں سے پرہیز"
+      ],
+      "seeDoctor": true,
+      "warning": "See doctor if infected, very painful, or diabetic. Minor procedure can permanently fix problem",
+      "warning_ur": "انفیکشن ہو، بہت درد ہو یا ذیابیطس ہو تو ڈاکٹر سے ملیں۔ معمولی طریقہ کار مسئلہ ہمیشہ کے لیے ٹھیک کر سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Corns and Calluses (Gathaan)",
+      "common_ur": "گٹھان (کارن اور کیلس)",
+      "medical": "Corns and Calluses",
+      "medical_ur": "کارنز اینڈ کیلسز"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Thick hardened skin",
+      "Raised bump (corn)",
+      "Tenderness or pain",
+      "Dry flaky skin",
+      "Common from cheap poorly-fitted shoes"
+    ],
+    "symptoms_ur": [
+      "موٹی سخت جلد",
+      "ابھرا ہوا گانٹھ (کارن)",
+      "چھونے سے تکلیف یا درد",
+      "خشک چھلکے دار جلد",
+      "سستے اور بے سائز جوتوں سے عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Salicylic acid",
+          "brandName": "Corn removal pads",
+          "note": "Softens and removes corn",
+          "note_ur": "گٹھان نرم کرتا اور نکالتا ہے"
+        },
+        {
+          "name": "Urea cream",
+          "brandName": "20% urea cream",
+          "note": "Softens calluses",
+          "note_ur": "کیلس نرم کرتا ہے"
+        },
+        {
+          "name": "Pumice stone",
+          "brandName": "Natural stone",
+          "note": "Gently removes dead skin",
+          "note_ur": "نرمی سے مردہ جلد ہٹاتا ہے"
+        }
+      ],
+      "homeCare": [
+        "Wear properly fitted shoes",
+        "Use protective padding",
+        "Soak feet and file gently",
+        "Moisturize feet daily"
+      ],
+      "homeCare_ur": [
+        "صحیح سائز کے جوتے پہنیں",
+        "حفاظتی گدی استعمال کریں",
+        "پاؤں بھگوئیں اور نرمی سے رگڑیں",
+        "روزانہ پاؤں پر نمی لگائیں"
+      ],
+      "seeDoctor": false,
+      "warning": "See podiatrist if painful, infected, or diabetic. Never cut corns yourself especially if diabetic",
+      "warning_ur": "درد ہو، انفیکشن ہو یا ذیابیطس ہو تو پوڈیاٹرسٹ سے ملیں۔ خاص طور پر ذیابیطس میں خود گٹھان نہ کاٹیں"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Meniscus Tear (Ghutne ki Cartilage Phatna)",
+      "common_ur": "مینیسکس ٹیئر (گھٹنے کی کارٹلیج کا پھٹنا)",
+      "medical": "Meniscal Tear",
+      "medical_ur": "مینیسکل ٹیئر"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Knee pain and swelling",
+      "Popping sensation during injury",
+      "Difficulty straightening knee",
+      "Knee gives way or locks",
+      "Common in cricket, football injuries"
+    ],
+    "symptoms_ur": [
+      "گھٹنے میں درد اور سوجن",
+      "چوٹ کے وقت چٹخنے کا احساس",
+      "گھٹنہ سیدھا کرنے میں دشواری",
+      "گھٹنہ راستہ دے یا جام ہو جائے",
+      "کرکٹ اور فٹبال کی چوٹوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "Reduces pain and swelling",
+          "note_ur": "درد اور سوجن کم کرتا ہے"
+        },
+        {
+          "name": "Ice therapy",
+          "brandName": "Cold compress",
+          "note": "First 48 hours",
+          "note_ur": "پہلے اڑتالیس گھنٹے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Arthroscopy",
+          "note": "For severe tears",
+          "note_ur": "شدید پھٹاؤ کے لیے"
+        }
+      ],
+      "homeCare": [
+        "RICE: Rest, Ice, Compression, Elevation",
+        "Avoid twisting movements",
+        "Use crutches if needed",
+        "Physiotherapy after initial healing"
+      ],
+      "homeCare_ur": [
+        "آرائس: آرام، برف، دباؤ، اونچا رکھنا",
+        "مروڑنے والی حرکتوں سے پرہیز",
+        "ضرورت ہو تو بیساکھی استعمال کریں",
+        "ابتدائی شفایابی کے بعد فزیوتھیراپی"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic surgeon. Needs MRI for diagnosis. Some tears need surgery, others heal with physiotherapy",
+      "warning_ur": "آرتھوپیڈک سرجن سے ملیں۔ تشخیص کے لیے ایم آر آئی ضروری۔ کچھ پھٹاؤ کو آپریشن کی ضرورت، کچھ فزیوتھیراپی سے ٹھیک"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Bunion (Angoothe ki Haddi Barhna)",
+      "medical": "Hallux Valgus",
+      "common_ur": "بنیئن (انگوٹھے کی ہڈی بڑھنا)",
+      "medical_ur": "ہیلکس ویلگس"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Bony bump at base of big toe",
+      "Big toe points toward other toes",
+      "Pain and swelling",
+      "Difficulty finding comfortable shoes",
+      "Common in women wearing narrow pointed shoes"
+    ],
+    "symptoms_ur": [
+      "انگوٹھے کی جڑ پر ہڈی کا ابھار",
+      "انگوٹھا دوسری انگلیوں کی طرف مڑتا ہے",
+      "درد اور سوجن",
+      "آرام دہ جوتے ڈھونڈنے میں دشواری",
+      "تنگ نوکیلے جوتے پہننے والی خواتین میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain and inflammation",
+          "note_ur": "درد اور سوزش کے لیے"
+        },
+        {
+          "name": "Bunion pads",
+          "brandName": "Protective cushions",
+          "note": "Reduces pressure",
+          "note_ur": "دباؤ کم کرتا ہے"
+        },
+        {
+          "name": "Surgery",
+          "brandName": "Bunionectomy",
+          "note": "For severe cases",
+          "note_ur": "شدید حالات کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Wear wide, comfortable shoes",
+        "Avoid high heels and pointed shoes",
+        "Use toe spacers",
+        "Apply ice if inflamed"
+      ],
+      "homeCare_ur": [
+        "چوڑے آرام دہ جوتے پہنیں",
+        "اونچی ایڑی اور نوکیلے جوتوں سے پرہیز",
+        "انگلیوں کے درمیان اسپیسر استعمال کریں",
+        "سوزش ہو تو برف لگائیں"
+      ],
+      "seeDoctor": true,
+      "warning": "See orthopedic surgeon if painful or interfering with walking. Surgery can correct deformity",
+      "warning_ur": "درد ہو یا چلنے میں رکاوٹ ہو تو آرتھوپیڈک سرجن سے ملیں۔ آپریشن بگاڑ درست کر سکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Leprosy (Korhh / Judaam)",
+      "common_ur": "کوڑھ / جذام",
+      "medical": "Hansen's Disease",
+      "medical_ur": "ہینسن ڈیزیز"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Skin patches with loss of sensation",
+      "Numbness in hands and feet",
+      "Muscle weakness",
+      "Skin lesions that don't heal",
+      "Still exists in some rural areas, especially Sindh"
+    ],
+    "symptoms_ur": [
+      "احساس ختم ہونے کے ساتھ جلد کے دھبے",
+      "ہاتھوں اور پاؤں میں سن پن",
+      "پٹھوں کی کمزوری",
+      "نہ بھرنے والے جلد کے زخم",
+      "کچھ دیہاتی علاقوں خاص طور پر سندھ میں اب بھی موجود"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Rifampicin",
+          "brandName": "Rifadin",
+          "note": "First-line anti-leprosy drug",
+          "note_ur": "کوڑھ مخالف پہلی لائن دوا"
+        },
+        {
+          "name": "Dapsone",
+          "brandName": "Dapsone",
+          "note": "Anti-leprosy medication",
+          "note_ur": "کوڑھ مخالف دوا"
+        },
+        {
+          "name": "Clofazimine",
+          "brandName": "Lamprene",
+          "note": "Third drug in leprosy treatment",
+          "note_ur": "کوڑھ کے علاج میں تیسری دوا"
+        }
+      ],
+      "homeCare": [
+        "Complete 6-12 months treatment - MUST finish",
+        "Protect numb areas from injury and burns",
+        "Regular medical follow-up essential",
+        "Not very contagious after treatment starts"
+      ],
+      "homeCare_ur": [
+        "چھ سے بارہ ماہ علاج مکمل کریں — ضرور ختم کریں",
+        "سن حصوں کو چوٹ اور جلن سے بچائیں",
+        "باقاعدہ طبی فالو اپ ضروری",
+        "علاج شروع ہونے کے بعد زیادہ متعدی نہیں"
+      ],
+      "seeDoctor": true,
+      "warning": "URGENT - FREE treatment available at government leprosy centers. Early treatment prevents disability and deformity",
+      "warning_ur": "فوری ضروری — سرکاری کوڑھ مراکز پر مفت علاج دستیاب۔ جلد علاج معذوری اور بگاڑ روکتا ہے"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Lymphedema (Taang mein Pani ki Soojan)",
+      "common_ur": "لمفیڈیما (ٹانگ میں پانی کی سوجن)",
+      "medical": "Lymphedema",
+      "medical_ur": "لمفیڈیما"
+    },
+    "severity": "Moderate",
+    "severity_ur": "درمیانہ",
+    "symptoms": [
+      "Persistent swelling in leg",
+      "Heavy feeling",
+      "Restricted range of motion",
+      "Skin feels tight",
+      "Can occur after cancer surgery or filariasis"
+    ],
+    "symptoms_ur": [
+      "ٹانگ میں مستقل سوجن",
+      "بھاری پن کا احساس",
+      "حرکت کی حد محدود",
+      "جلد کھنچی ہوئی محسوس ہوتی ہے",
+      "کینسر آپریشن یا فلیریاسس کے بعد ہو سکتا ہے"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Diuretics",
+          "brandName": "Furosemide, Lasix",
+          "note": "Limited benefit - not primary treatment",
+          "note_ur": "محدود فائدہ — بنیادی علاج نہیں"
+        },
+        {
+          "name": "Compression therapy",
+          "brandName": "Compression stockings",
+          "note": "Most important treatment",
+          "note_ur": "سب سے اہم علاج"
+        },
+        {
+          "name": "Antibiotics if infected",
+          "brandName": "Cephalexin, Augmentin",
+          "note": "If cellulitis develops",
+          "note_ur": "سیلولائٹس ہو تو"
+        }
+      ],
+      "homeCare": [
+        "Wear compression stockings daily",
+        "Elevate leg frequently",
+        "Gentle exercises and massage",
+        "Keep skin clean and moisturized"
+      ],
+      "homeCare_ur": [
+        "روزانہ کمپریشن موزے پہنیں",
+        "بار بار ٹانگ اوپر رکھیں",
+        "نرم مشقیں اور مالش",
+        "جلد صاف اور نم رکھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs specialist evaluation. Chronic condition requiring ongoing management. Prevent infections",
+      "warning_ur": "ماہر معائنہ ضروری۔ دائمی حالت جس کا مستقل انتظام ضروری۔ انفیکشن سے بچاؤ"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Osgood-Schlatter Disease (Bachchon ka Ghutna Dard)",
+      "common_ur": "آسگڈ شلیٹر بیماری (بچوں کا گھٹنا درد)",
+      "medical": "Osgood-Schlatter Disease",
+      "medical_ur": "آسگڈ شلیٹر ڈیزیز"
+    },
+    "severity": "Mild",
+    "severity_ur": "ہلکا",
+    "symptoms": [
+      "Knee pain below kneecap",
+      "Swelling and tenderness",
+      "Pain worsens with running and jumping",
+      "Bony bump below knee",
+      "Common in teenage cricket, football players"
+    ],
+    "symptoms_ur": [
+      "گھٹنے کی ٹوپی کے نیچے درد",
+      "سوجن اور چھونے سے تکلیف",
+      "دوڑنے اور کودنے سے درد بڑھتا ہے",
+      "گھٹنے کے نیچے ہڈی کا ابھار",
+      "نوعمر کرکٹ اور فٹبال کھلاڑیوں میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Ibuprofen",
+          "brandName": "Brufen, Advil",
+          "note": "For pain and inflammation",
+          "note_ur": "درد اور سوزش کے لیے"
+        },
+        {
+          "name": "Paracetamol",
+          "brandName": "Panadol",
+          "note": "Pain relief",
+          "note_ur": "درد سے آرام"
+        },
+        {
+          "name": "Ice therapy",
+          "brandName": "Cold compress",
+          "note": "After activities",
+          "note_ur": "سرگرمیوں کے بعد"
+        }
+      ],
+      "homeCare": [
+        "Rest from sports until pain subsides",
+        "Ice after activities",
+        "Knee stretching exercises",
+        "Usually resolves when growth stops"
+      ],
+      "homeCare_ur": [
+        "درد کم ہونے تک کھیل سے آرام",
+        "سرگرمیوں کے بعد برف",
+        "گھٹنے کھنچاؤ کی مشقیں",
+        "عموماً قد رکنے پر خود بخود ٹھیک ہو جاتا ہے"
+      ],
+      "seeDoctor": false,
+      "warning": "See doctor if severe pain or not improving. Usually self-limiting - goes away after growth",
+      "warning_ur": "شدید درد ہو یا بہتری نہ ہو تو ڈاکٹر سے ملیں۔ عموماً خود محدود — بڑھوتری رکنے کے بعد ٹھیک"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Snake Bite (Saanp ka Kata)",
+      "common_ur": "سانپ کا کاٹنا",
+      "medical": "Snake Envenomation",
+      "medical_ur": "سانپ کا زہر"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Fang marks on skin",
+      "Severe pain and swelling at bite site",
+      "Bleeding that won't stop",
+      "Difficulty breathing or swallowing",
+      "Common in rural areas, especially Sindh and Punjab"
+    ],
+    "symptoms_ur": [
+      "جلد پر دانتوں کے نشان",
+      "کاٹنے کی جگہ شدید درد اور سوجن",
+      "نہ رکنے والا خون",
+      "سانس لینے یا نگلنے میں دشواری",
+      "دیہاتی علاقوں خاص طور پر سندھ اور پنجاب میں عام"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Anti-venom",
+          "brandName": "Polyvalent anti-snake venom",
+          "note": "URGENT - given IV in hospital",
+          "note_ur": "فوری ضروری — ہسپتال میں نس کے ذریعے دیا جاتا ہے"
+        },
+        {
+          "name": "Tetanus toxoid",
+          "brandName": "TT injection",
+          "note": "Prevent tetanus infection",
+          "note_ur": "تشنج انفیکشن روکنے کے لیے"
+        },
+        {
+          "name": "Antibiotics",
+          "brandName": "Broad spectrum IV antibiotics",
+          "note": "Prevent secondary infection",
+          "note_ur": "ثانوی انفیکشن روکنے کے لیے"
+        }
+      ],
+      "homeCare": [
+        "Call 1122 or get to hospital IMMEDIATELY",
+        "Keep bitten limb still and below heart level",
+        "Remove jewelry and tight clothing",
+        "Do NOT cut wound, apply ice, or tourniquet"
+      ],
+      "homeCare_ur": [
+        "ایک ایک دو دو کو کال کریں یا فوری ہسپتال جائیں",
+        "کاٹے ہوئے عضو کو ساکت اور دل کی سطح سے نیچے رکھیں",
+        "زیور اور تنگ کپڑے اتاریں",
+        "زخم نہ کاٹیں، برف نہ لگائیں، پٹی نہ باندھیں"
+      ],
+      "seeDoctor": true,
+      "warning": "LIFE-THREATENING EMERGENCY - Rush to nearest hospital with anti-venom. Time is critical. Try to identify snake if safe to do so",
+      "warning_ur": "جان لیوا ایمرجنسی — اینٹی وینم والے قریبی ہسپتال دوڑیں۔ وقت انتہائی اہم۔ محفوظ ہو تو سانپ کی پہچان کرنے کی کوشش کریں"
+    }
+  },
+  {
+    "bodyPart": "Right Leg",
+    "disease": {
+      "common": "Filariasis (Hathi Paon / Elephantiasis)",
+      "common_ur": "فلیریاسس (ہاتھی پاؤں / ایلیفنٹیاسس)",
+      "medical": "Lymphatic Filariasis",
+      "medical_ur": "لمفیٹک فلیریاسس"
+    },
+    "severity": "Severe",
+    "severity_ur": "شدید",
+    "symptoms": [
+      "Severe swelling of leg",
+      "Thickened skin",
+      "Recurrent fever and chills",
+      "Leg becomes very large (elephant-like)",
+      "Rare but still exists in some rural areas"
+    ],
+    "symptoms_ur": [
+      "ٹانگ کی شدید سوجن",
+      "موٹی جلد",
+      "بار بار بخار اور کپکپی",
+      "ٹانگ بہت بڑی ہو جاتی ہے (ہاتھی جیسی)",
+      "نادر لیکن کچھ دیہاتی علاقوں میں اب بھی موجود"
+    ],
+    "treatment": {
+      "medicines": [
+        {
+          "name": "Diethylcarbamazine (DEC)",
+          "brandName": "Hetrazan, DEC",
+          "note": "Kills worm parasites",
+          "note_ur": "کیڑے کے پرجیوے مارتا ہے"
+        },
+        {
+          "name": "Ivermectin",
+          "brandName": "Ivermectin",
+          "note": "Combined with DEC",
+          "note_ur": "ڈی ای سی کے ساتھ ملا کر"
+        },
+        {
+          "name": "Albendazole",
+          "brandName": "Zentel",
+          "note": "Additional anti-parasitic",
+          "note_ur": "اضافی پرجیوے مخالف"
+        }
+      ],
+      "homeCare": [
+        "Elevate leg as much as possible",
+        "Wash leg daily with soap and water",
+        "Exercise leg regularly",
+        "Use mosquito nets to prevent spread"
+      ],
+      "homeCare_ur": [
+        "ٹانگ جتنا ممکن ہو اوپر رکھیں",
+        "روزانہ صابن اور پانی سے ٹانگ دھوئیں",
+        "باقاعدگی سے ٹانگ کی ورزش کریں",
+        "پھیلاؤ روکنے کے لیے مچھر دانی استعمال کریں"
+      ],
+      "seeDoctor": true,
+      "warning": "Needs proper diagnosis and treatment. Prevention: mosquito control and mass drug administration programs. Contact health department",
+      "warning_ur": "درست تشخیص اور علاج ضروری۔ بچاؤ: مچھر کنٹرول اور اجتماعی دوا پروگرام۔ محکمہ صحت سے رابطہ کریں"
+    }
+  }
+]
